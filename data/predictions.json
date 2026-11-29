@@ -2314,12 +2314,17 @@
   "first_evidence": "2026-11-06",
   "window_days": 75,
   "deadline": "2027-01-20",
-  "confidence": 0.3,
+  "confidence": 0.45,
   "history": [
    {
     "date": "2026-11-06",
     "confidence": 0.3,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-11-29",
+    "confidence": 0.45,
+    "note": "A new 'Agent investigation' button appears in a new code chunk that links to an issue or session, which is consistent with this feature but not conclusive."
    }
   ],
   "evidence": [
@@ -2334,6 +2339,12 @@
     "kind": "copy",
     "first_seen": "2026-11-06",
     "new_chunk": false
+   },
+   {
+    "text": "Agent investigation",
+    "kind": "copy",
+    "first_seen": "2026-11-29",
+    "new_chunk": true
    }
   ],
   "prd": {
@@ -13020,6 +13031,11 @@
     "date": "2026-11-28",
     "confidence": 0.5,
     "note": "The inherit-project-statuses option is plan-gated through a teamProjectStatuses feature, which points to a paid launch."
+   },
+   {
+    "date": "2026-11-29",
+    "confidence": 0.5,
+    "note": "New plan-availability gating for team project status inheritance, plus a message that a parent team can require inheritance. This suggests the feature is being finalized with plan gating."
    }
   ],
   "evidence": [
@@ -13069,6 +13085,12 @@
     "text": ":s&&t.inheritProjectStatuses&&!t.organization.canAccess(h.teamProjectStatuses)?d.availabilityMessageForFeature(h.teamProjectStatuses):void 0,title:i>0?",
     "kind": "copy",
     "first_seen": "2026-11-28",
+    "new_chunk": false
+   },
+   {
+    "text": ":s&&t.inheritProjectStatuses&&!t.organization.canAccess(h.teamProjectStatuses)?_.availabilityMessageForFeature(h.teamProjectStatuses):void 0,title:i>0?",
+    "kind": "copy",
+    "first_seen": "2026-11-29",
     "new_chunk": false
    }
   ],
@@ -14884,6 +14906,77 @@
    "open_questions": [
     "Is this set per workspace, team or repository?",
     "Does Auto affect AI spend limits?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-11-29-datadog-on-call-pages-in-linear",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Datadog On-Call pages in Linear",
+  "one_liner": "See Datadog on-call pages as Linear notifications, with their monitor, alert timeline and active/recovered status, and acknowledge a page from Linear.",
+  "category": "integration",
+  "created": "2026-11-29",
+  "first_evidence": "2026-11-29",
+  "window_days": 90,
+  "deadline": "2027-02-27",
+  "confidence": 0.4,
+  "history": [
+   {
+    "date": "2026-11-29",
+    "confidence": 0.4,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Page acknowledged outside Linear",
+    "kind": "copy",
+    "first_seen": "2026-11-29",
+    "new_chunk": false
+   },
+   {
+    "text": "Could not acknowledge the page",
+    "kind": "copy",
+    "first_seen": "2026-11-29",
+    "new_chunk": true
+   },
+   {
+    "text": "Datadog monitor",
+    "kind": "copy",
+    "first_seen": "2026-11-29",
+    "new_chunk": true
+   },
+   {
+    "text": "Alert timeline",
+    "kind": "copy",
+    "first_seen": "2026-11-29",
+    "new_chunk": true
+   },
+   {
+    "text": "All pages",
+    "kind": "copy",
+    "first_seen": "2026-11-29",
+    "new_chunk": true
+   },
+   {
+    "text": "New page",
+    "kind": "copy",
+    "first_seen": "2026-11-29",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "On-call engineers get paged in Datadog and have to leave Linear to see, triage and acknowledge the page.",
+   "users": "Engineers on call who have the Datadog integration connected to Linear.",
+   "what": "Pages arrive in the inbox ('New page · you are on call'), show who acknowledged them or that they were acknowledged outside Linear, and can be acknowledged from Linear. A page view shows the Datadog monitor as its source, plus links and an alert timeline, and can be filtered by Active, Recovered or All pages.",
+   "how_it_appears": "Inbox notifications and a page detail view tied to the Datadog integration settings (a pages setting is referenced in the code). Includes a 'Copy mention' control.",
+   "rollout_guess": "Probably a gated beta for workspaces with Datadog connected, followed by a changelog entry.",
+   "open_questions": [
+    "Is acknowledging a page two-way, or does it only mirror Datadog's state?",
+    "Is this limited to certain plans, or to the on-call product?"
    ]
   },
   "status": "open",
