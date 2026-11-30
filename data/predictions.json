@@ -262,7 +262,7 @@
   "first_evidence": "2026-11-05",
   "window_days": 90,
   "deadline": "2027-02-03",
-  "confidence": 0.5,
+  "confidence": 0.55,
   "history": [
    {
     "date": "2026-11-05",
@@ -293,6 +293,11 @@
     "date": "2026-11-25",
     "confidence": 0.5,
     "note": "More sharing and access copy, including team documents shared with specific people and a General access section."
+   },
+   {
+    "date": "2026-11-30",
+    "confidence": 0.55,
+    "note": "A new empty-state for workspace-level documents backs the shared documents tier."
    }
   ],
   "evidence": [
@@ -378,6 +383,12 @@
     "text": "General access",
     "kind": "copy",
     "first_seen": "2026-11-25",
+    "new_chunk": false
+   },
+   {
+    "text": "Share guides, policies and plans with everyone. Documents the whole workspace can read appear here.",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
     "new_chunk": false
    }
   ],
@@ -3089,7 +3100,7 @@
   "first_evidence": "2026-11-07",
   "window_days": 90,
   "deadline": "2027-02-05",
-  "confidence": 0.45,
+  "confidence": 0.5,
   "history": [
    {
     "date": "2026-11-07",
@@ -3125,6 +3136,11 @@
     "date": "2026-11-27",
     "confidence": 0.45,
     "note": "New strings show a full Local agents settings area, with per-device status, spare checkouts and a release channel, which supports local sessions shipping."
+   },
+   {
+    "date": "2026-11-30",
+    "confidence": 0.5,
+    "note": "Local agents get Windows and WSL 2 installation, sleep prevention and notes on what local sessions cannot yet do."
    }
   ],
   "evidence": [
@@ -3234,6 +3250,18 @@
     "text": "Ready checkouts to keep for each repository, so new sessions start sooner",
     "kind": "copy",
     "first_seen": "2026-11-27",
+    "new_chunk": false
+   },
+   {
+    "text": "Installs natively on Windows",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "Installs as a Linux worker in WSL 2. Requires systemd enabled in /etc/wsl.conf.",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
     "new_chunk": false
    }
   ],
@@ -4876,7 +4904,7 @@
   "first_evidence": "2026-11-10",
   "window_days": 60,
   "deadline": "2027-01-09",
-  "confidence": 0.6,
+  "confidence": 0.5,
   "history": [
    {
     "date": "2026-11-10",
@@ -4902,6 +4930,11 @@
     "date": "2026-11-26",
     "confidence": 0.6,
     "note": "New status copy for Autopilot phases (working on checks and conflicts, waiting for CI or review, merges once approved) and per-PR on/off counts suggests the UI is nearly complete."
+   },
+   {
+    "date": "2026-11-30",
+    "confidence": 0.5,
+    "note": "The agent now has an Autopilot tool that can check status, turn it on or off and update its tasks, which suggests the feature is further along."
    }
   ],
   "evidence": [
@@ -4981,6 +5014,18 @@
     "text": "Merges once approved and nothing else blocks it",
     "kind": "copy",
     "first_seen": "2026-11-26",
+    "new_chunk": false
+   },
+   {
+    "text": "Turning on Autopilot…",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "Turned off Autopilot",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
     "new_chunk": false
    }
   ],
@@ -6236,7 +6281,7 @@
   "first_evidence": "2026-11-12",
   "window_days": 90,
   "deadline": "2027-02-10",
-  "confidence": 0.35,
+  "confidence": 0.4,
   "history": [
    {
     "date": "2026-11-12",
@@ -6282,6 +6327,11 @@
     "date": "2026-11-24",
     "confidence": 0.35,
     "note": "A new vega-bubble action slot appears in message actions. A daily-brief thread page title also falls back to 'Gemini - new chat', so Vega and Daily brief are still being built out together."
+   },
+   {
+    "date": "2026-11-30",
+    "confidence": 0.4,
+    "note": "More Vega UI is appearing in the code: stage overlays, a thinking-header preview and a spotlight bubble with an action slot. The experience is being built out, though nothing says when it ships."
    }
   ],
   "evidence": [
@@ -6368,6 +6418,24 @@
     "kind": "copy",
     "first_seen": "2026-11-24",
     "new_chunk": true
+   },
+   {
+    "text": ",background:ve?m:void 0,borderRadius:ve?",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": ":void 0,decorative:!0,draggable:!1,height:",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "data-preview-expanded",
+    "kind": "key",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -6395,7 +6463,7 @@
   "first_evidence": "2026-11-12",
   "window_days": 60,
   "deadline": "2027-01-11",
-  "confidence": 0.45,
+  "confidence": 0.4,
   "history": [
    {
     "date": "2026-11-12",
@@ -6426,6 +6494,11 @@
     "date": "2026-11-26",
     "confidence": 0.45,
     "note": "A link button carries a data-out-of-credits attribute, an accent variant when credits run out, a leading plus icon, and an external URL. This fits the out-of-credits purchase prompt."
+   },
+   {
+    "date": "2026-11-30",
+    "confidence": 0.4,
+    "note": "An out-of-credits state now drives an accent-styled purchase link with a plus icon, which fits the extra-usage purchase flow."
    }
   ],
   "evidence": [
@@ -6463,6 +6536,18 @@
     "text": ":void 0,onClick:w,ref:g,rel:",
     "kind": "copy",
     "first_seen": "2026-11-26",
+    "new_chunk": false
+   },
+   {
+    "text": ",\"data-out-of-credits\":H||void 0,href:G.url,icon:G.leadingPlusIcon?",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": ":void 0,onClick:j,ref:b,rel:",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
     "new_chunk": false
    }
   ],
@@ -7202,7 +7287,7 @@
   "first_evidence": "2026-11-13",
   "window_days": 60,
   "deadline": "2027-01-12",
-  "confidence": 0.5,
+  "confidence": 0.45,
   "history": [
    {
     "date": "2026-11-13",
@@ -7213,6 +7298,11 @@
     "date": "2026-11-20",
     "confidence": 0.5,
     "note": "The strings add transit step detail, an expandable step list, and the line chain."
+   },
+   {
+    "date": "2026-11-30",
+    "confidence": 0.45,
+    "note": "The code parses route steps with a travel mode (default DRIVING) and initializes Google Maps Map, Marker and LatLngBounds classes. This supports the interactive route card."
    }
   ],
   "evidence": [
@@ -7275,6 +7365,18 @@
     "kind": "copy",
     "first_seen": "2026-11-20",
     "new_chunk": true
+   },
+   {
+    "text": ",travel_mode:e.travelMode===void 0?d:L(e.travelMode)??",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "Google Maps classes failed to initialize.",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -7838,12 +7940,17 @@
   "first_evidence": "2026-11-14",
   "window_days": 60,
   "deadline": "2027-01-13",
-  "confidence": 0.25,
+  "confidence": 0.45,
   "history": [
    {
     "date": "2026-11-14",
     "confidence": 0.25,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-11-30",
+    "confidence": 0.45,
+    "note": "The seasonal-conditions card builder now has fallback logic, and a 'Wardrobe essentials' packing category appears. The travel card code is maturing."
    }
   ],
   "evidence": [
@@ -7858,6 +7965,18 @@
     "kind": "copy",
     "first_seen": "2026-11-14",
     "new_chunk": true
+   },
+   {
+    "text": ",location:t,icon:k(void 0,r),conditions:r,high:",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "Wardrobe essentials",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -10200,6 +10319,11 @@
     "date": "2026-11-26",
     "confidence": 0.4,
     "note": "A newly downloaded chunk maps the Gem data model with brandName, logoUrl, defaultFeatureMode and zeroStatePrompts. This confirms the fields are wired into the client, but there is still no user-facing copy."
+   },
+   {
+    "date": "2026-11-30",
+    "confidence": 0.4,
+    "note": "A newly seen chunk maps Gem data fields including zeroStatePrompts, defaultFeatureMode, brandName and logoUrl, which supports the existing branded-Gems forecast."
    }
   ],
   "evidence": [
@@ -10267,6 +10391,12 @@
     "text": ",description:b.description,logoUrl:(g=(d=b.d6)==null?void 0:d.fOa)!=null?g:",
     "kind": "copy",
     "first_seen": "2026-11-26",
+    "new_chunk": true
+   },
+   {
+    "text": ",zeroStatePrompts:[...b.oD],defaultFeatureMode:(p=b.pja)!=null?p:null,brandName:(t=(e=b.bea)==null?void 0:e.JYa)!=null?t:",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
     "new_chunk": true
    }
   ],
@@ -11961,7 +12091,7 @@
   "first_evidence": "2026-11-20",
   "window_days": 90,
   "deadline": "2027-02-18",
-  "confidence": 0.35,
+  "confidence": 0.4,
   "history": [
    {
     "date": "2026-11-20",
@@ -11977,6 +12107,11 @@
     "date": "2026-11-25",
     "confidence": 0.35,
     "note": "Space HTML rendering with a hardened CSP shows Spaces are generated interactive HTML artifacts and the security work for them is in place."
+   },
+   {
+    "date": "2026-11-30",
+    "confidence": 0.4,
+    "note": "New code covers Space conversation binding, history queries and a Space-scoped MCP (Airlock) tool bridge. Spaces are getting real conversation and connector plumbing, not just a page."
    }
   ],
   "evidence": [
@@ -12008,6 +12143,30 @@
     "text": "Parses Space HTML into an inert DOMParser Document solely to strip egress tags and prepare CSP before rendering inside SafeContentFrame.",
     "kind": "copy",
     "first_seen": "2026-11-25",
+    "new_chunk": true
+   },
+   {
+    "text": "Space conversation history",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "Failed to bind Space conversation",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "Space is not active.",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "SpaceMonothreadHistoryReaderQuery returned an empty viewer payload.",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
     "new_chunk": true
    }
   ],
@@ -13036,6 +13195,11 @@
     "date": "2026-11-29",
     "confidence": 0.5,
     "note": "New plan-availability gating for team project status inheritance, plus a message that a parent team can require inheritance. This suggests the feature is being finalized with plan gating."
+   },
+   {
+    "date": "2026-11-30",
+    "confidence": 0.5,
+    "note": "Lead team validation and permission messages now cover initiatives as well as projects, and team project statuses are gated by plan."
    }
   ],
   "evidence": [
@@ -13091,6 +13255,18 @@
     "text": ":s&&t.inheritProjectStatuses&&!t.organization.canAccess(h.teamProjectStatuses)?_.availabilityMessageForFeature(h.teamProjectStatuses):void 0,title:i>0?",
     "kind": "copy",
     "first_seen": "2026-11-29",
+    "new_chunk": false
+   },
+   {
+    "text": "You can only set one of your teams or one of their sub-teams as the lead team",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "You don't have permission to change the lead team of workspace-level initiatives",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
     "new_chunk": false
    }
   ],
@@ -14282,12 +14458,17 @@
   "first_evidence": "2026-11-26",
   "window_days": 75,
   "deadline": "2027-02-09",
-  "confidence": 0.4,
+  "confidence": 0.5,
   "history": [
    {
     "date": "2026-11-26",
     "confidence": 0.4,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-11-30",
+    "confidence": 0.5,
+    "note": "The diff view has new display-mode toggles for dependency, test and Markdown previews."
    }
   ],
   "evidence": [
@@ -14338,6 +14519,18 @@
     "kind": "copy",
     "first_seen": "2026-11-26",
     "new_chunk": true
+   },
+   {
+    "text": "Show dependency preview",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "Show tests preview",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -14622,12 +14815,17 @@
   "first_evidence": "2026-11-27",
   "window_days": 90,
   "deadline": "2027-02-25",
-  "confidence": 0.25,
+  "confidence": 0.45,
   "history": [
    {
     "date": "2026-11-27",
     "confidence": 0.25,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-11-30",
+    "confidence": 0.45,
+    "note": "A private channel search and picker UI now exists."
    }
   ],
   "evidence": [
@@ -14641,6 +14839,12 @@
     "text": "No private channels that you and Linear are both in",
     "kind": "copy",
     "first_seen": "2026-11-27",
+    "new_chunk": false
+   },
+   {
+    "text": "No available private channels",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
     "new_chunk": false
    }
   ],
@@ -14669,7 +14873,7 @@
   "first_evidence": "2026-11-27",
   "window_days": 120,
   "deadline": "2027-03-27",
-  "confidence": 0.45,
+  "confidence": 0.3,
   "history": [
    {
     "date": "2026-11-27",
@@ -14680,6 +14884,11 @@
     "date": "2026-11-28",
     "confidence": 0.45,
     "note": "Named presets (Focus, Morning, Café) with full descriptions and trigger error handling suggest the feature is nearly finished."
+   },
+   {
+    "date": "2026-11-30",
+    "confidence": 0.3,
+    "note": "New soundscape descriptions (Pulse, Rain, Night, Morning, Momentum) show more development of the ambient audio feature."
    }
   ],
   "evidence": [
@@ -14723,6 +14932,12 @@
     "text": "The Workshop's espresso bar with slow jazz chords, whichever page you are on",
     "kind": "copy",
     "first_seen": "2026-11-28",
+    "new_chunk": false
+   },
+   {
+    "text": "Deep house: a soft four-beat kick under short minor chords",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
     "new_chunk": false
    }
   ],
@@ -14977,6 +15192,124 @@
    "open_questions": [
     "Is acknowledging a page two-way, or does it only mirror Datadog's state?",
     "Is this limited to certain plans, or to the on-call product?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-11-30-feature-flag-slack-rollout-announcements",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Feature flag Slack rollout announcements",
+  "one_liner": "Post a message to a chosen Slack channel when a feature flag rolls out further or rolls back.",
+  "category": "new_feature",
+  "created": "2026-11-30",
+  "first_evidence": "2026-11-30",
+  "window_days": 90,
+  "deadline": "2027-02-28",
+  "confidence": 0.35,
+  "history": [
+   {
+    "date": "2026-11-30",
+    "confidence": 0.35,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Post a message to Slack when a flag rolls out further or rolls back",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "feature-flag-release-announcements-channel",
+    "kind": "key",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "Post rollout changes",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "Post each change right away. Changes within 15 minutes of the last one update the same message.",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Teams using Linear-managed feature flags have to tell others by hand when a rollout changes stage.",
+   "users": "Engineering teams and workspace admins with feature flag permission.",
+   "what": "A Slack announcements section in feature flag settings. Admins pick a Slack workspace and a public, unshared channel, then toggle posting of rollout changes. Changes within 15 minutes of the last one update the same message.",
+   "how_it_appears": "Feature flag settings, in a section next to rollout stages, with a Slack workspace picker, a channel picker and a toggle.",
+   "rollout_guess": "Ships alongside or shortly after Linear's feature flag management, probably with a changelog entry.",
+   "open_questions": [
+    "Is the feature flag product itself generally available yet?",
+    "Will private channels be supported later?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-11-30-live-home-sections",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Live home sections",
+  "one_liner": "Home and team pages get live, data-driven sections such as working on now, recently active, open work by person and pull requests.",
+  "category": "new_feature",
+  "created": "2026-11-30",
+  "first_evidence": "2026-11-30",
+  "window_days": 90,
+  "deadline": "2027-02-28",
+  "confidence": 0.3,
+  "history": [
+   {
+    "date": "2026-11-30",
+    "confidence": 0.3,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Turn on the home-live-sections flag to see live section examples",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "Join a team to see live sections",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "Each member's most recently updated started issue",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "Open issues assigned to each member",
+    "kind": "copy",
+    "first_seen": "2026-11-30",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Home and team pages are static and do not show what is happening right now.",
+   "users": "Team members and leads.",
+   "what": "A catalogue of live sections grouped into categories such as people, code and projects. Each section has a title, description and rows, and sample data is rendered for previews.",
+   "how_it_appears": "The home page, with a preview gallery behind the home-live-sections flag.",
+   "rollout_guess": "Probably arrives as part of the home page redesign.",
+   "open_questions": [
+    "Can users configure or add sections themselves?",
+    "Is this limited to team pages?"
    ]
   },
   "status": "open",
