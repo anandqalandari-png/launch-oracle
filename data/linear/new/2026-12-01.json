@@ -1,0 +1,1521 @@
+[
+ {
+  "text": "MobX Observer: Do not use children and render in the same time in `Observer`",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root-vendor.js",
+  "ctx": "neProperty(t,n,Object.getOwnPropertyDescriptor(e,n))})}function Ye({children:e,render:t}){e&&t&&console.error(\"MobX Observer: Do not use children and render in the same time in `Observer`\");let n=e||t;return typeof n==`f",
+  "new_chunk": false
+ },
+ {
+  "text": ",a=e.numerals===void 0?SH:pH(CH.call(e.numerals,String)),o=e.percent===void 0?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root-vendor.js",
+  "ctx": "cy===void 0?``:e.currency[0]+``,r=e.currency===void 0?``:e.currency[1]+``,i=e.decimal===void 0?`.`:e.decimal+``,a=e.numerals===void 0?SH:pH(CH.call(e.numerals,String)),o=e.percent===void 0?`%`:e.percent+``,s=e.minus===vo",
+  "new_chunk": false
+ },
+ {
+  "text": "in e?Moe:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "s(e=>`path`in e?Eoe:`ref`in e?Doe:`lit`in e?Ooe:`now`in e?koe:`currentUser`in e?Aoe:`relativeDate`in e?joe:`fn`in e?Moe:`case`in e?Poe:Coe)),Eoe=y({path:ml}),Doe=y({ref:fl}),Ooe=y({lit:woe}),koe=y({now:b(!0)}),Aoe=y({cur",
+  "new_chunk": false
+ },
+ {
+  "text": "in n?t.push(n.null?oa:sa):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "e)return`in`in e.id?e.id.in:e.id.nin;if(`or`in e){let t=[];for(let n of e.or)`id`in n?t.push(...n.id.in):`null`in n?t.push(n.null?oa:sa):`isMe`in n?t.push(ca):`active`in n||`and`in n&&n.and.some(e=>`active`in e)?t.push(m",
+  "new_chunk": false
+ },
+ {
+  "text": "in n?t.push(ha):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": ".push(n.null?oa:sa):`isMe`in n?t.push(ca):`active`in n||`and`in n&&n.and.some(e=>`active`in e)?t.push(ma):`app`in n?t.push(ha):`isInvited`in n&&t.push(pa);return t}if(`and`in e){let t=[];for(let n of e.and)if(`id`in n)t.",
+  "new_chunk": false
+ },
+ {
+  "text": "in e?t.push(ha):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "n n)for(let e of n.or)`isMe`in e?t.push(ca):`active`in e||`or`in e&&e.or.some(e=>`active`in e)?t.push(ma):`app`in e?t.push(ha):`isInvited`in e&&t.push(pa);return t}return[]}static createUserListFilterBlock(e){let{values:",
+  "new_chunk": false
+ },
+ {
+  "text": "in e.estimate?[...e.estimate.or[0].in,oa]:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "`estimate`in e,getCompareOption:e=>`or`in e.estimate||`in`in e.estimate?`is`:`not`,selectedValues(e){return`or`in e.estimate?[...e.estimate.or[0].in,oa]:`and`in e.estimate?[...e.estimate.and[0].nin,oa]:`in`in e.estimate?",
+  "new_chunk": false
+ },
+ {
+  "text": "in e.estimate?[...e.estimate.and[0].nin,oa]:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "imate||`in`in e.estimate?`is`:`not`,selectedValues(e){return`or`in e.estimate?[...e.estimate.or[0].in,oa]:`and`in e.estimate?[...e.estimate.and[0].nin,oa]:`in`in e.estimate?e.estimate.in:e.estimate.nin}},e.labels=J_({key",
+  "new_chunk": false
+ },
+ {
+  "text": "in e.project?e.project.or[0].id.in.concat(oa):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": ".project||`id`in e.project&&`in`in e.project.id?`is`:`not`,selectedValues(e){return`null`in e.project?[oa]:`or`in e.project?e.project.or[0].id.in.concat(oa):`and`in e.project?e.project.and[0].id.nin.concat(oa):`in`in e.p",
+  "new_chunk": false
+ },
+ {
+  "text": "in e.project?e.project.and[0].id.nin.concat(oa):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "`:`not`,selectedValues(e){return`null`in e.project?[oa]:`or`in e.project?e.project.or[0].id.in.concat(oa):`and`in e.project?e.project.and[0].id.nin.concat(oa):`in`in e.project.id?e.project.id.in:e.project.id.nin}};let c=",
+  "new_chunk": false
+ },
+ {
+  "text": "in e?e.and.length===2?[...e.and[0].projectMilestone.id.nin,oa]:e.and[0].projectMilestone.id.nin:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "urn`projectMilestone`in e?`in`in e.projectMilestone.id?e.projectMilestone.id.in:e.projectMilestone.id.nin:`and`in e?e.and.length===2?[...e.and[0].projectMilestone.id.nin,oa]:e.and[0].projectMilestone.id.nin:`or`in e?`in`",
+  "new_chunk": false
+ },
+ {
+  "text": "in e?e.and.length===2?[...e.and[0].sourceMetadata.subType.nin,oa]:e.and[0].sourceMetadata.subType.nin:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "rceMetadata`in e?`in`in e.sourceMetadata.subType?e.sourceMetadata.subType.in:e.sourceMetadata.subType.nin:`and`in e?e.and.length===2?[...e.and[0].sourceMetadata.subType.nin,oa]:e.and[0].sourceMetadata.subType.nin:`or`in ",
+  "new_chunk": false
+ },
+ {
+  "text": "in t?t.or[0].id.in.concat(oa):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "turn`or`in t||`id`in t&&`in`in t.id?`is`:`not`},selectedValues(e){let t=e.or[0].issue.and[0].project;return`or`in t?t.or[0].id.in.concat(oa):`and`in t?t.and[0].id.nin.concat(oa):`in`in t.id?t.id.in:t.id.nin}};function n(",
+  "new_chunk": false
+ },
+ {
+  "text": "in t?t.and[0].id.nin.concat(oa):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "?`is`:`not`},selectedValues(e){let t=e.or[0].issue.and[0].project;return`or`in t?t.or[0].id.in.concat(oa):`and`in t?t.and[0].id.nin.concat(oa):`in`in t.id?t.id.in:t.id.nin}};function n(e){return r(e)}e.withPullRequestPro",
+  "new_chunk": false
+ },
+ {
+  "text": "Whether this run records baseline behavior from before the fix, such as a bug reproduction on baseSha or an earlier commit. Baseline failures do not fail the scenario. Defaults to true when id is 'before'",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": " off'. Defaults to 'Before' or 'After' for those ids, otherwise to the id`).optional(),baseline:vt().describe(`Whether this run records baseline behavior from before the fix, such as a bug reproduction on baseSha or an e",
+  "new_chunk": false
+ },
+ {
+  "text": "Whether the run matched what was expected. A baseline run can leave it out to only record what happened",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": " this run, when it differs from the scenario's`).optional(),result:et([`passed`,`failed`,`skipped`]).describe(`Whether the run matched what was expected. A baseline run can leave it out to only record what happened`).opt",
+  "new_chunk": false
+ },
+ {
+  "text": "The agent that ran the checks: claude, codex, linear, pi, opencode, antigravity, or another name",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "ach time the scenario ran, such as before and after the change, and what happened`)}),rN=y({agent:XM.describe(`The agent that ran the checks: claude, codex, linear, pi, opencode, antigravity, or another name`),model:JM(2",
+  "new_chunk": false
+ },
+ {
+  "text": "Whether this report records baseline behavior from before the fix, such as reproducing a bug before pushing the fix. Baseline reports do not mark the pull request as failed",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "y:qM(500).describe(`One or two sentences on what the agent checked and what it found`),baseline:vt().describe(`Whether this report records baseline behavior from before the fix, such as reproducing a bug before pushing t",
+  "new_chunk": false
+ },
+ {
+  "text": ",originalLines:e===void 0?[]:ZX.splitIntoLines(e),modifiedSource:t??",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "id 0)return;let n={original:{sourceLines:{},rows:[]},modified:{sourceLines:{},rows:[]}},r={originalSource:e??``,originalLines:e===void 0?[]:ZX.splitIntoLines(e),modifiedSource:t??``,modifiedLines:t===void 0?[]:ZX.splitIn",
+  "new_chunk": false
+ },
+ {
+  "text": ",modifiedLines:t===void 0?[]:ZX.splitIntoLines(t),language:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "ines:{},rows:[]}},r={originalSource:e??``,originalLines:e===void 0?[]:ZX.splitIntoLines(e),modifiedSource:t??``,modifiedLines:t===void 0?[]:ZX.splitIntoLines(t),language:`plaintext`};return e===void 0||t===void 0?YX.proc",
+  "new_chunk": false
+ },
+ {
+  "text": ":e.slaStatus===vs.Status.Breached?t?.compact?Yr(new Date,e.slaBreachesAt,n):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "iled?`Failed by ${Yr(e.completedAt,e.slaBreachesAt,n)}`:`Achieved ${Yr(e.slaBreachesAt,e.completedAt,n)} early`:e.slaStatus===vs.Status.Breached?t?.compact?Yr(new Date,e.slaBreachesAt,n):`Breached by ${Yr(new Date,e.slaB",
+  "new_chunk": false
+ },
+ {
+  "text": ":t?.compact?Yr(e.slaBreachesAt,new Date,n):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "===vs.Status.Breached?t?.compact?Yr(new Date,e.slaBreachesAt,n):`Breached by ${Yr(new Date,e.slaBreachesAt,n)}`:t?.compact?Yr(e.slaBreachesAt,new Date,n):`${Yr(e.slaBreachesAt,new Date,n)} remaining`}static getTooltipTex",
+  "new_chunk": false
+ },
+ {
+  "text": "Model name is undefined in findBySlugId",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "tePlaceholderModel(e,t)}findBySlugId(e,t,r=qB.noArchivedModels){if(!t)return;let i=e.modelName;if(!i){M.error(`Model name is undefined in findBySlugId`,void 0,{slugId:t});return}let a;switch(r){case qB.noArchivedModels:a",
+  "new_chunk": false
+ },
+ {
+  "text": "):void 0,transformOrigin:l,pointerEvents:t===Z_.open?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "(_.current=!0)}}),x=mc([m],p,f),S=(0,J.jsx)(u,{style:{opacity:b.opacity,transform:l?b.scale.to(e=>`scale(${e})`):void 0,transformOrigin:l,pointerEvents:t===Z_.open?void 0:`none`,maxHeight:`var(${J_})`,overflow:`var(${Y_}",
+  "new_chunk": false
+ },
+ {
+  "text": "Current state:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "},[]),a=q.useCallback(function(t,r){n.enableLogging&&(console.log(r.action.type,r.action.payload),console.log(`Current state: `,t.state)),Yx=[];try{let a=e(t.state,r.action,i),o=t.lastAppliedContiguousUpdate,s=t.effects|",
+  "new_chunk": false
+ },
+ {
+  "text": "Next state:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "ContiguousUpdate,s=t.effects||[];return o+1===r.updateCount&&(o++,s.push(...Yx)),n.enableLogging&&console.log(`Next state: `,a),{state:a,lastAppliedContiguousUpdate:o,effects:s}}finally{Yx=null}},[e]),[o,s]=q.useReducer(",
+  "new_chunk": false
+ },
+ {
+  "text": ",...hOe,\"aria-label\":i,\"aria-describedby\":A?k:void 0,value:d??",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "O,placeholder:A?void 0:i,faded:!S,afterLeadingContent:A,spellCheck:`false`,autoComplete:`off`,autoCorrect:`off`,...hOe,\"aria-label\":i,\"aria-describedby\":A?k:void 0,value:d??``,onChange:t,onKeyDown:ne,onKeyUp:u,onClick:ee",
+  "new_chunk": false
+ },
+ {
+  "text": "Merge cells",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "er`,icon:(0,J.jsx)(y4e,{}),applicable:i(e.view.state),execute:PE(e.view,$T(i))}}function D4e(e){return[{label:`Merge cells`,icon:(0,J.jsx)(jC,{}),command:Y1e(x4e.mergeCells())},{label:`Unmerge cells`,icon:(0,J.jsx)(Eg,{}",
+  "new_chunk": false
+ },
+ {
+  "text": "Unmerge cells",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "(i))}}function D4e(e){return[{label:`Merge cells`,icon:(0,J.jsx)(jC,{}),command:Y1e(x4e.mergeCells())},{label:`Unmerge cells`,icon:(0,J.jsx)(Eg,{}),command:Y1e(x4e.unmergeCells())}].map(({command:t,...n})=>({...n,applica",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,className:s,style:c,sx:[nut.panel,!n&&!!i&&cs[t??",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "tBorder:a,skipElevation:o,className:s,style:c,sx:l,...u}=e,d=(0,J.jsx)(Y,{...u,\"data-highlight-border\":a?`true`:void 0,className:s,style:c,sx:[nut.panel,!n&&!!i&&cs[t??`bgBorderFaint`],!!i&&!r&&rut[i],a!==void 0&&nut.hig",
+  "new_chunk": false
+ },
+ {
+  "text": "Best matches",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "tions.filter(e=>SP.isSearchFilter(e.action)||u.has(e))}:e),p=o.findLastIndex(e=>s.includes(e))+1,m=i.length>1?`Best matches`:`Best match`;return[...e.group({...Xyt,title:m},i),...f.slice(0,p),...e.group(Zyt,d),...f.slice",
+  "new_chunk": false
+ },
+ {
+  "text": "Best match",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": ">SP.isSearchFilter(e.action)||u.has(e))}:e),p=o.findLastIndex(e=>s.includes(e))+1,m=i.length>1?`Best matches`:`Best match`;return[...e.group({...Xyt,title:m},i),...f.slice(0,p),...e.group(Zyt,d),...f.slice(p)]}static fin",
+  "new_chunk": false
+ },
+ {
+  "text": "More matches",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "estMatchMentions`,title:`Best match`,subActions:[]},Zyt={actionType:`subactions`,id:`moreMatchMentions`,title:`More matches`,subActions:[]},cF;(function(e){function t(e){return e!==void 0&&(e.actionType===`root`||e.actio",
+  "new_chunk": false
+ },
+ {
+  "text": ":e instanceof Mu?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "ll]}),(0,J.jsxs)(aA,{align:`center`,sx:qI.propertiesSection,children:[a,o]})]})},MCt=e=>e instanceof xp?`issue`:e instanceof Mu?`initiative`:`project`,NCt=e=>e instanceof xp?(0,J.jsx)(Sg,{size:12}):e instanceof Mu?(0,J.j",
+  "new_chunk": false
+ },
+ {
+  "text": "?Pr(e,t.color.purpleBase):void 0,d:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "{let t=Ea();return(0,J.jsx)(N,{...e,children:(0,J.jsx)(`svg`,{children:(0,J.jsx)(`path`,{fill:e.color===`brand`?Pr(e,t.color.purpleBase):void 0,d:`M6.44179 8.00397C6.25955 8.49376 6.16846 9.13456 6.16846 9.92639C6.16846 ",
+  "new_chunk": false
+ },
+ {
+  "text": ":t.organization.canAccessAppAutomations?e.getAvailabilityDisabledReason(t,n.isLoop&&Td.getAutomationExecutionMode(n)===Sl.agent?n.team:void 0):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": ".type===su.triage?t.organization.canAccess(Nc.triageRules)?void 0:`Triage rules are not available on your plan`:t.organization.canAccessAppAutomations?e.getAvailabilityDisabledReason(t,n.isLoop&&Td.getAutomationExecution",
+  "new_chunk": false
+ },
+ {
+  "text": "in e?cu.status(e.issue):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "9858 13.8002C9.61198 13.8002 9.29858 13.4868 9.29858 13.1002Z`})]})})}var NV=K(function(e){let t=Ea(),n=`issue`in e?cu.status(e.issue):`status`in e?e.status:void 0,r={style:e.style};switch(n){case Tp.Status.Breached:retu",
+  "new_chunk": false
+ },
+ {
+  "text": ",hu(e)?e.userPresentableMessage:e instanceof Error?e.message:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "ess,`Admin job started`,`${t.name} has been started`).show()}catch(e){new B(H.error,`Failed to start admin job`,hu(e)?e.userPresentableMessage:e instanceof Error?e.message:`Something went wrong`).show()}}}),a=t.filter(e=",
+  "new_chunk": false
+ },
+ {
+  "text": "Disable service worker caching",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "vel===Pl.verbose,group:Q,image:null,execute:e=>{e.store.settings.loggingLevel=Pl.verbose}}]},wqt={id:P(),name:`Disable service worker caching`,group:Q,selected:e=>e.store.settings.disableServiceWorkerCaching??!1,execute:",
+  "new_chunk": false
+ },
+ {
+  "text": "Change lazy mode instantiation settings…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "eServiceWorkerCaching!==!0||void 0,Rd.forceRefresh(`toggle-service-worker-caching-action`)}},Tqt={id:P(),name:`Change lazy mode instantiation settings…`,detail:e=>`Currently ${Eqt(e.store.settings.lazyModelInstantiationS",
+  "new_chunk": false
+ },
+ {
+  "text": ",n=hu(e)&&/already exists/i.test(e.userPresentableMessage??",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "GitHub integration`,{error:e});let t=hu(e)?e.userPresentableMessage:`Could not create stub GitHub integration.`,n=hu(e)&&/already exists/i.test(e.userPresentableMessage??``)?`${t} Refresh local database if you still can'",
+  "new_chunk": false
+ },
+ {
+  "text": ",detail:(e instanceof jd?e.userPresentableMessage:e.message)??e.message,asyncId:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "})}let s=r.length===0&&o?[o]:r;c&&cV.cache.set(c,s),yield[...s]}catch(e){return yield[{name:`An error occurred`,detail:(e instanceof jd?e.userPresentableMessage:e.message)??e.message,asyncId:`error`,skipFilterScoring:!0,",
+  "new_chunk": false
+ },
+ {
+  "text": "Allow data retention?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "cyUrl===e.policyUrl}static async request(t,n={}){if(await new nd({cancelButtonTitle:n.cancelButtonTitle,title:`Allow data retention?`,description:`This model isn’t covered by zero data retention. Coding session data is r",
+  "new_chunk": false
+ },
+ {
+  "text": "This model isn’t covered by zero data retention. Coding session data is retained under the provider’s data retention policy. You’ll only be asked once.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "uest(t,n={}){if(await new nd({cancelButtonTitle:n.cancelButtonTitle,title:`Allow data retention?`,description:`This model isn’t covered by zero data retention. Coding session data is retained under the provider’s data re",
+  "new_chunk": false
+ },
+ {
+  "text": "Unable to save data retention agreement",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "find(e=>!r.has(e))??i?.at(-1);if(a)try{if(await a.result({waitForSync:!1})===ta.offlined)return new B(H.error,`Unable to save data retention agreement`,`You appear to be offline`).show(),!1}catch(e){return new B(H.error,",
+  "new_chunk": false
+ },
+ {
+  "text": "You appear to be offline",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "await a.result({waitForSync:!1})===ta.offlined)return new B(H.error,`Unable to save data retention agreement`,`You appear to be offline`).show(),!1}catch(e){return new B(H.error,`Unable to save data retention agreement`,",
+  "new_chunk": false
+ },
+ {
+  "text": "Model not allowed",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "!1;case`optIn`:return e.request(t);default:return d(r)}}static async showBlockedDialog(e){await new nd({title:`Model not allowed`,description:`Your workspace enforces zero data retention and doesn’t allow ${BG.label(e)}.",
+  "new_chunk": false
+ },
+ {
+  "text": "Unable to resolve the chat’s default model",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "ait a:gl.parse((await L8t(o.graphQLClient,n.codingEnvironmentId)).linearAgentDefaultModel));if(!l)throw Error(`Unable to resolve the chat’s default model`);if(r?.())return!1;let u=!!n.codingEnvironmentId,d=await e.confir",
+  "new_chunk": false
+ },
+ {
+  "text": "Select people…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "=(!(n instanceof Cl)&&(F.isLinearReviewer(n)||hM.isAgentOnPullRequests(t,n)));return{id:P(),name:e===`people`?`Select people…`:e===`agents`?`Select agents…`:`Select reviewers…`,group:QF,image:(0,J.jsx)(Mg,{icon:`ChatLine",
+  "new_chunk": false
+ },
+ {
+  "text": "Select agents…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "earReviewer(n)||hM.isAgentOnPullRequests(t,n)));return{id:P(),name:e===`people`?`Select people…`:e===`agents`?`Select agents…`:`Select reviewers…`,group:QF,image:(0,J.jsx)(Mg,{icon:`ChatLine`}),keyboardShortcut:e?void 0:",
+  "new_chunk": false
+ },
+ {
+  "text": "Select reviewers…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "M.isAgentOnPullRequests(t,n)));return{id:P(),name:e===`people`?`Select people…`:e===`agents`?`Select agents…`:`Select reviewers…`,group:QF,image:(0,J.jsx)(Mg,{icon:`ChatLine`}),keyboardShortcut:e?void 0:{key:`r`,shift:!0",
+  "new_chunk": false
+ },
+ {
+  "text": "Merge status is not known yet. Try again in a moment.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "et r=await O_n(e,t),i=t.mergeStatus===Wo.ready||t.isReadyToMergeForViewer;if(!i&&!k_n(t,r)){new B(H.error,Dgn,`Merge status is not known yet. Try again in a moment.`).show();return}let a=i?FX(e)??Ign(t):p_n(e)?m_n(e,t):S",
+  "new_chunk": false
+ },
+ {
+  "text": "Link deleted",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "it e.deleteTransaction?.undoTransaction().result()}))},async()=>{a()}),a(),Yz.showUndoToast(e.store,H.success,`Link deleted`,{icon:(0,J.jsx)(cx,{})})}},Dkn=hK({modelClass:G,modelName:`project`,actionGroup:GF,maxLength:xl",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,group:GF,image:null,skipFilterScoring:!0,actionVerb:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "sHoisting:{hoist:!0},subActions:()=>[{name:`Create channel `,detail:e=>e.searchInput?`#${e.searchInput.trim()}`:void 0,group:GF,image:null,skipFilterScoring:!0,actionVerb:`Create`,hideInMenuRoot:!0,applicable:e=>!!e.sear",
+  "new_chunk": false
+ },
+ {
+  "text": ",x=[b,await y4.describe(e,t,b?e.length===1?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "ength>0?`${D2n(m,v)} ${m.length===1?`doesn’t`:`don’t`} have access to ${n}, so they’ll lose access to ${y}.`:``,x=[b,await y4.describe(e,t,b?e.length===1?`it`:`they`:void 0)??``];_&&x.push(_),p.length>0&&x.push(`${D2n(p,",
+  "new_chunk": false
+ },
+ {
+  "text": ",o=await y4.describe(e,t,e.length===1?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "describe(v4.change(e,t),n,e[0].store.user.settings),a=`Everyone with access to ${n} will be able to open ${r}.`,o=await y4.describe(e,t,e.length===1?`it`:`they`);return await new nd({title:`Move to ${n}?`,description:v4.",
+  "new_chunk": false
+ },
+ {
+  "text": ",i=await H1.countForMove(e),a=i>0?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "se`:`Everyone with access to ${n.length>2?`${n.slice(0,2).join(`, `)} and ${n.length-2} more`:n.join(` and `)}`,i=await H1.countForMove(e),a=i>0?` ${H1.moveSentence(i)}`:``;return await new nd({title:`Move to My document",
+  "new_chunk": false
+ },
+ {
+  "text": ",e instanceof jd&&e.userError?e.userPresentableMessage??e.message:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "g approval, then retry this rollout in Linear.`).show()}catch(e){new B(H.error,`Could not change rollout stage`,e instanceof jd&&e.userError?e.userPresentableMessage??e.message:`Please try again.`).show()}return}t.rollou",
+  "new_chunk": false
+ },
+ {
+  "text": "Could not move to project",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "async move(e,t,n){try{await VP.moveToProject(e,t,n)}catch(e){let t=e instanceof Error?$o(e):bfe;new B(H.error,`Could not move to project`,t).show()}}static#e=cfr=()=>(this.moveToProject={name:`Move to project…`,image:(0,",
+  "new_chunk": false
+ },
+ {
+  "text": ",onReopen:f.hasPage?N:void 0,children:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useIssueBuildPicks.js",
+  "ctx": ".backend??e,_=ee===`opencode`||ee===`antigravity`,v=null,w=null,T=null;return f?(v=(0,J.jsx)(Y,{tone:`progress`,onReopen:f.hasPage?N:void 0,children:`Finish in your browser`}),w=(0,J.jsx)(X,{\"aria-label\":`Cancel signing ",
+  "new_chunk": false
+ },
+ {
+  "text": "Couldn't check",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useIssueBuildPicks.js",
+  "ctx": "ed`,children:a.enabled?`On`:`Off`}),T=$(a)):c&&k.agentCheckFailedFor(a)?(v=(0,J.jsx)(Y,{tone:`error`,children:`Couldn't check`}),w=(0,J.jsx)(X,{\"aria-label\":`Check ${s} again`,disabled:u,onClick:()=>void d(),children:`Tr",
+  "new_chunk": false
+ },
+ {
+  "text": "In a terminal, run acp --login with the Antigravity executable and environment that the settings file gives this agent, then check again",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useIssueBuildPicks.js",
+  "ctx": "y ${s} sign-in command`,language:n===`win32`?`plaintext`:`bash`})]}):(0,J.jsx)(Z,{children:ee===`antigravity`?`In a terminal, run acp --login with the Antigravity executable and environment that the settings file gives t",
+  "new_chunk": false
+ },
+ {
+  "text": "In a terminal, run auth login with the OpenCode executable and environment that the settings file gives this agent, then check again",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useIssueBuildPicks.js",
+  "ctx": "in with the Antigravity executable and environment that the settings file gives this agent, then check again`:`In a terminal, run auth login with the OpenCode executable and environment that the settings file gives this ",
+  "new_chunk": false
+ },
+ {
+  "text": "Local agents run on macOS, Linux, and Windows. Run this command in a terminal on one of those computers.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useIssueBuildPicks.js",
+  "ctx": "bridge.platform)?`Update the desktop app to set up local agents from here, or run this command in a terminal`:`Local agents run on macOS, Linux, and Windows. Run this command in a terminal on one of those computers.`:`Ru",
+  "new_chunk": false
+ },
+ {
+  "text": "Run coding agents on your computer, using the subscriptions you already have",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useIssueBuildPicks.js",
+  "ctx": "l`:`Local agents run on macOS, Linux, and Windows. Run this command in a terminal on one of those computers.`:`Run coding agents on your computer, using the subscriptions you already have`;let c=t.find(e=>e.targets.lengt",
+  "new_chunk": false
+ },
+ {
+  "text": "No agents turned on",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useIssueBuildPicks.js",
+  "ctx": "`connected`?(0,J.jsx)(Y,{tone:`good`,children:`Connected`}):n===`noAgents`?(0,J.jsx)(Y,{tone:`muted`,children:`No agents turned on`}):(0,J.jsx)(Y,{tone:`progress`,children:`Waiting to connect`}),(0,J.jsxs)(Ee,{intro:s,do",
+  "new_chunk": false
+ },
+ {
+  "text": "Waiting to connect",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useIssueBuildPicks.js",
+  "ctx": "==`noAgents`?(0,J.jsx)(Y,{tone:`muted`,children:`No agents turned on`}):(0,J.jsx)(Y,{tone:`progress`,children:`Waiting to connect`}),(0,J.jsxs)(Ee,{intro:s,done:n===`connected`?r:void 0,children:[n===`noAgents`?(0,J.jsxs",
+  "new_chunk": false
+ },
+ {
+  "text": "Sign in to an agent from a terminal on the computer that connected",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useIssueBuildPicks.js",
+  "ctx": "==`noAgents`?(0,J.jsxs)(T,{column:!0,gap:8,children:[(0,J.jsx)(m,{variant:`small`,color:`labelMuted`,children:`Sign in to an agent from a terminal on the computer that connected`}),(0,J.jsx)(ue,{variant:`dialog`,platform",
+  "new_chunk": false
+ },
+ {
+  "text": ",hasValue:!0,tooltip:K?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useIssueBuildPicks.js",
+  "ctx": ">m({codingEnvironmentId:e,model:K}))},{label:`Build model`,icon:b.icon(pe),value:pe?b.label(pe):`Default model`,hasValue:!0,tooltip:K?void 0:`Use the workspace's default model`,menu:{id:Xe,name:`Build model`,...Ge,subAct",
+  "new_chunk": false
+ },
+ {
+  "text": "&&t?.slackSyncMetadata?.commentSource===Ae.Slack,r=e instanceof E?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AgentCommentElicitationReplyInput.js",
+  "ctx": ":`purpleText`,children:`linked`})}var hr=q(function({comment:e,sourceMetadata:t}){let n=t?.type===`integration`&&t?.slackSyncMetadata?.commentSource===Ae.Slack,r=e instanceof E?`labelFaint`:`labelMuted`,i=xe(be.rootMessa",
+  "new_chunk": false
+ },
+ {
+  "text": "Customer signal ·",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AgentPanelItem.js",
+  "ctx": "equest · Important`:`Customer request`,a=t.body;break;case`customerSignal`:i=(0,J.jsxs)(J.Fragment,{children:[`Customer signal · `,(0,J.jsx)(`span`,{className:`sx-1hxkn4z sx-11mg1s0`,children:t.title})]}),a=t.body;break;",
+  "new_chunk": false
+ },
+ {
+  "text": "This document changed. No edits were undone or redone",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AgentPanelItem.js",
+  "ctx": "f(!d||!u||b.current||!(x?_:g))return;let e=u.liveContentData?.(),t=x?f:p;if(e&&(!t||!ec(e,t)))new Ln(Jn.error,`This document changed. No edits were undone or redone`).show();else{b.current=!0,y(x?`redo`:`undo`);try{let e",
+  "new_chunk": false
+ },
+ {
+  "text": "Couldn’t update the agent edit",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AgentPanelItem.js",
+  "ctx": "onversationTurnId,documentContentId:u.id,redo:x});await o.syncClient.waitUntilSyncId(e)}catch{new Ln(Jn.error,`Couldn’t update the agent edit`).show()}finally{b.current=!1,y(void 0)}}},C=()=>{o.invalidateRejectedHydratio",
+  "new_chunk": false
+ },
+ {
+  "text": "Couldn’t load document edit actions",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AgentPanelItem.js",
+  "ctx": ",gap:8,sx:Mw.controlInset(t),children:[(0,J.jsx)(B,{variant:`small`,color:`labelMuted`,role:`status`,children:`Couldn’t load document edit actions`}),(0,J.jsx)(uo,{variant:`borderless`,size:`small`,onClick:n,children:`Re",
+  "new_chunk": false
+ },
+ {
+  "text": "Release notes generated",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AgentPanelItem.js",
+  "ctx": "case`cycleStarted`:return`Cycle starts`;case`cycleEnded`:return`Cycle ends`;case`releaseNotesGenerated`:return`Release notes generated`;default:return}}function CE(e,t){if(!t)return!1;switch(e){case M.issue:return t!==`I",
+  "new_chunk": false
+ },
+ {
+  "text": "?PE.destination(r.model,t):void 0,o=PE.hasTooltip(n),s=[a?.path??i,n.header??",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AgentPanelItem.js",
+  "ctx": "D=(class e{static actions(t,n){return n.map(n=>{let{description:r}=n,i=PE.groupPlainText(n),a=r.kind===`entity`?PE.destination(r.model,t):void 0,o=PE.hasTooltip(n),s=[a?.path??i,n.header??``,...n.items.map(e=>`${e.id}:${",
+  "new_chunk": false
+ },
+ {
+  "text": ",e),new Ln(Jn.error,t.length===1?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AgentPanelItem.js",
+  "ctx": "graphQLClient,{conversationId:e.id,subscriptionIds:t})}catch(e){ar.error(`Failed to cancel agent subscriptions`,e),new Ln(Jn.error,t.length===1?`Couldn’t cancel subscription`:`Couldn’t cancel subscriptions`,Ot(e)).show()",
+  "new_chunk": false
+ },
+ {
+  "text": ",interactive:!0,transitionDelay:150,tooltipStyle:rO,contentStyle:iO,clickToOpen:!0,tabIndex:o?void 0:0,role:o?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AgentPanelItem.js",
+  "ctx": "turn(0,J.jsx)(ac,{contentFactory:()=>(0,J.jsx)(ZD,{steps:t,running:n,header:r}),disabled:o,position:`top-start`,interactive:!0,transitionDelay:150,tooltipStyle:rO,contentStyle:iO,clickToOpen:!0,tabIndex:o?void 0:0,role:o",
+  "new_chunk": false
+ },
+ {
+  "text": "Update the desktop app to connect additional workspaces",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LocalAgentRows.js",
+  "ctx": "AgentSignIn().catch(V)??Promise.resolve(void 0),[C]),pe=L.useCallback(async()=>{if(!w)return{success:!1,error:`Update the desktop app to connect additional workspaces`};let t=z.get(e);if(t)return t;b(!0);let n=w.connectW",
+  "new_chunk": false
+ },
+ {
+  "text": "Update the desktop app to disconnect workspaces",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LocalAgentRows.js",
+  "ctx": "elConnectWorkspace().catch(V),T.current&&R()},[R,w]),he=L.useCallback(async e=>{if(!w)return{success:!1,error:`Update the desktop app to disconnect workspaces`};S(!0);try{return await w.disconnectWorkspace(e).catch(B)}fi",
+  "new_chunk": false
+ },
+ {
+  "text": "Edit models",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LocalAgentRows.js",
+  "ctx": "dingModelVisibility,i=await c.show((0,H.jsx)(oe,{target:t,list:n,initial:J.read(r,t,n)}),{width:620,ariaLabel:`Edit models`,focusTrapOptions:{clickOutsideDeactivates:!0}});i&&(e.settings.localCodingModelVisibility=J.save",
+  "new_chunk": false
+ },
+ {
+  "text": "Edit models…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LocalAgentRows.js",
+  "ctx": "]),n.user.settings?.localCodingModelVisibility,t);return r.models.length===0?null:(0,H.jsx)(h,{actions:[{name:`Edit models…`,image:(0,H.jsx)(q,{}),group:w,execute:()=>void ae.show(n.user,t,r)}],menuPosition:`bottom-right",
+  "new_chunk": false
+ },
+ {
+  "text": ":d.hasPermission(L.teamManagement,n)?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/McpConnectorConnection.js",
+  "ctx": "is connector`}let d=t.team;return d?d.isReadOnly?`You cannot reconnect MCP connectors in ${d.isReadOnly} teams`:d.hasPermission(L.teamManagement,n)?void 0:`You do not have permission to reconnect this connector`:n.hasPer",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,group:N,image:null,skipFilterScoring:!0,actionVerb:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/ProjectDetailComponents.js",
+  "ctx": "ting:{hoist:!0},subActions:()=>[{name:`Set channel name to `,detail:e=>e.searchInput?`#${e.searchInput.trim()}`:void 0,group:N,image:null,skipFilterScoring:!0,actionVerb:`Set`,hideInMenuRoot:!0,applicable:e=>!!e.searchIn",
+  "new_chunk": false
+ },
+ {
+  "text": "This session’s model isn’t covered by zero data retention. Agree to data retention to continue.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CodeWidget.js",
+  "ctx": "n:(0,H.jsx)(ha,{agentSession:t})}):(0,H.jsx)(fa,{status:`waiting`,label:z.labels.needsOptIn,description:{text:`This session’s model isn’t covered by zero data retention. Agree to data retention to continue.`},action:(0,H",
+  "new_chunk": false
+ },
+ {
+  "text": ":t.hasPermission(g.integrationCreation)?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useAddMcpConnectorAction.js",
+  "ctx": "n n?n.hasPermission(m.teamManagement,t)?void 0:`You do not have permission to add MCP connectors for this team`:t.hasPermission(g.integrationCreation)?void 0:`You do not have permission to add MCP connectors for this wor",
+  "new_chunk": false
+ },
+ {
+  "text": "File contents are unavailable while the coding session's sandbox is stopped",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/FileDiffBody.js",
+  "ctx": ".jsx)(re,{size:16,color:n?`labelMuted`:`redText`}),(0,X.jsx)(m,{variant:`small`,color:`labelMuted`,children:n?`File contents are unavailable while the coding session's sandbox is stopped`:e?`Failed to load file content`:",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0),E=!!s?.isCommitting,D=C&&s&&!xr.hasOtherUnresolvedSuggestions(h,s,r),ee=E?br.committingMessage:w??(s&&br.resolveExpectedHeadSha(s.dirtyFileSessions,h.headSha)===void 0?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestComment.js",
+  "ctx": "`:void 0):`Open this in Reviews to apply the change`,T=p?`Applying change…`:w??(C?`Applied to your Diff draft.`:void 0),E=!!s?.isCommitting,D=C&&s&&!xr.hasOtherUnresolvedSuggestions(h,s,r),ee=E?br.committingMessage:w??(s",
+  "new_chunk": false
+ },
+ {
+  "text": "Connect Slack to let Linear Agent read messages and post results in public channels, configured private channels, and direct messages to users.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/McpConnectorDirectoryDialog.js",
+  "ctx": "`Updates in channels and direct messages`,get overview(){return d.isEnabled(d.loopsPrivateSlackChannelGrants)?`Connect Slack to let Linear Agent read messages and post results in public channels, configured private chann",
+  "new_chunk": false
+ },
+ {
+  "text": "Open a Linear Agent chat and try again",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TriageAutopilotContext.js",
+  "ctx": ".attachment(n,r,i))}return c!==`inserted`&&c!==`cancelled`&&new o(s.error,`Couldn't add the autopilot result`,`Open a Linear Agent chat and try again`).show(),c}static text(t,n,r){let i=[`Triage autopilot investigation o",
+  "new_chunk": true
+ },
+ {
+  "text": "Gather more information",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TriageAutopilotContext.js",
+  "ctx": "{t}: ${e.finding}${n}`});i.push(`## Evidence\\n${e.join(` `)}`)}let s=n.recommendation.action===_.fix?`Fix it`:`Gather more information`;i.push(`## Recommendation\\n${s}. ${n.recommendation.reason}`),r&&i.push(`## Fix\\n[${",
+  "new_chunk": true
+ },
+ {
+  "text": "Hide investigation",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/DuplicatedByIcon.js",
+  "ctx": ":y?T?.working:g&&Q.text(i,g),M=x?.fix?.pullRequestId,N=f&&!!x&&u,P=f&&x?{toggle:()=>d(e=>!e),isOpen:N,label:N?`Hide investigation`:`Show investigation`}:l&&{toggle:l.toggle,isOpen:l.isOpen,label:l.isOpen?`Hide chat`:`Ope",
+  "new_chunk": false
+ },
+ {
+  "text": "Show investigation",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/DuplicatedByIcon.js",
+  "ctx": "xt(i,g),M=x?.fix?.pullRequestId,N=f&&!!x&&u,P=f&&x?{toggle:()=>d(e=>!e),isOpen:N,label:N?`Hide investigation`:`Show investigation`}:l&&{toggle:l.toggle,isOpen:l.isOpen,label:l.isOpen?`Hide chat`:`Open in chat`},F=p?.inve",
+  "new_chunk": false
+ },
+ {
+  "text": "Hide chat",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/DuplicatedByIcon.js",
+  "ctx": "sOpen:N,label:N?`Hide investigation`:`Show investigation`}:l&&{toggle:l.toggle,isOpen:l.isOpen,label:l.isOpen?`Hide chat`:`Open in chat`},F=p?.investigationConversationId,I=(v||!!g)&&!h?.isActive&&!y&&!r.guest&&!t.isRead",
+  "new_chunk": false
+ },
+ {
+  "text": "Get 1 approval",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestMergeWidget.js",
+  "ctx": "iredApprovingReviewCount,1),n=Math.max(e-t.approvalCount,1);r.push({id:`approval`,kind:`approval`,title:n===1?`Get 1 approval`:`Get ${n} approvals`,count:n})}let c=t.checks.filter(e=>e.status===j.failed||e.status===j.can",
+  "new_chunk": false
+ },
+ {
+  "text": ",\"aria-valuemin\":0,\"aria-valuemax\":Math.max(0,z.length-1),\"aria-valuenow\":L===void 0?void 0:z.indexOf(L),\"aria-valuetext\":se??(z.length>0?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/MetricTimeSeriesGraphShouldBeLazyLoaded.js",
+  "ctx": "der`,tabIndex:z.length>0?0:-1,\"aria-label\":`Metric graph${g===void 0?``:` with an alert threshold of ${P(g)}`}`,\"aria-valuemin\":0,\"aria-valuemax\":Math.max(0,z.length-1),\"aria-valuenow\":L===void 0?void 0:z.indexOf(L),\"ari",
+  "new_chunk": true
+ },
+ {
+  "text": "No samples",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/MetricTimeSeriesGraphShouldBeLazyLoaded.js",
+  "ctx": "aluenow\":L===void 0?void 0:z.indexOf(L),\"aria-valuetext\":se??(z.length>0?`Use the arrow keys to read samples`:`No samples`),...t([w.hoverArea(b.left,b.top,B,V),w.focusRing,s.insetOutline]),onMouseMove:ae,onMouseLeave:()=",
+  "new_chunk": true
+ },
+ {
+  "text": ",\"aria-describedby\":!f&&tt?St:void 0,className:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AutomationPage.js",
+  "ctx": "ge:Ue,onConversationStarted:_t})}):null,(0,Y.jsx)(`fieldset`,{disabled:U,\"aria-label\":`${z.singular()} trigger`,\"aria-describedby\":!f&&tt?St:void 0,className:`sx-euugli sx-1ghz6dp sx-1717udv sx-c342km`,children:(0,Y.jsxs",
+  "new_chunk": false
+ },
+ {
+  "text": "Save & enable",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AutomationPage.js",
+  "ctx": "en:rt&&ot?`Saving…`:`Dry run`})}),(0,Y.jsx)(L,{size:`medium`,disabled:B,onClick:Nn,children:rt&&!ot?`Saving…`:`Save & enable`})]}):(0,Y.jsx)(L,{size:`medium`,disabled:B,onClick:Nn,children:rt?`Creating…`:`Create ${z.sing",
+  "new_chunk": false
+ },
+ {
+  "text": "Linking Claude organization…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/DesktopNavigatorRouteHandler.js",
+  "ctx": "t),!0}catch{return!1}}static#e=z=()=>(this.ROUTES=[{path:x.CALLBACK_PATH,handler:x.handleAuth,progressMessage:`Linking Claude organization…`},{path:`/connect/github/`,workspaceService:l.github,handler:C.handleWorkspaceAu",
+  "new_chunk": false
+ },
+ {
+  "text": "Resize signal list",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/IssueList.js",
+  "ctx": "ResizerIndicator,tooltip:(0,Q.jsx)(Pn,{showClickToCollapseTooltip:!1}),portalTooltip:!0,keyboardResize:{label:`Resize signal list`,value:t,min:lu.default,max:n,onResize:i}})}var lu=(class e{static max(t){let n=t===void 0",
+  "new_chunk": false
+ },
+ {
+  "text": "Row ordering",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/ProjectViewOptions.js",
+  "ctx": "entLabelGroupId:J}),[yn,Cn]=K(M,{key:`projectGroupOrdering`,fallback:`name`}),Tn=We(`project`),Dn=L===`board`?`Row ordering`:`Sub-group ordering`,On=Tn.find(e=>e.value===yn)?.label,Nn=Z.useRef(null),Pn=R===`project`?(0,Q",
+  "new_chunk": false
+ },
+ {
+  "text": "Sub-group ordering",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/ProjectViewOptions.js",
+  "ctx": ":J}),[yn,Cn]=K(M,{key:`projectGroupOrdering`,fallback:`name`}),Tn=We(`project`),Dn=L===`board`?`Row ordering`:`Sub-group ordering`,On=Tn.find(e=>e.value===yn)?.label,Nn=Z.useRef(null),Pn=R===`project`?(0,Q.jsx)(Wt,{canCh",
+  "new_chunk": false
+ },
+ {
+  "text": "Failed to open agent session in Agent pane",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/EntityAgentPane.js",
+  "ctx": "urn}if(!n)return;let o=K.current;P.replace(i,o?.type===`session`?o.agentSession.id:void 0)}).catch(e=>b.error(`Failed to open agent session in Agent pane`,e,{entityId:f.id})),()=>{a=!1}},[f,X,l.hash,l.key,l.pathname,l.se",
+  "new_chunk": false
+ },
+ {
+  "text": ",\"aria-expanded\":!0,\"aria-controls\":u,\"aria-activedescendant\":T,readOnly:n,\"aria-disabled\":n||void 0,onKeyDown:ne,placeholder:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LoopTemplateLibrary.js",
+  "ctx": "retched:!0,noBorder:!0,sx:Rt.searchInput,\"aria-label\":`Search teams`,role:`combobox`,\"aria-autocomplete\":`list`,\"aria-expanded\":!0,\"aria-controls\":u,\"aria-activedescendant\":T,readOnly:n,\"aria-disabled\":n||void 0,onKeyDow",
+  "new_chunk": false
+ },
+ {
+  "text": ",optionHint:t instanceof _i&&t.hasParentDefinition?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/IssueDetailsPaneSidebar.js",
+  "ctx": "n})}):null}return(0,Y.jsx)(so,{children:(0,Y.jsx)(oa,{viewPreferences:t.viewPreferences,ordering:`viewOrdering`,optionHint:t instanceof _i&&t.hasParentDefinition?`add as sub-issue`:void 0,children:(0,Y.jsx)(Gp,{provider:",
+  "new_chunk": false
+ },
+ {
+  "text": "Select pull request",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/ReviewsList.js",
+  "ctx": ")(m,{name:M,sx:[Q.cellContentContainer,a&&Q.listCellContainerWithCheckbox],children:[a&&i?(0,X.jsx)(on,{title:`Select pull request`,selection:n,highlighted:r,onSelect:()=>i(t)}):null,(0,X.jsx)(ln,{model:t,...o})]})})})})",
+  "new_chunk": false
+ },
+ {
+  "text": "The session already runs at this speed",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useAgentSessionItems.js",
+  "ctx": "`,title:n.name,keywords:[`fast`,`speed`,...n.id?[n.id]:[]],detail:r?`Current`:void 0,score:1,disabledReason:r?`The session already runs at this speed`:Re.busyReason(t),actionType:`execute`,execute:()=>{e.setSpeed(t,i.mod",
+  "new_chunk": false
+ },
+ {
+  "text": "&&d.restartedAt?Date.parse(d.restartedAt):void 0,g=t&&!t.isArtificialAgentSessionRoot?t:void 0,_=(e.status===oe.pending||e.status===oe.active)&&!e.hasPendingStopRequest&&!e.isDismissed&&!e.pendingAuthElicitation,v=e.status===oe.pending?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useAgentSessionItems.js",
+  "ctx": ",e.agentActivities.isHydrated()),d=e.modelSelection,f=Ee(p.isNonDefault(d)?e:void 0),m=d?.kind===`userOverride`&&d.restartedAt?Date.parse(d.restartedAt):void 0,g=t&&!t.isArtificialAgentSessionRoot?t:void 0,_=(e.status===",
+  "new_chunk": false
+ },
+ {
+  "text": "?t.actionApplicable(P,i)?void 0:xe.isSnoozed(n.item)?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestProductReviewComposerFindings.js",
+  "ctx": "replace(/\\s+/g,` `)),!0}static unavailableReason(t,n,r){let i=[n.target,n.item],a=e.noun(n);return r===`snooze`?t.actionApplicable(P,i)?void 0:xe.isSnoozed(n.item)?`This ${a} is already snoozed`:`This ${a} can't be snooz",
+  "new_chunk": false
+ },
+ {
+  "text": "?de:void 0,tooltipLabel:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "eview`&&!N,animationProps:Ov,keyboardShortcut:_?`4`:`3`,copiedLabel:`Preview`,state:ae,onClick:N&&m===`preview`?de:void 0,tooltipLabel:`preview`,disableDrag:!0,tooltipOverride:y?`Building preview…`:void 0,labelContent:M}",
+  "new_chunk": false
+ },
+ {
+  "text": "Baseline: No result",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "span`,{className:`sx-3nfvp2 sx-6s0dn4 sx-l56j7k sx-2lah0s sx-1kky2od sx-lup9mm`,role:`img`,\"aria-label\":a??(i?`Baseline: No result`:`No result`),children:(0,Z.jsx)(`span`,{className:`sx-1v4s8kt sx-ols6we sx-16rqkct sx-1f",
+  "new_chunk": false
+ },
+ {
+  "text": "Link existing",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "`,variant:`muted`,sx:VT.sidebarEmptyStateButton,children:(0,Z.jsx)(J,{variant:c,color:`labelMuted`,children:o?`Link existing`:`Link issue`})})})]});return f(o?(0,Z.jsx)(kT,{children:r}):(0,Z.jsxs)(H,{column:!0,gap:10,sx:",
+  "new_chunk": false
+ },
+ {
+  "text": "Show Linear's findings",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "Review:a?{id:`linear-review`,label:`Linear's comments`,commentIds:a}:void 0,shape:p,openCount:u,show:d?{label:`Show Linear's findings`,onShow:_}:void 0,decision:g.decision,tooltipLabel:m?BE(m,n?.previousDecisionLastRevie",
+  "new_chunk": false
+ },
+ {
+  "text": "Awaiting code owner",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "r=t?e+1:e;return n>=e?i.reviewDecision===`CHANGES_REQUESTED`&&i.requiresCodeOwnerReview?{state:`pending`,text:`Awaiting code owner`,progress:e/(e+1)}:i.reviewDecision===`REVIEW_REQUIRED`?t?{state:`pending`,text:`Awaiting",
+  "new_chunk": false
+ },
+ {
+  "text": "Not required",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "sQuiet:!0}:{state:`passed`,text:`Approved`}:i.reviewDecision===`APPROVED`?{state:`passed`,text:n>0?`Approved`:`Not required`,isMuted:!0}:n>0?{state:`pending`,text:`${n} of ${e} approvals`,progress:n/r}:{state:`pending`,t",
+  "new_chunk": false
+ },
+ {
+  "text": "Not live",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "edIssue:i,connectUrl:a,now:o}=t,s=n?.kind===`outcome`?n.statement:void 0;if(!r)return s?{state:`pending`,text:`Not live`,title:`Expected outcome`,sentence:s,icon:`notLive`,statusName:`Not live`,followUpNeeded:!1,statusLi",
+  "new_chunk": false
+ },
+ {
+  "text": "Expected outcome",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "Url:a,now:o}=t,s=n?.kind===`outcome`?n.statement:void 0;if(!r)return s?{state:`pending`,text:`Not live`,title:`Expected outcome`,sentence:s,icon:`notLive`,statusName:`Not live`,followUpNeeded:!1,statusLine:`Not live`}:vo",
+  "new_chunk": false
+ },
+ {
+  "text": "Follow-up needed",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "gth===0)return;let{icon:c,progress:l}=e.expectedOutcomeIcon(r,o),u=r.status?zD[r.status]:r.handledBy?.detail??`Follow-up needed`,d=n?.kind===`outcome`&&n.signal!==void 0,f=e.expectedOutcomeNote(r,{hasLinkedIssue:i,namesS",
+  "new_chunk": false
+ },
+ {
+  "text": "Branch behind",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": " check in ${o}`:t,...s&&{live:s},...l&&{saw:l}}}static#e=FD=()=>(this.repeatedStatusBadges=new Set([`Blocked`,`Branch behind`,`Checks failed`,`Missing required checks`,`Changes requested`,`Waiting for review`]),this)},FD",
+  "new_chunk": false
+ },
+ {
+  "text": "Not measured",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "neverRan`],zD={notLive:`Not live`,watching:`Watching`,met:`Met`,notMet:`Not met`,reverted:`Reverted`,cantTell:`Not measured`},BD={release:`on release`,merge:`on merge`,deploy:`on deploy`,flag:`on flag change`},VD=O(funct",
+  "new_chunk": false
+ },
+ {
+  "text": "Report bad Guide…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "e,r=G().organization.aiTelemetryEnabled,{logId:i,loggerName:a}=n,{id:o,headSha:s}=t,c=X.useMemo(()=>[lt({name:`Report bad Guide…`,type:qa.PullRequestTourFeedback,logId:i,draftKey:`pull-request-tour-feedback:${o}`,metadat",
+  "new_chunk": false
+ },
+ {
+  "text": ",onChange:m,onBlur:h,onReadyStateChange:d.setReady,readonly:!u,additionalExtensions:n?[n]:void 0,disableReadonlyTodos:!0,readonlyTooltip:!l&&t.integrationService===yl.github?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "tadata:xi(t),\"aria-label\":`${t.kindName.capitalize()} description`,parent:`page`,placeholder:`Add description…`,onChange:m,onBlur:h,onReadyStateChange:d.setReady,readonly:!u,additionalExtensions:n?[n]:void 0,disableReado",
+  "new_chunk": false
+ },
+ {
+  "text": ")&&e.actorId===i.id&&(e.source===void 0?e.decision===c:e.source.subType===yl.gitlab?o.get(e.source.externalId??",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "});if(!(l.subtitle?[...l.commentIds].every(e=>a.has(e)):t.some(e=>(e.type===`review`||e.type===`reviewDecision`)&&e.actorId===i.id&&(e.source===void 0?e.decision===c:e.source.subType===yl.gitlab?o.get(e.source.externalId",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,O,N?Lf.resolutionText[N]:void 0,r?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "ldren.count(e=>!e.isClone),M=i||t.isResolved||r?``:hN.bodyExcerpt(t.bodyData),N=Lf.resolution(t),P=[D,E?`${E}/`:void 0,O,N?Lf.resolutionText[N]:void 0,r?`Outdated`:void 0,j>0?uc(`reply`,j):void 0].concrete().join(`, `),F",
+  "new_chunk": false
+ },
+ {
+  "text": "Gathering backstory",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "pullRequestId);default:return!0}})}function zP(){let e=mc();return(0,Z.jsx)(`div`,{role:`status`,\"aria-label\":`Gathering backstory`,className:`sx-78zum5 sx-6s0dn4 sx-1qughib sx-1jnr06f sx-jwf9q1`,children:(0,Z.jsx)(J,{as",
+  "new_chunk": false
+ },
+ {
+  "text": "Gathering backstory…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "children:(0,Z.jsx)(J,{as:ht,variant:`miniPlus`,nowrap:!0,shimmerSx:Qp({animated:!0,isDark:e.isDark}),children:`Gathering backstory…`})})}function BP(e){let{backstory:t,terms:n}=e,r=Cf(n);return(0,Z.jsxs)(`div`,{...r.hand",
+  "new_chunk": false
+ },
+ {
+  "text": "&&d!=null?o.current?.getBoundingClientRect().right:void 0,E=T==null?Zn.mainPageMargin:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useDiffFilesQuery.js",
+  "ctx": "eRef(null),b=Q.useRef(null),x=Q.useRef(null),S=Q.useRef(null),C=Q.useRef(``),{visibility:w}=m,T=i&&w!==`closed`&&d!=null?o.current?.getBoundingClientRect().right:void 0,E=T==null?Zn.mainPageMargin:`calc(100vw - ${T}px)`,",
+  "new_chunk": false
+ },
+ {
+  "text": "Ask a workspace [role] to",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/GithubConnectionEmptyState.js",
+  "ctx": "ndary`,{title:w,description:T}=le(t,n),{message:D,allowedRoles:O}=te.formatPermissionsMessageWithAllowedRoles(`Ask a workspace [role] to`,c,P.integrationCreation,{conjunction:`or`}),A=!!d?.permissionActionDescription&&!u",
+  "new_chunk": false
+ },
+ {
+  "text": "Couldn’t check which repositories are still connected",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/RepositoryAccessList.js",
+  "ctx": "B.jsxs)(O,{sx:$.connectedRow,children:[(0,B.jsx)(h,{variant:`small`,color:`labelMuted`,role:`status`,children:`Couldn’t check which repositories are still connected`}),(0,B.jsx)(N,{variant:`secondary`,size:`small`,onClic",
+  "new_chunk": false
+ },
+ {
+  "text": "Reasoning effort is chosen automatically in Auto mode",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LinearAgentCodingOptions.js",
+  "ctx": "selectedEffort:()=>D.supportedEffort(_(),f.get().reasoningEffort)??v(),defaultEffort:v,disabledReason:()=>g()?`Reasoning effort is chosen automatically in Auto mode`:void 0,disabledDetail:()=>`Auto`,onChange:e=>p({...f.g",
+  "new_chunk": false
+ },
+ {
+  "text": ",shortcut:W?void 0:ke,isSelected:W,hasIndicator:Q.indicatorIndex===0,isDetailOpen:Q.indicatorIndex===0&&Q.isDetailOpen,menuAction:Se,menuLabel:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LinearAgentCodingOptions.js",
+  "ctx": ",Y.jsx)(p,{className:`sx-smyaan sx-1kpxq89`}),tooltip:W?`Linear Agent · ${ae}`:`Switch to Linear Agent · ${ae}`,shortcut:W?void 0:ke,isSelected:W,hasIndicator:Q.indicatorIndex===0,isDetailOpen:Q.indicatorIndex===0&&Q.isD",
+  "new_chunk": false
+ },
+ {
+  "text": ":Me,shortcut:W?ke:void 0,badge:je,isSelected:!W,hasIndicator:Q.indicatorIndex===1,isDetailOpen:Q.indicatorIndex===1&&Q.isDetailOpen,menuAction:O&&b.length===0?void 0:J,menuLabel:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LinearAgentCodingOptions.js",
+  "ctx": "ition:d,subMenuAlignment:f,onSelect:Ce}),(0,Y.jsx)(Be,{label:`Other agents`,icon:Ae,tooltip:W?`Switch to ${De}`:Me,shortcut:W?ke:void 0,badge:je,isSelected:!W,hasIndicator:Q.indicatorIndex===1,isDetailOpen:Q.indicatorInd",
+  "new_chunk": false
+ },
+ {
+  "text": ",label:B,followsDefault:!v?.model&&re?.defaultModelId!==void 0,defaultDescription:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LinearAgentCodingOptions.js",
+  "ctx": "e:M!==void 0,hasMutedCaret:!0,menuPosition:d,subMenuAlignment:f}):null,z&&V?(0,Y.jsx)(Z,{action:V,title:`Model`,label:B,followsDefault:!v?.model&&re?.defaultModelId!==void 0,defaultDescription:`Agent default`,icon:P.loca",
+  "new_chunk": false
+ },
+ {
+  "text": "Try Linear Agent",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LinearAgentEmptyState.js",
+  "ctx": "),(0,s.jsx)(r,{variant:`smallPlus`,color:`labelTitle`,align:`center`,sx:[d.title,g&&d.titleAnimated],children:`Try Linear Agent`}),(0,s.jsx)(r,{variant:`small`,color:`labelMuted`,align:`center`,sx:[d.subtitle,x&&d.subtit",
+  "new_chunk": false
+ },
+ {
+  "text": "The message was already sent. Its text is still in the composer.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AiConversationPendingMessagesList.js",
+  "ctx": ")){x.add(t);try{let n=e.removePendingMessage(t);o(r,n),await n||new i(a.error,`Unable to edit queued message`,`The message was already sent. Its text is still in the composer.`).show()}catch(e){let t=n(e,`Something unexp",
+  "new_chunk": false
+ },
+ {
+  "text": ",shortcut:K?Oe:void 0,badge:je,isSelected:!K,hasIndicator:ke.indicatorIndex===1,isDetailOpen:!1,menuAction:w?void 0:Ee,menuLabel:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useAgentAppSubmission.js",
+  "ctx": "x)(le,{label:`Local`,icon:(0,F.jsx)(D,{size:14,color:`currentColor`}),tooltip:K?`Switch to ${Z}`:`Local · ${z}`,shortcut:K?Oe:void 0,badge:je,isSelected:!K,hasIndicator:ke.indicatorIndex===1,isDetailOpen:!1,menuAction:w?",
+  "new_chunk": false
+ },
+ {
+  "text": ",label:H,followsDefault:!_?.model&&A?.defaultModelId!==void 0,defaultDescription:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useAgentAppSubmission.js",
+  "ctx": "Only:Ne,keepsLabelWidth:!0,menuPosition:p,subMenuAlignment:m}):null,Se&&De?(0,F.jsx)(j,{action:De,title:`Model`,label:H,followsDefault:!_?.model&&A?.defaultModelId!==void 0,defaultDescription:`Agent default`,icon:(0,F.js",
+  "new_chunk": false
+ },
+ {
+  "text": "Autopilot result",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LinearAgentContent.js",
+  "ctx": "o,u)}),contentStyle:W,sx:G.text,children:(0,U.jsx)(f,{variant:`small`,color:`labelMuted`,truncate:!0,children:`Autopilot result`})}),(0,U.jsx)(S,{size:`small`,variant:`secondary`,icon:(0,U.jsx)(fe,{}),onClick:()=>void z.",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,className:n?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/ViewOptionsGroupsPanel.js",
+  "ctx": "0,b.jsx)(_.SmallIconButton,{\"aria-label\":i,onClick:r,sx:w.button,children:(0,b.jsx)(S,{color:n?`controlPrimary`:void 0,className:n?`color-override`:void 0})})}):(0,b.jsx)(m,{title:`Group visibility`,children:(0,b.jsx)(_.",
+  "new_chunk": false
+ },
+ {
+  "text": ",nowrap:!0,children:a.revenue===void 0?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/SignalsListProvider.js",
+  "ctx": "ption:y||void 0,descriptionLineCount:2})]})}),(0,x.jsx)(c,{name:`revenue`,children:(0,x.jsx)(r,{variant:`small`,nowrap:!0,children:a.revenue===void 0?`—`:i(a.revenue,{compact:!0,currencyCode:S})})}),(0,x.jsx)(c,{name:`pr",
+  "new_chunk": false
+ },
+ {
+  "text": "?r.defaultCompareOption([new Date().toTimelessDate()]):u,s=a===void 0?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/FilterBlockHelper.js",
+  "ctx": "n when using fuzzy dates`);let e=i?.()?.[0],t=n.store.organization.fiscalYearStartMonth,a=N(e,t),o=u===`within`?r.defaultCompareOption([new Date().toTimelessDate()]):u,s=a===void 0?`in`:u.replace(`within`,`in`),c=u===`wi",
+  "new_chunk": false
+ },
+ {
+  "text": "Target team",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraProjectFilterBlocks.js",
+  "ctx": "image:(0,E.jsx)(m,{})}))},applicable:e=>e.prefilteredItems.some(e=>e.jiraProjectId)},k={...w.team,id:i(),name:`Target team`,image:(0,E.jsx)(h,{}),recalculateOnInput:!0,imageForValues(e,t){return g.getTeamIconForValues(e,",
+  "new_chunk": false
+ },
+ {
+  "text": "For example, share the generated release notes in Slack and notify customer-facing teams…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AutomationHistoryDialog.js",
+  "ctx": "otes from the included issues and highlight changes that affect customers…`:e.event===`releaseNotesGenerated`?`For example, share the generated release notes in Slack and notify customer-facing teams…`:`For example, summ",
+  "new_chunk": false
+ },
+ {
+  "text": ",initialContent:R??void 0,onChange:me,onSubmit:ge,onEmptySubmit:G.onEmptySubmit,onStop:H?void 0:I,submitLabel:G.submitLabel,submitDisabled:U||G.submitDisabled,placeholder:p.isEnabled()?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LoopDraftAgentSidebar.js",
+  "ctx": "hildren:(0,T.jsx)(ee,{ref:u,editor:be,isGenerating:X,canQueueMessage:!0,contextTypeLabel:`${l.singularLower()}`,initialContent:R??void 0,onChange:me,onSubmit:ge,onEmptySubmit:G.onEmptySubmit,onStop:H?void 0:I,submitLabel",
+  "new_chunk": false
+ },
+ {
+  "text": ":s&&t.inheritProjectStatuses&&!t.organization.canAccess(g.teamProjectStatuses)?ee.availabilityMessageForFeature(g.teamProjectStatuses):void 0,title:i>0?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/SetParentTeamForm.js",
+  "ctx": "ffectiveHierarchySettings.requireProjectStatusInheritance?`The parent team requires project status inheritance`:s&&t.inheritProjectStatuses&&!t.organization.canAccess(g.teamProjectStatuses)?ee.availabilityMessageForFeatu",
+  "new_chunk": false
+ },
+ {
+  "text": ",onSidebarClosed:o?void 0:ge,sidebarResizerGap:ve?Nc:0,sidebarLabel:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AgentsSplitPage.js",
+  "ctx": "io:1,mainContentMinWidth:kc,onSidebarResize:N||o?void 0:w,sidebarAutoSnap:T,sidebarResizeDoubleClickWidth:`max`,onSidebarClosed:o?void 0:ge,sidebarResizerGap:ve?Nc:0,sidebarLabel:`${r} item`,sidebarCloseFocusRef:o?void 0",
+  "new_chunk": false
+ },
+ {
+  "text": "Theme value is required",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AccountPreferencesSettingsPage.js",
+  "ctx": "e.values.theme.trim(),children:r?`Continue`:`Import theme`})]})]})})})})}),sn=Mt().shape({theme:kt().required(`Theme value is required`)}),J={modalFooter:{kEafiO:`sx-972fbf`,kGO01o:`sx-wxc41k`,kLKAdn:`sx-exx8yu`,k1xSpc:`",
+  "new_chunk": false
+ },
+ {
+  "text": "You already have a theme with this name",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AccountPreferencesSettingsPage.js",
+  "ctx": "ariant:`primary`,disabled:v||!u.trim()||p,children:v?`Saving…`:n?`Save changes`:`Create theme`})]})]})}var mn=`You already have a theme with this name`,Y={name:{kOIVth:`sx-167g77z`,kzqmXN:`sx-qyf9gi`,$$css:!0},nameInput:",
+  "new_chunk": false
+ },
+ {
+  "text": "New theme",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AccountPreferencesSettingsPage.js",
+  "ctx": "ialName:u.name,onClose:_},u.theme?.id??`new`),children:u?(0,q.jsx)(Ge,{title:u.theme?`Edit “${u.theme.name}”`:`New theme`,description:`Changes preview across the app until you save or cancel`,labelFor:null}):(0,q.jsx)(I,",
+  "new_chunk": false
+ },
+ {
+  "text": "Changes preview across the app until you save or cancel",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AccountPreferencesSettingsPage.js",
+  "ctx": "},u.theme?.id??`new`),children:u?(0,q.jsx)(Ge,{title:u.theme?`Edit “${u.theme.name}”`:`New theme`,description:`Changes preview across the app until you save or cancel`,labelFor:null}):(0,q.jsx)(I,{id:_n,title:`Custom the",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,group:_,skipFilterScoring:!0,actionVerb:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/rootActions.js",
+  "ctx": "?t:void 0}function Br(e){return{name:`Start thread`,detail:e=>e.searchInput?.trim()?`\"${e.searchInput.trim()}\"`:void 0,group:_,skipFilterScoring:!0,actionVerb:`Start`,hideInMenuRoot:!0,disabledReason:e=>e.searchInput?.tr",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,b.hiddenSegments>0?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/usePreloadPullRequestRepositories.js",
+  "ctx": "[ne]),A=R.notesTruncation(t,r),re=[A?`More rows match than the query limit shows, so the chart leaves them out`:void 0,b.hiddenSegments>0?`${b.hiddenSegments} smaller ${b.hiddenSegments===1?`segment is`:`segments are`} h",
+  "new_chunk": false
+ },
+ {
+  "text": "Disconnect workspace",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LocalCodingWorkerSections.js",
+  "ctx": "]});else{let e=u?`Uninstalling…`:a.buildId?W(a.buildId,a.channel,a.installTarget):`Unknown`,t=[...X&&O?[{name:`Disconnect workspace`,image:(0,P.jsx)(x,{}),group:h,execute:()=>void ae()}]:[],{name:`Reinstall`,image:(0,P.j",
+  "new_chunk": false
+ },
+ {
+  "text": "Connect this workspace",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LocalCodingWorkerSections.js",
+  "ctx": "&!u?(0,P.jsxs)(P.Fragment,{children:[k?(0,P.jsx)(i,{id:`local-coding-worker-connect-workspace-progress`,title:`Connect this workspace`,description:`Finish signing in on the page that opened in your browser`,buttonLabel:`",
+  "new_chunk": false
+ },
+ {
+  "text": "Local agents on this computer are connected to another workspace. Add this workspace to use them here too.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LocalCodingWorkerSections.js",
+  "ctx": "ing-worker-connect-workspace`,title:`Connect this workspace`,description:a?.workspaces&&a.workspaces.length>0?`Local agents on this computer are connected to another workspace. Add this workspace to use them here too.`:`",
+  "new_chunk": false
+ },
+ {
+  "text": "Sign in to connect local agents on this computer to this workspace",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LocalCodingWorkerSections.js",
+  "ctx": "?`Local agents on this computer are connected to another workspace. Add this workspace to use them here too.`:`Sign in to connect local agents on this computer to this workspace`,buttonLabel:`Connect`,variant:`primary`,d",
+  "new_chunk": false
+ },
+ {
+  "text": "Could not connect this workspace",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LocalCodingWorkerSections.js",
+  "ctx": "disabled:G,onClick:()=>void ie()}),V&&!k?(0,P.jsx)(d,{id:`local-coding-worker-connect-workspace-failed`,title:`Could not connect this workspace`,description:V}):null]}):null]})}),B=r(function(e){let{runner:t,statusTitle:",
+  "new_chunk": false
+ },
+ {
+  "text": ",disableScrollPositionRestoration:u||C,railSection:u?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useInboxNotificationsProvider.js",
+  "ctx": "ef:l,freezeActiveState:y.isFocused,scrollRestorationId:u?`inbox-list-preview`:`inbox-list-${d.state?.tabId??0}`,disableScrollPositionRestoration:u||C,railSection:u?void 0:`inbox`,itemComponent:x?tn:en,animateArrivals:j,f",
+  "new_chunk": false
+ },
+ {
+  "text": "Test without making changes",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AutomationRunsPage.js",
+  "ctx": "ve());return(0,Q.jsx)(E,{action:Ie,targets:n,notApplicableChildren:null,noAriaLabel:!0,tooltipTitle:r?.dryRun?`Test without making changes`:void 0,children:(0,Q.jsx)(B,{variant:`secondary`,size:`medium`,children:r?.dryRu",
+  "new_chunk": false
+ },
+ {
+  "text": "With a key that has the “Create and manage escalations” permission, acknowledging a page in Linear also acknowledges its escalation in incident.io",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspacePagesSettingsPage.js",
+  "ctx": "-key-detail`}),(0,G.jsx)(s,{id:`pages-incident-io-api-key-detail`,variant:`small`,color:`labelMuted`,children:`With a key that has the “Create and manage escalations” permission, acknowledging a page in Linear also ackno",
+  "new_chunk": true
+ },
+ {
+  "text": "Page teams when Datadog monitors alert. Each new alert starts an agent investigation.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspacePagesSettingsPage.js",
+  "ctx": "`primary`,loading:v,disabled:!i.trim(),children:`Connect`})]})]})}var J={id:`pages`,title:`Pages`,description:`Page teams when Datadog monitors alert. Each new alert starts an agent investigation.`,keywords:`alerts datad",
+  "new_chunk": true
+ },
+ {
+  "text": "Linear reads monitors and metrics, and creates the webhooks that page teams",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspacePagesSettingsPage.js",
+  "ctx": "ns:{id:`pages-connections`,title:`Connections`,items:{datadog:{id:`pages-datadog`,title:`Datadog`,description:`Linear reads monitors and metrics, and creates the webhooks that page teams`,keywords:`datadog monitors webho",
+  "new_chunk": true
+ },
+ {
+  "text": "Acknowledging an escalation in incident.io also acknowledges its page",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspacePagesSettingsPage.js",
+  "ctx": "ams`,keywords:`datadog monitors webhooks`},incidentIo:{id:`pages-incident-io`,title:`incident.io`,description:`Acknowledging an escalation in incident.io also acknowledges its page`,keywords:`incident.io acknowledge esca",
+  "new_chunk": true
+ },
+ {
+  "text": "Teams with Datadog alerts on. Open a team to turn its alerts off.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspacePagesSettingsPage.js",
+  "ctx": "e`,keywords:`incident.io acknowledge escalation on-call`}}},teams:{id:`pages-teams`,title:`Teams`,description:`Teams with Datadog alerts on. Open a team to turn its alerts off.`,keywords:`datadog webhook mention teams`}}",
+  "new_chunk": true
+ },
+ {
+  "text": "Turn on alerts for a team",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspacePagesSettingsPage.js",
+  "ctx": ".filter(e=>!!e.mention),c=a.filter(t=>!t.isRetired&&!I.forTeam(e.organization,t)),l=(0,G.jsx)(p,{action:{name:`Turn on alerts for a team`,group:S,subActionsHoisting:!1,searchInput:`always-show`,subActionPlaceholder:`Sear",
+  "new_chunk": true
+ },
+ {
+  "text": "No teams have alerts on",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspacePagesSettingsPage.js",
+  "ctx": "id))}):(0,G.jsx)(ee,{children:(0,G.jsx)(b,{title:(0,G.jsx)(s,{variant:`smallPlus`,color:`labelMuted`,children:`No teams have alerts on`}),actionsComponent:l})})}):null]})})});Y.displayName=`WorkspacePagesSettingsPage`;fu",
+  "new_chunk": true
+ },
+ {
+  "text": "Page this team when a Datadog monitor alerts. Each new alert starts an agent investigation.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TeamPagesSettings.js",
+  "ctx": "userError?e.userPresentableMessage??e.message:t}},T=t(),E={id:`team-overview-pages`,title:`Pages`,description:`Page this team when a Datadog monitor alerts. Each new alert starts an agent investigation.`,keywords:`pages ",
+  "new_chunk": true
+ },
+ {
+  "text": "Datadog alerts",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TeamPagesSettings.js",
+  "ctx": ":`pages alerts datadog on-call monitors webhook`,items:{datadogAlerts:{id:`team-overview-pages-datadog`,title:`Datadog alerts`,description:`Datadog monitors page this team when their message mentions its webhook`,keyword",
+  "new_chunk": true
+ },
+ {
+  "text": "Datadog monitors page this team when their message mentions its webhook",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TeamPagesSettings.js",
+  "ctx": "l monitors webhook`,items:{datadogAlerts:{id:`team-overview-pages-datadog`,title:`Datadog alerts`,description:`Datadog monitors page this team when their message mentions its webhook`,keywords:`datadog alerts webhook men",
+  "new_chunk": true
+ },
+ {
+  "text": "Could not turn off alerts",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TeamPagesSettings.js",
+  "ctx": "=E.items,x=async()=>{if(!t.isRetired||c){a(!0);try{c?await b(r,t.id):await S(r,t.id)}catch(e){new l(d.error,c?`Could not turn off alerts`:`Could not turn on alerts`,w.of(e,`Try again`)).show()}finally{a(!1)}}};return(0,T",
+  "new_chunk": true
+ },
+ {
+  "text": "Could not turn on alerts",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TeamPagesSettings.js",
+  "ctx": "sRetired||c){a(!0);try{c?await b(r,t.id):await S(r,t.id)}catch(e){new l(d.error,c?`Could not turn off alerts`:`Could not turn on alerts`,w.of(e,`Try again`)).show()}finally{a(!1)}}};return(0,T.jsx)(m,{children:o||c?(0,T.",
+  "new_chunk": true
+ },
+ {
+  "text": "This team is retired. Turn off alerts to delete its Datadog webhook.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TeamPagesSettings.js",
+  "ctx": "}finally{a(!1)}}};return(0,T.jsx)(m,{children:o||c?(0,T.jsx)(g,{id:p.id,title:p.title,description:t.isRetired?`This team is retired. Turn off alerts to delete its Datadog webhook.`:c?`Add ${c} to a monitor’s message to p",
+  "new_chunk": true
+ },
+ {
+  "text": "Mention copied",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PagesWebhookMention.js",
+  "ctx": "();var c=e();function l(e){let{mention:t}=e;return(0,c.jsx)(s,{text:t,onCopy:(e,t)=>{new n(t?i.info:i.error,t?`Mention copied`:`Could not copy`).show()},children:(0,c.jsx)(a,{size:`small`,variant:`secondary`,icon:(0,c.js",
+  "new_chunk": true
+ },
+ {
+  "text": ",secondaryLink:n?Ie:void 0,secondaryLinkLabel:n?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PipelineReleasesPage.js",
+  "ctx": "grate with your CI/CD tool to automatically group issues into releases.`],icon:(0,Q.jsx)(Le,{}),primaryLabel:``,secondaryLink:n?Ie:void 0,secondaryLinkLabel:n?`Set up integration`:void 0})}),ze=t(function(e){let{viewPref",
+  "new_chunk": false
+ },
+ {
+  "text": "Closing the insight will discard your changes",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useBaselineExtensions.js",
+  "ctx": ")=>{if(i.size===0)n();else if(!a.current){a.current=!0;try{await new or({title:`Discard changes?`,description:`Closing the insight will discard your changes`,confirmButtonTitle:`Discard`,confirmButtonType:`dangerous`}).s",
+  "new_chunk": false
+ },
+ {
+  "text": "Leaving will discard your changes to the insight",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useBaselineExtensions.js",
+  "ctx": "i,{label:t,onBackdropClick:()=>void o(),children:[(0,Y.jsx)(ar,{when:s,message:`Discard changes?`,description:`Leaving will discard your changes to the insight`,confirmButtonTitle:`Discard`,promptOnDesktopTabSwitch:!0}),",
+  "new_chunk": false
+ },
+ {
+  "text": ",value:n===void 0?d:c.value,placeholder:p,\"aria-label\":",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useUsageLimitTableFilter.js",
+  "ctx": "ren:[(0,V.jsx)(`input`,{ref:s,...t([ee.smallPlus,Q.input,h&&Q.inputOverridden]),type:`text`,inputMode:`numeric`,value:n===void 0?d:c.value,placeholder:p,\"aria-label\":`Limit for ${e.displayName} in US dollars`,onFocus:g,o",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,\"aria-hidden\":!c||void 0,\"aria-label\":c?n:void 0,\"aria-orientation\":c?u?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/DashboardRowScrollAnchor.js",
+  "ctx": "`sx-ixxii4 sx-13vifvy sx-3m8u43 sx-1ey2m1c sx-u96u03 sx-cfltk3`})})]}):null,(0,V.jsx)(`div`,{role:c?`separator`:void 0,\"aria-hidden\":!c||void 0,\"aria-label\":c?n:void 0,\"aria-orientation\":c?u?`vertical`:`horizontal`:void ",
+  "new_chunk": false
+ },
+ {
+  "text": "Blocked by data retention",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CodingAgentSettingsPage.js",
+  "ctx": "ission:M.aiFeatures,id:`coding-agent-model`,title:`Default model`,description:f?`Blocked by allowed models`:p?`Blocked by data retention`:void 0,action:v,label:u?`Auto`:d?V.label(d):void 0,selectPlaceholder:`Choose a mod",
+  "new_chunk": false
+ },
+ {
+  "text": "Enforce Zero Data Retention",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CodingAgentSettingsPage.js",
+  "ctx": "abledReason:o?`EU workspaces always use region pinning`:i})}),Kt={id:`coding-agent-inference-retention`,title:`Enforce Zero Data Retention`,description:`Require zero data retention for coding sessions`,keywords:`byok zdr",
+  "new_chunk": false
+ },
+ {
+  "text": "Require zero data retention for coding sessions",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CodingAgentSettingsPage.js",
+  "ctx": "gion pinning`:i})}),Kt={id:`coding-agent-inference-retention`,title:`Enforce Zero Data Retention`,description:`Require zero data retention for coding sessions`,keywords:`byok zdr zero data retention mythos fable anthropi",
+  "new_chunk": false
+ },
+ {
+  "text": "Block models that retain data",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CodingAgentSettingsPage.js",
+  "ctx": "nthropic claude openai codex api key opt in consent privacy`},qt=[{value:Ie.block,label:`Enforce`,description:`Block models that retain data`},{value:Ie.requireOptIn,label:`Ask`,description:`Ask each member once before u",
+  "new_chunk": false
+ },
+ {
+  "text": "Ask each member once before using models that retain data",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CodingAgentSettingsPage.js",
+  "ctx": "k,label:`Enforce`,description:`Block models that retain data`},{value:Ie.requireOptIn,label:`Ask`,description:`Ask each member once before using models that retain data`},{value:Ie.allow,label:`Don’t enforce`,description",
+  "new_chunk": false
+ },
+ {
+  "text": "Don’t enforce",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CodingAgentSettingsPage.js",
+  "ctx": "In,label:`Ask`,description:`Ask each member once before using models that retain data`},{value:Ie.allow,label:`Don’t enforce`,description:`Allow models that retain data`}],Jt=o(function(e){let{disabled:n=!1,disabledReaso",
+  "new_chunk": false
+ },
+ {
+  "text": "Allow models that retain data",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CodingAgentSettingsPage.js",
+  "ctx": "Ask each member once before using models that retain data`},{value:Ie.allow,label:`Don’t enforce`,description:`Allow models that retain data`}],Jt=o(function(e){let{disabled:n=!1,disabledReason:r}=e,i=Ue().organization,a",
+  "new_chunk": false
+ },
+ {
+  "text": "This is a private team and you are not a team member.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TeamPagesLayout.js",
+  "ctx": "public&&!n.canAccessTeam(t)?r?null:(0,M.jsx)(y,{title:`Private team`,message:(0,M.jsxs)(M.Fragment,{children:[`This is a private team and you are not a team member.`,n.hasPermission(d.teamManagement)?(0,M.jsxs)(M.Fragmen",
+  "new_chunk": false
+ },
+ {
+  "text": "Group related documents and links into sections your team can browse",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TeamProperties.js",
+  "ctx": "}),(0,X.jsx)(M,{as:`p`,variant:`small`,color:`labelMuted`,sx:Q.emptyStateDescription,children:r.kind===`team`?`Group related documents and links into sections your team can browse`:`Group related documents and links into",
+  "new_chunk": false
+ },
+ {
+  "text": "Group related documents and links into sections everyone can browse",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TeamProperties.js",
+  "ctx": "teDescription,children:r.kind===`team`?`Group related documents and links into sections your team can browse`:`Group related documents and links into sections everyone can browse`})]}):null,(0,X.jsxs)(`div`,{className:`s",
+  "new_chunk": false
+ },
+ {
+  "text": "The section was not created",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TeamProperties.js",
+  "ctx": "save(!0,{errorToastTitle:`Unable to create section`}),i?.length&&Ct.applyMoveToSection(r,i,e),e}))throw Error(`The section was not created`);new F(z.success,`Section created`).show()}catch(e){let t=k(e,`Something unexpec",
+  "new_chunk": false
+ },
+ {
+  "text": "View all documents",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TeamProperties.js",
+  "ctx": "th>Gi?(0,X.jsx)(ot,{to:o,sx:$i.viewAllRow,children:(0,X.jsx)(M,{variant:`small`,color:`currentColor`,children:`View all documents`})}):null]}):null})}),(0,X.jsx)(Fn,{position:`custom`,Wrapper:Qi})]})}),Hi=class e{static ",
+  "new_chunk": false
+ },
+ {
+  "text": ",u=t.isLinearAgentAccessible,d=me(pe.workspaceManagedSettingsV1)&&r,f=t.agentAutomationEnabled?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkflowAgentAutomationSettingsPage.js",
+  "ctx": "geCredits(e),l=`loops-settings-usage-summary:${t.id}:${e.timezone??`UTC`}:${e.settings.firstDayOfWeekAsNumber}`,u=t.isLinearAgentAccessible,d=me(pe.workspaceManagedSettingsV1)&&r,f=t.agentAutomationEnabled?void 0:`Requir",
+  "new_chunk": false
+ },
+ {
+  "text": ",\"aria-expanded\":M,\"aria-controls\":M?s:void 0,\"aria-activedescendant\":F?Re(s,F):void 0,autoComplete:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/DocumentShareContentShouldBeLazyLoaded.js",
+  "ctx": "e.id)),(0,q.jsx)(`input`,{id:m,type:`text`,role:`combobox`,\"aria-label\":`Add people`,\"aria-autocomplete\":`list`,\"aria-expanded\":M,\"aria-controls\":M?s:void 0,\"aria-activedescendant\":F?Re(s,F):void 0,autoComplete:`off`,spe",
+  "new_chunk": false
+ },
+ {
+  "text": ",children:i?he(new Date(d)):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PageDetailPage.js",
+  "ctx": "(M,{variant:`mini`,color:`labelFaint`,children:he(new Date(u))}),(0,J.jsx)(M,{variant:`mini`,color:`labelFaint`,children:i?he(new Date(d)):`Now`})]})]}),(0,J.jsx)(`figcaption`,{className:`sx-78zum5`,children:(0,J.jsxs)(M",
+  "new_chunk": false
+ },
+ {
+  "text": ",autoFocus:!k,\"aria-describedby\":C||O?b:void 0,autoComplete:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/RolloutStageUpdateModalShouldBeLazyLoaded.js",
+  "ctx": "e`,children:({field:e,form:t})=>(0,M.jsxs)(M.Fragment,{children:[(0,M.jsx)(c,{id:`rolloutStageName`,type:`text`,autoFocus:!k,\"aria-describedby\":C||O?b:void 0,autoComplete:`off`,placeholder:r.name,stretched:!0,...e}),(0,M",
+  "new_chunk": false
+ },
+ {
+  "text": "Fewest first",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/SignalsPage.js",
+  "ctx": ">(this.orderingHelper=new o({customers:{label:`Customers`,defaultDirection:`desc`,directionLabel:e=>e===`asc`?`Fewest first`:`Most first`},createdAt:{label:`Created`,defaultDirection:`desc`,directionLabel:e=>e===`asc`?`O",
+  "new_chunk": false
+ },
+ {
+  "text": "Most first",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/SignalsPage.js",
+  "ctx": "Helper=new o({customers:{label:`Customers`,defaultDirection:`desc`,directionLabel:e=>e===`asc`?`Fewest first`:`Most first`},createdAt:{label:`Created`,defaultDirection:`desc`,directionLabel:e=>e===`asc`?`Oldest first`:`N",
+  "new_chunk": false
+ },
+ {
+  "text": "Find themes…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/SignalsPage.js",
+  "ctx": "children:`Projects`})]})]})})]})})]}),inlineSearch:(0,R.jsx)(S,{inlineFilter:z,placeholder:i?`Find feedback…`:`Find themes…`},i?`feedback`:`themes`),subHeader:U?ce:null,provider:$,modelType:`customerSignal`}),U?(0,R.jsx)",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,secondaryAction:xe,secondaryActionTargets:[t],secondaryLabel:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CyclePage.js",
+  "ctx": ",paragraphs:c,primaryAction:s?pe:void 0,primaryActionTargets:s?[s]:void 0,primaryLabel:s?`Go to previous cycle`:void 0,secondaryAction:xe,secondaryActionTargets:[t],secondaryLabel:`Go to cycles`})}),lt=o(function(e){let{",
+  "new_chunk": false
+ },
+ {
+  "text": "Add the notes members share of this project's meetings",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/ProjectMeetingsPage.js",
+  "ctx": "return H.useEffect(()=>{t||x.instance.replace(b(e))},[t]),(0,K.jsx)(V,{project:e,title:`Meetings`,description:`Add the notes members share of this project's meetings`,isDetail:!0,children:(0,K.jsx)(J,{project:e},e.id)})}",
+  "new_chunk": false
+ },
+ {
+  "text": "Error updating GitHub integration",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/IntegrationSettingsPage.js",
+  "ctx": ".fullNameForId(r,a));let l=o.organization.administrableTeams.findById(n.linearTeamId);if(!c||!l)new L(z.error,`Error updating GitHub integration`,c?`Couldn’t find the selected Linear team`:`Couldn’t find the selected Git",
+  "new_chunk": false
+ },
+ {
+  "text": "Couldn’t find the selected Linear team",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/IntegrationSettingsPage.js",
+  "ctx": "ion.administrableTeams.findById(n.linearTeamId);if(!c||!l)new L(z.error,`Error updating GitHub integration`,c?`Couldn’t find the selected Linear team`:`Couldn’t find the selected GitHub repository. Try again.`).show();el",
+  "new_chunk": false
+ },
+ {
+  "text": "Couldn’t find the selected GitHub repository. Try again.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/IntegrationSettingsPage.js",
+  "ctx": "eamId);if(!c||!l)new L(z.error,`Error updating GitHub integration`,c?`Couldn’t find the selected Linear team`:`Couldn’t find the selected GitHub repository. Try again.`).show();else try{i?(await s.setLabels(Number(n.gitH",
+  "new_chunk": false
+ },
+ {
+  "text": "Agent app",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/FastIssueCreateEditor.js",
+  "ctx": "}function ma(e,t,n){switch(e.type){case`linearCode`:return;case`agentApp`:return{destination:e,label:t?.name??`Agent app`,icon:t?(0,X.jsx)(ha,{agent:t}):(0,X.jsx)(Jt,{size:14,color:`currentColor`}),status:`unavailable`};",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,isSubmitting:De||Oe,onSubmit:$t,onAlternateSubmit:en,alternateSubmitLabel:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/FastIssueCreateEditor.js",
+  "ctx": "isVisible:m,initialContent:Qe,onChange:Mt,editor:Jt,isGenerating:!1,disabledReason:Ne?`Starting local session…`:void 0,isSubmitting:De||Oe,onSubmit:$t,onAlternateSubmit:en,alternateSubmitLabel:`Start without opening`,has",
+  "new_chunk": false
+ },
+ {
+  "text": "Enable Linear Code",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/FastIssueCreateEditor.js",
+  "ctx": "t(`Set up local worker…`,`set-up-computer`,(0,X.jsx)(rn,{}),u)],i=[...e(e=>e.destination.type!==`local`),...t(`Enable Linear Code`,`enable-linear-code`,(0,X.jsx)(L,{width:14,height:14}),d),...t(`Install agents…`,`install",
+  "new_chunk": false
+ },
+ {
+  "text": "enable-linear-code",
+  "kind": "key",
+  "file": "static.linear.app/client/assets/FastIssueCreateEditor.js",
+  "ctx": "r…`,`set-up-computer`,(0,X.jsx)(rn,{}),u)],i=[...e(e=>e.destination.type!==`local`),...t(`Enable Linear Code`,`enable-linear-code`,(0,X.jsx)(L,{width:14,height:14}),d),...t(`Install agents…`,`install-agents`,(0,X.jsx)(jn",
+  "new_chunk": false
+ },
+ {
+  "text": "Install agents…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/FastIssueCreateEditor.js",
+  "ctx": "tion.type!==`local`),...t(`Enable Linear Code`,`enable-linear-code`,(0,X.jsx)(L,{width:14,height:14}),d),...t(`Install agents…`,`install-agents`,(0,X.jsx)(jn,{}),f)];return n.length===0||i.length===0?[...n,...i]:[...n.ma",
+  "new_chunk": false
+ },
+ {
+  "text": "Choose what to compose and where it goes",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/FastIssueCreateEditor.js",
+  "ctx": "ize:`medium`,activationMode:`manual`,onValueChange:O,children:(0,X.jsxs)(li.List,{isTrackless:!0,\"aria-label\":`Choose what to compose and where it goes`,children:[p&&c?(0,X.jsx)(li.Trigger,{ref:y,value:`issue`,disabled:!",
+  "new_chunk": false
+ },
+ {
+  "text": "Back to chat",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/FastIssueCreateEditor.js",
+  "ctx": "-17d4w8g sx-euugli`,children:[(0,X.jsx)(ln,{size:14,color:`currentColor`}),`Issue`]})}):p?(0,X.jsx)(Kn,{title:`Back to chat`,shortcut:s?(0,X.jsx)(Ie,{action:s}):void 0,noAriaLabel:!0,children:(0,X.jsx)(li.Trigger,{ref:y,",
+  "new_chunk": false
+ },
+ {
+  "text": "More destinations",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/FastIssueCreateEditor.js",
+  "ctx": "ium`,icon:(0,X.jsx)(et,{}),children:`Code`})}):(0,X.jsx)(K,{actions:k,menuPosition:`bottom-left`,tooltipTitle:`More destinations`,children:(0,X.jsx)(G,{variant:`muted`,size:`small`,icon:(0,X.jsx)(Bn,{}),\"aria-label\":`Mor",
+  "new_chunk": false
+ },
+ {
+  "text": "Compose agent message",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/FastIssueCreateEditor.js",
+  "ctx": "pplicable:()=>e.active,execute:()=>A(`issue`)}),[A,S,e.active]),F=Y.useMemo(()=>({id:Ga,name:S?`Compose chat`:`Compose agent message`,group:ct,keyboardShortcut:{key:`1`,mod:!0,shift:!0,runWithInputFocus:!0},applicable:()",
+  "new_chunk": false
+ },
+ {
+  "text": "Not worked on in Linear",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkbenchPullRequestChartShouldBeLazyLoaded.js",
+  "ctx": "rDimOpacity:.3},C={top:4,right:0,bottom:-30,left:0},w=()=>!1;function T(e){return e===b?`Worked on in Linear`:`Not worked on in Linear`}var E={swatch:e=>[v,{kWkggS:e==null?e:`sx-l8spv7`,$$css:!0},{\"--x-backgroundColor\":e",
+  "new_chunk": true
+ },
+ {
+  "text": ",children:E||e instanceof q?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/DraftsPage.js",
+  "ctx": "ssName:`sx-b3r6kr sx-1iyjqo2 sx-1n4lwwq sx-16055dl`,children:fe?(0,Y.jsx)(H,{variant:`small`,color:`labelFaint`,children:E||e instanceof q?`Add description…`:We.getPlaceholder(se)}):L})),(0,Y.jsx)(re,{ref:r,tabIndex:S?vo",
+  "new_chunk": false
+ },
+ {
+  "text": ",maxLength:n instanceof z?B.maxNameLength:M.maxNameLength,\"aria-label\":",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceCustomersSettingsPage.js",
+  "ctx": "())}})}):null,(0,G.jsx)(V,{name:`name`,children:({field:t})=>(0,G.jsx)(v,{autoComplete:`off`,placeholder:`Name`,maxLength:n instanceof z?B.maxNameLength:M.maxNameLength,\"aria-label\":`Name`,ref:l,...t,onChange:async n=>{a",
+  "new_chunk": false
+ },
+ {
+  "text": ",maxLength:n instanceof z?B.maxDescriptionLength:M.maxDescriptionLength,\"aria-label\":",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceCustomersSettingsPage.js",
+  "ctx": "0,G.jsx)(V,{name:`description`,children:({field:t})=>(0,G.jsx)(v,{autoComplete:`off`,placeholder:`Description…`,maxLength:n instanceof z?B.maxDescriptionLength:M.maxDescriptionLength,\"aria-label\":`Description`,...t,onCha",
+  "new_chunk": false
+ },
+ {
+  "text": ",disabled:S,acceptedValue:y,isSubmitting:g&&y!==void 0,showShortcuts:!1,inset:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkbenchHoverCardShouldBeLazyLoaded.js",
+  "ctx": "sName:`sx-1wkbttm`,children:(0,X.jsx)(W,{title:i.title??n,choices:C,onSelect:e=>void E(e),presentation:`inline`,disabled:S,acceptedValue:y,isSubmitting:g&&y!==void 0,showShortcuts:!1,inset:`none`,choiceLayout:`wrap`})})}",
+  "new_chunk": false
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "text": "The action stopped because “{pageTitle}” couldn’t be changed.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "n.\"},errorPageCouldNotBeModified:{id:\"bulkActionProgressSnackbar.errorPageCouldNotBeModified\",defaultMessage:\"The action stopped because “{pageTitle}” couldn’t be changed.\"},errorUnknownPageCouldNotBeModified:{id:\"bulkAc",
+  "new_chunk": false
+ },
+ {
+  "text": "The action stopped because one of the rows couldn’t be changed.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "ownPageCouldNotBeModified:{id:\"bulkActionProgressSnackbar.errorUnknownPageCouldNotBeModified\",defaultMessage:\"The action stopped because one of the rows couldn’t be changed.\"},dismiss:{id:\"bulkActionProgressSnackbar.dism",
+  "new_chunk": false
+ },
+ {
+  "text": "Start typing to edit text",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "ine\":!!ee||void 0,\"aria-label\":ee?B.formatMessage({id:\"contentEditableRoot.textbox.ariaLabel\",defaultMessage:\"Start typing to edit text\"}):void 0,\"aria-disabled\":!M&&void 0,...M?A:{},tabIndex:M?0:void 0,onBlur:ek,onFocus",
+  "new_chunk": false
+ },
+ {
+  "text": "Removed row",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": " 0]}):null})}),i(134542).bN),q=(0,i(752010).YK)({removedRow:{id:\"simpleTable.diff.removedRow\",defaultMessage:\"Removed row\"}});i(607833);let $=new(i(552709)).O2(\"SimpleTableResizer\",async()=>i.e(10026).then(i.bind(i,27249",
+  "new_chunk": false
+ },
+ {
+  "text": "Workspace Databases",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "eHelpers.skills.title\",defaultMessage:\"Skills\"},xldbTitle:{id:\"libraryPageHelpers.xldb.title\",defaultMessage:\"Workspace Databases\"},routinesTitle:{id:\"libraryPageHelpers.routines.title\",defaultMessage:\"Routines\"}});funct",
+  "new_chunk": false
+ },
+ {
+  "text": "The removed first data source must be in dataSources",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "d;if(void 0===c||void 0===u||c.id===u.id)return a;let p=r.find(e=>e.getId()===c.id);if(void 0===p)throw Error(\"The removed first data source must be in dataSources\");let g=p.getDescription();return void 0===g||(0,i(16203",
+  "new_chunk": false
+ },
+ {
+  "text": "This configuration changed. Reload it before saving.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "verified this domain.\"},mcp_configuration_changed:{id:\"editWorkspaceMcpConfiguration.changed\",defaultMessage:\"This configuration changed. Reload it before saving.\"},mcp_configuration_has_members:{id:\"editWorkspaceMcpConf",
+  "new_chunk": false
+ },
+ {
+  "text": "Members are connected through this configuration. Only its name and description can be changed.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "before saving.\"},mcp_configuration_has_members:{id:\"editWorkspaceMcpConfiguration.hasMembers\",defaultMessage:\"Members are connected through this configuration. Only its name and description can be changed.\"},mcp_connecti",
+  "new_chunk": false
+ },
+ {
+  "text": "labs_external_personal_agents_sales_assisted",
+  "kind": "key",
+  "file": "app.notion.com/_assets/95271.js",
+  "ctx": "sell:{type:\"none\"}}:(t=n,!((0,i(900989).uM)(t)||(0,i(900989).TI)(t))||r.experimentService.checkGate({gateName:\"labs_external_personal_agents_sales_assisted\",actor:i(810016).S,customIDs:{spaceId:a},disableExposureLogging:",
+  "new_chunk": false
+ },
+ {
+  "text": "Meeting notes home, with Library's meetings tab on mobile",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/mainApp.js",
+  "ctx": "igFramework:!0})},render:e=>(0,l.jsx)(n(317171).z,{route:e.routerState.route})},meet:{name:\"meet\",description:\"Meeting notes home, with Library's meetings tab on mobile\",owner:\"ai\",guardrails:({routerState:{route:e}})=>[",
+  "new_chunk": false
+ },
+ {
+  "text": "Download Notion for the best experience",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/19451.js",
+  "ctx": "ltMessage:\"Show less\"},signupDownloadTitle:{id:\"meetingNotesOnboardingV2.signupDownloadTitle\",defaultMessage:\"Download Notion for the best experience\"},signupDownloadTranscriptionDescription:{id:\"meetingNotesOnboardingV2",
+  "new_chunk": false
+ },
+ {
+  "text": "Get high quality transcription and meeting reminders",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/19451.js",
+  "ctx": "ranscriptionDescription:{id:\"meetingNotesOnboardingV2.signupDownloadTranscriptionDescription\",defaultMessage:\"Get high quality transcription and meeting reminders\"},signupDownloadDescription:{id:\"meetingNotesOnboardingV2",
+  "new_chunk": false
+ },
+ {
+  "text": "No recurring meetings to organize. Task marked done.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/19451.js",
+  "ctx": ":\"Done\"},checklistNothingToOrganize:{id:\"meetingNotesOnboardingV2.checklistNothingToOrganize\",defaultMessage:\"No recurring meetings to organize. Task marked done.\"},checklistCalendar:{id:\"meetingNotesOnboardingV2.checkli",
+  "new_chunk": false
+ },
+ {
+  "text": "Notes from each recurring meeting are filed automatically in the database you choose, so they are easier to find in Notion. Review our suggestions below.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/19451.js",
+  "ctx": "tings\"},filingDescription:{id:\"meetingNotesOnboardingV2.filingReviewSuggestionsDescriptionV5\",defaultMessage:\"Notes from each recurring meeting are filed automatically in the database you choose, so they are easier to fi",
+  "new_chunk": false
+ },
+ {
+  "text": "labs_grok_bot_connections",
+  "kind": "key",
+  "file": "app.notion.com/_assets/6813.js",
+  "ctx": ">l,ET:()=>a,hx:()=>o,Qo:()=>i,QN:()=>d,fM:()=>r}),n(740776),n(607833);let o=\"labs_external_personal_agents\",a=\"labs_grok_bot_connections\",i=\"labs_external_personal_agents_model_picker\",l=Object.values({claude:{id:\"claude",
+  "new_chunk": true
+ },
+ {
+  "text": "Grok Bot",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/6813.js",
+  "ctx": "21*n(286762).nD},premiumFeature:\"claude_connections\",matchesHarness:n(964280).J},grok_bot:{id:\"grok_bot\",name:\"Grok Bot\",capabilities:{agentPage:!1,modelPicker:!1},chatRetention:void 0,premiumFeature:\"grok_bot_connection",
+  "new_chunk": true
+ }
+]

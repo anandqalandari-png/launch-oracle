@@ -1382,6 +1382,11 @@
     "date": "2026-11-19",
     "confidence": 0.6,
     "note": "Many new onboarding v2 strings: transcribe your voice and others, speaker labels for Google Meet and Zoom, device control, the Notetaker installer flow, and a 'Get started' intro. A meeting_notes_launch_day_modal gate suggests a launch-day "
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.6,
+    "note": "There is more onboarding v2 copy: auto-filing of recurring meeting notes into a chosen database, a checklist, and a desktop download prompt. This points to a fully built flow."
    }
   ],
   "evidence": [
@@ -1510,6 +1515,30 @@
     "kind": "key",
     "first_seen": "2026-11-19",
     "new_chunk": false
+   },
+   {
+    "text": "Notes from each recurring meeting are filed automatically in the database you choose, so they are easier to find in Notion. Review our suggestions below.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "No recurring meetings to organize. Task marked done.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Download Notion for the best experience",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Get high quality transcription and meeting reminders",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -1548,6 +1577,11 @@
     "date": "2026-11-11",
     "confidence": 0.5,
     "note": "A new error string for a row-count limit on bulk actions, alongside the existing progress snackbar. This suggests the feature is being hardened with limits before release."
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.5,
+    "note": "New bulk action progress snackbar error states show the feature is being built out in detail."
    }
   ],
   "evidence": [
@@ -1585,6 +1619,18 @@
     "text": "Too many rows to change at once. Select fewer than {limit, number} rows and try again.",
     "kind": "copy",
     "first_seen": "2026-11-11",
+    "new_chunk": false
+   },
+   {
+    "text": "The action stopped because “{pageTitle}” couldn’t be changed.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "The action stopped because one of the rows couldn’t be changed.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
     "new_chunk": false
    }
   ],
@@ -3580,6 +3626,11 @@
     "date": "2026-11-20",
     "confidence": 0.5,
     "note": "A skill editor with a save button and file-tree view, plus canShare and draft state, is now present."
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.5,
+    "note": "New error copy shows skill sharing is built and stores skills in the user's Drive, with a storage-full failure case. This supports sharing being close to ready."
    }
   ],
   "evidence": [
@@ -3666,6 +3717,12 @@
     "kind": "copy",
     "first_seen": "2026-11-20",
     "new_chunk": false
+   },
+   {
+    "text": "Your Google Drive storage is full. Free up space to share this skill.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": true
    }
   ],
   "prd": {
@@ -3881,7 +3938,7 @@
   "first_evidence": "2026-11-09",
   "window_days": 90,
   "deadline": "2027-02-07",
-  "confidence": 0.6,
+  "confidence": 0.65,
   "history": [
    {
     "date": "2026-11-09",
@@ -3922,6 +3979,11 @@
     "date": "2026-11-25",
     "confidence": 0.6,
     "note": "A retry action and a named actor 'Triage Autopilot' suggest the feature is nearly finished."
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.65,
+    "note": "The triage investigation UI now has a recommendation (fix it or gather more information), a toggle to show or hide the investigation, and a path into a Linear Agent chat."
    }
   ],
   "evidence": [
@@ -4050,6 +4112,24 @@
     "kind": "copy",
     "first_seen": "2026-11-25",
     "new_chunk": false
+   },
+   {
+    "text": "Autopilot result",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Show investigation",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Gather more information",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": true
    }
   ],
   "prd": {
@@ -4395,6 +4475,11 @@
     "date": "2026-11-21",
     "confidence": 0.5,
     "note": "The writing-followups.current-draft-prompt string is now localised, which supports the existing forecast. This suggests the feature is being finalised."
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.5,
+    "note": "The string 'lightweight-web.writing-followups.current-draft-prompt' is now localised, which shows the follow-up prompts are built to refine the current draft. This is a modest sign of maturity."
    }
   ],
   "evidence": [
@@ -4498,6 +4583,12 @@
     "text": "Használd a szövegtervezet alábbi, aktuális változatát:",
     "kind": "copy",
     "first_seen": "2026-11-21",
+    "new_chunk": false
+   },
+   {
+    "text": "Uporabi trenutni osnutek, naveden spodaj:",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
     "new_chunk": false
    }
   ],
@@ -6055,6 +6146,11 @@
     "date": "2026-11-21",
     "confidence": 0.6,
     "note": "New strings show the full settings flow: an invite modal, a recipient who can accept or decline, remove and resend actions, a personal-note email to the contact, and an unavailable-account error. This is a built settings surface with transl"
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.6,
+    "note": "The strings now exist in many locales and include a settings intro body and a drafted message the user can send to the person they want to name. This suggests localisation is complete and the feature is close to launch."
    }
   ],
   "evidence": [
@@ -6110,6 +6206,18 @@
     "text": "Du kannst deine Vertrauensperson jederzeit in den ChatGPT-Einstellungen ändern oder entfernen.",
     "kind": "copy",
     "first_seen": "2026-11-21",
+    "new_chunk": false
+   },
+   {
+    "text": "Hvis du i fremtiden snakker med ChatGPT om selvmord på en måte som gir grunn til alvorlig bekymring for sikkerheten din, kan vi automatisk varsle den betrodde kontakten din, slik at vedkommende kan ta kontakt og høre hvordan du har det.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "ChatGPT ima funkcijo, s katero lahko dodam zaupanja vreden stik — nekoga, ki bi prejel obvestilo, če bi kazalo, da potrebujem podporo. Pri tem imam v mislih tebe, zato me zanima, kako se ti to zdi.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
     "new_chunk": false
    }
   ],
@@ -6822,7 +6930,7 @@
   "first_evidence": "2026-11-12",
   "window_days": 60,
   "deadline": "2027-01-11",
-  "confidence": 0.6,
+  "confidence": 0.62,
   "history": [
    {
     "date": "2026-11-12",
@@ -6848,6 +6956,11 @@
     "date": "2026-11-28",
     "confidence": 0.6,
     "note": "Dry-run start and error handling now exists and is sent to Agent, so the flow is wired up."
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.62,
+    "note": "A tooltip on the Dry run button confirms the dry-run option."
    }
   ],
   "evidence": [
@@ -6915,6 +7028,12 @@
     "text": "Try starting the dry run again",
     "kind": "copy",
     "first_seen": "2026-11-28",
+    "new_chunk": false
+   },
+   {
+    "text": "Test without making changes",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
     "new_chunk": false
    }
   ],
@@ -7684,7 +7803,7 @@
   "first_evidence": "2026-11-13",
   "window_days": 45,
   "deadline": "2026-12-28",
-  "confidence": 0.4,
+  "confidence": 0.6,
   "history": [
    {
     "date": "2026-11-13",
@@ -7695,6 +7814,11 @@
     "date": "2026-11-19",
     "confidence": 0.4,
     "note": "The session model label now appends \" · Fast\" when fast mode is on, so the UI is being built."
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.6,
+    "note": "The speed picker for a session lists speed options and disables the one already in use."
    }
   ],
   "evidence": [
@@ -7714,6 +7838,12 @@
     "text": "Turned on fast mode",
     "kind": "copy",
     "first_seen": "2026-11-13",
+    "new_chunk": false
+   },
+   {
+    "text": "The session already runs at this speed",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
     "new_chunk": false
    }
   ],
@@ -9718,7 +9848,7 @@
   "first_evidence": "2026-11-17",
   "window_days": 60,
   "deadline": "2027-01-16",
-  "confidence": 0.5,
+  "confidence": 0.55,
   "history": [
    {
     "date": "2026-11-17",
@@ -9729,6 +9859,11 @@
     "date": "2026-11-19",
     "confidence": 0.5,
     "note": "Validation messages for applying suggestions suggest the apply flow is in place."
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.55,
+    "note": "The apply-suggestion flow now has states for applying to a Diff draft and for suggestions that must be opened in Reviews."
    }
   ],
   "evidence": [
@@ -10324,6 +10459,11 @@
     "date": "2026-11-30",
     "confidence": 0.4,
     "note": "A newly seen chunk maps Gem data fields including zeroStatePrompts, defaultFeatureMode, brandName and logoUrl, which supports the existing branded-Gems forecast."
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.4,
+    "note": "This code is now also in the non-logged-in web bundle. It maps the gem fields brandName, logoUrl, zeroStatePrompts and defaultFeatureMode, so the data model is wired through."
    }
   ],
   "evidence": [
@@ -10397,6 +10537,12 @@
     "text": ",zeroStatePrompts:[...b.oD],defaultFeatureMode:(p=b.pja)!=null?p:null,brandName:(t=(e=b.bea)==null?void 0:e.JYa)!=null?t:",
     "kind": "copy",
     "first_seen": "2026-11-30",
+    "new_chunk": true
+   },
+   {
+    "text": ",zeroStatePrompts:[...b.xD],defaultFeatureMode:(n=b.tja)!=null?n:null,brandName:(t=(e=b.cea)==null?void 0:e.eZa)!=null?t:",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
     "new_chunk": true
    }
   ],
@@ -10472,12 +10618,17 @@
   "first_evidence": "2026-11-18",
   "window_days": 90,
   "deadline": "2027-02-16",
-  "confidence": 0.2,
+  "confidence": 0.4,
   "history": [
    {
     "date": "2026-11-18",
     "confidence": 0.2,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.4,
+    "note": "A new sales-assisted gate for the external personal agents Labs feature suggests a gated or paid rollout. The same code defines the model picker key next to a Grok Bot harness, so the family is expanding."
    }
   ],
   "evidence": [
@@ -10485,6 +10636,18 @@
     "text": "labs_external_personal_agents_model_picker",
     "kind": "key",
     "first_seen": "2026-11-18",
+    "new_chunk": true
+   },
+   {
+    "text": "labs_external_personal_agents_sales_assisted",
+    "kind": "key",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "labs_grok_bot_connections",
+    "kind": "key",
+    "first_seen": "2026-12-01",
     "new_chunk": true
    }
   ],
@@ -11507,6 +11670,11 @@
     "date": "2026-11-20",
     "confidence": 0.55,
     "note": "A new sub-flag adds source excerpts (Slack, customer requests) beside the Guide v2 backstory."
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.55,
+    "note": "Backstory loading and a feedback action for the Guide now exist."
    }
   ],
   "evidence": [
@@ -11532,6 +11700,18 @@
     "text": "Show excerpts of the backstory's sources, such as Slack messages and customer requests, beside the Guide backstory. Sources are saved either way.",
     "kind": "copy",
     "first_seen": "2026-11-20",
+    "new_chunk": false
+   },
+   {
+    "text": "Gathering backstory",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Report bad Guide…",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
     "new_chunk": false
    }
   ],
@@ -11777,7 +11957,7 @@
   "first_evidence": "2026-11-20",
   "window_days": 45,
   "deadline": "2027-01-04",
-  "confidence": 0.6,
+  "confidence": 0.5,
   "history": [
    {
     "date": "2026-11-20",
@@ -11803,6 +11983,11 @@
     "date": "2026-11-25",
     "confidence": 0.6,
     "note": "Danish and French translations of the receiver-voice-upsell title, description and start strings have now shipped, along with a dismiss control (data-receiver-voice-dismiss). This suggests the prompt is close to final and rolling out across"
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.5,
+    "note": "Receiver-side upsells on shared pages now include a localised dictation variant ('receiver-dictation-upsell' with title, description and start button) next to the voice upsell. This shows a broader family of upsells for people who open shar"
    }
   ],
   "evidence": [
@@ -11925,6 +12110,12 @@
     "kind": "copy",
     "first_seen": "2026-11-25",
     "new_chunk": false
+   },
+   {
+    "text": "Pretvorite izgovorjene zamisli v sporočilo",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -11952,7 +12143,7 @@
   "first_evidence": "2026-11-20",
   "window_days": 60,
   "deadline": "2027-01-19",
-  "confidence": 0.6,
+  "confidence": 0.45,
   "history": [
    {
     "date": "2026-11-20",
@@ -11968,6 +12159,11 @@
     "date": "2026-11-28",
     "confidence": 0.6,
     "note": "A keyboard shortcut for toggling between Chat and Task (task_mode) is a further sign that Task mode is close to shipping."
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.45,
+    "note": "New privacy disclosure copy for tasks says Gemini may share contact details with third parties. This is the kind of onboarding text that appears close to launch."
    }
   ],
   "evidence": [
@@ -11999,6 +12195,12 @@
     "text": "Switch between Chat and Task",
     "kind": "copy",
     "first_seen": "2026-11-28",
+    "new_chunk": true
+   },
+   {
+    "text": "To work on tasks, Gemini may share �#2�info�/#2�, like contact details, with third parties.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
     "new_chunk": true
    }
   ],
@@ -12848,7 +13050,7 @@
   "first_evidence": "2026-11-21",
   "window_days": 90,
   "deadline": "2027-02-19",
-  "confidence": 0.4,
+  "confidence": 0.5,
   "history": [
    {
     "date": "2026-11-21",
@@ -12864,6 +13066,11 @@
     "date": "2026-11-26",
     "confidence": 0.4,
     "note": "Artifact-detection code checks for artifact IDs containing 'personal_sn' and a Spark artifact type. This suggests the snapshot is handled as a first-class artifact in the client."
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.5,
+    "note": "There is now a dedicated Personal Intelligence page with a memory-page sections bridge and a delete-all-memory action, so curate and delete controls are being built."
    }
   ],
   "evidence": [
@@ -12896,6 +13103,24 @@
     "kind": "copy",
     "first_seen": "2026-11-26",
     "new_chunk": true
+   },
+   {
+    "text": "The Gemini viewer is unavailable for the Personal Intelligence page.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Boq bridge \"personalCurationBridge.getSectionsForMemoryPage\" is not available.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Boq bridge \"personalCurationBridge.deleteAllMemory\" is not available.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -14228,6 +14453,11 @@
     "date": "2026-11-26",
     "confidence": 0.5,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.5,
+    "note": "A Meetings project page now has its description copy."
    }
   ],
   "evidence": [
@@ -14278,6 +14508,12 @@
     "kind": "copy",
     "first_seen": "2026-11-26",
     "new_chunk": true
+   },
+   {
+    "text": "Add the notes members share of this project's meetings",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -14762,12 +14998,17 @@
   "first_evidence": "2026-11-27",
   "window_days": 60,
   "deadline": "2027-01-26",
-  "confidence": 0.4,
+  "confidence": 0.5,
   "history": [
    {
     "date": "2026-11-27",
     "confidence": 0.4,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.5,
+    "note": "Workspace and team home now has user-created sections of documents and links."
    }
   ],
   "evidence": [
@@ -14787,6 +15028,18 @@
     "text": "Then reply with a short summary of what you set up, and suggest one or two changes the user could ask for next, such as renaming a section or moving a document.",
     "kind": "copy",
     "first_seen": "2026-11-27",
+    "new_chunk": false
+   },
+   {
+    "text": "Group related documents and links into sections everyone can browse",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "The section was not created",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
     "new_chunk": false
    }
   ],
@@ -15137,12 +15390,17 @@
   "first_evidence": "2026-11-29",
   "window_days": 90,
   "deadline": "2027-02-27",
-  "confidence": 0.4,
+  "confidence": 0.62,
   "history": [
    {
     "date": "2026-11-29",
     "confidence": 0.4,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-12-01",
+    "confidence": 0.62,
+    "note": "New Pages settings pages show Datadog webhook setup, per-team alert toggles and incident.io acknowledgement sync. The feature is built out and each alert starts an agent investigation."
    }
   ],
   "evidence": [
@@ -15181,6 +15439,24 @@
     "kind": "copy",
     "first_seen": "2026-11-29",
     "new_chunk": false
+   },
+   {
+    "text": "Page teams when Datadog monitors alert. Each new alert starts an agent investigation.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": true
+   },
+   {
+    "text": "Datadog monitors page this team when their message mentions its webhook",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": true
+   },
+   {
+    "text": "Acknowledging an escalation in incident.io also acknowledges its page",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": true
    }
   ],
   "prd": {
@@ -15310,6 +15586,389 @@
    "open_questions": [
     "Can users configure or add sections themselves?",
     "Is this limited to team pages?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "chatgpt-2026-12-01-song-playback-controls-in-generative-ui",
+  "app": "chatgpt",
+  "app_name": "ChatGPT",
+  "title": "Song playback controls in generative UI",
+  "one_liner": "ChatGPT's generative UI widgets can play and pause a named song by title and artist from inside a conversation.",
+  "category": "new_feature",
+  "created": "2026-12-01",
+  "first_evidence": "2026-12-01",
+  "window_days": 90,
+  "deadline": "2027-03-01",
+  "confidence": 0.25,
+  "history": [
+   {
+    "date": "2026-12-01",
+    "confidence": 0.25,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "GenUI.play_song requires a nonempty song title and artist of at most 512 characters each.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "GenUI.pause_song does not accept arguments.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "GenUI.triggerAgenticHandoff requires a query string and an optional reason string.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Music requests in ChatGPT currently produce only text answers or links, so users cannot listen to a track from the chat.",
+   "users": "Logged-in users, probably starting with those who have a music app connected.",
+   "what": "A client-side GenUI action API lets model-generated UI call play_song(title, artist) and pause_song(). A related triggerAgenticHandoff(query, reason) call lets a widget hand off to a new agentic turn.",
+   "how_it_appears": "Inline interactive widgets or cards in the conversation, with play and pause buttons.",
+   "rollout_guess": "Inferred: a gradual rollout alongside a music-provider integration, or inside an app or widget SDK.",
+   "open_questions": [
+    "Which audio source does playback use: a music-service integration, previews, or a web player?",
+    "Is this a first-party widget or an API for third-party apps?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "gemini-2026-12-01-agent-purchase-confirmation-with-expirin",
+  "app": "gemini",
+  "app_name": "Gemini",
+  "title": "Agent purchase confirmation with expiring approval",
+  "one_liner": "When Gemini's agent is ready to buy something, users must confirm the purchase within a time limit, and if it expires they can retry without being charged.",
+  "category": "new_feature",
+  "created": "2026-12-01",
+  "first_evidence": "2026-12-01",
+  "window_days": 90,
+  "deadline": "2027-03-01",
+  "confidence": 0.3,
+  "history": [
+   {
+    "date": "2026-12-01",
+    "confidence": 0.3,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Time ran out to confirm purchase",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": true
+   },
+   {
+    "text": "You weren’t charged. Try again to resume your purchase.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": true
+   }
+  ],
+  "prd": {
+   "problem": "Agentic purchases need explicit, time-boxed user authorisation before any money moves.",
+   "users": "Gemini users running agent tasks that involve shopping or checkout.",
+   "what": "A confirmation step, shown inline or in a modal iframe, that records the user's approval of a purchase (a 'mandate'). If it times out, an 'expired' dialog says nothing was charged and offers a retry.",
+   "how_it_appears": "A dialog in the agent task or conversation flow. The code names a 'remy-mandate-expired-dialog' and a 'remy-closed-mandate-iframe-container' that can be inline or modal.",
+   "rollout_guess": "Likely staged with agent or agentic-checkout features, in selected regions and for subscribers first.",
+   "open_questions": [
+    "Which merchants or payment methods will be supported?",
+    "Is this part of the Remy agent launch or a separate checkout feature?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "notion-2026-12-01-grok-bot-connection-for-external-persona",
+  "app": "notion",
+  "app_name": "Notion",
+  "title": "Grok Bot connection for external personal agents (Labs)",
+  "one_liner": "Users can connect a Grok-based bot as an external personal agent in Notion, alongside the Claude connection.",
+  "category": "integration",
+  "created": "2026-12-01",
+  "first_evidence": "2026-12-01",
+  "window_days": 90,
+  "deadline": "2027-03-01",
+  "confidence": 0.3,
+  "history": [
+   {
+    "date": "2026-12-01",
+    "confidence": 0.3,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "labs_grok_bot_connections",
+    "kind": "key",
+    "first_seen": "2026-12-01",
+    "new_chunk": true
+   },
+   {
+    "text": "Grok Bot",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": true
+   }
+  ],
+  "prd": {
+   "problem": "Users who work with different AI assistants want to bring them into Notion rather than being limited to Notion's own agent.",
+   "users": "Labs participants, and possibly paying workspaces if it is gated as a premium feature.",
+   "what": "A new 'grok_bot' harness entry in the external personal agents list. It has a 'labs_grok_bot_connections' Labs key and a premiumFeature entry starting 'grok_bot_connection'. Its capabilities are agentPage:false and modelPicker:false.",
+   "how_it_appears": "Inside the Labs external personal agents / connections settings, next to the existing Claude entry.",
+   "rollout_guess": "Labs opt-in first, possibly sales-assisted or gated by plan, since a premium feature flag is attached.",
+   "open_questions": [
+    "Is the Grok bot available to all plans or only to those with a premium feature entitlement?",
+    "Will it get an agent page and a model picker later? Both are currently false."
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "notion-2026-12-01-admin-editable-workspace-mcp-configurati",
+  "app": "notion",
+  "app_name": "Notion",
+  "title": "Admin-editable workspace MCP configurations",
+  "one_liner": "Admins can edit a workspace MCP configuration's name and description, with a warning when members are already connected through it.",
+  "category": "new_feature",
+  "created": "2026-12-01",
+  "first_evidence": "2026-12-01",
+  "window_days": 90,
+  "deadline": "2027-03-01",
+  "confidence": 0.2,
+  "history": [
+   {
+    "date": "2026-12-01",
+    "confidence": 0.2,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Members are connected through this configuration. Only its name and description can be changed.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "This configuration changed. Reload it before saving.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Admins need to manage which MCP servers the workspace offers, without breaking connections members already have.",
+   "users": "Workspace admins and members who use MCP connections.",
+   "what": "An edit form for workspace-level MCP configurations. It restricts edits once members are connected and detects concurrent changes. Inferred: it also covers domain verification, since the surrounding code mentions a verified domain.",
+   "how_it_appears": "Admin settings, in a connections or MCP section.",
+   "rollout_guess": "Likely a quiet admin-settings addition. It may already be partly live.",
+   "open_questions": [
+    "Is this an extension of an already-shipped workspace MCP feature?",
+    "Is it limited to Enterprise?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-12-01-local-agents-across-multiple-workspaces",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Local agents across multiple workspaces",
+  "one_liner": "Run coding agents on your own computer with your existing subscriptions, and connect one computer's local agents to several Linear workspaces, with support for OpenCode and Antigravity.",
+  "category": "expansion",
+  "created": "2026-12-01",
+  "first_evidence": "2026-12-01",
+  "window_days": 60,
+  "deadline": "2027-01-30",
+  "confidence": 0.5,
+  "history": [
+   {
+    "date": "2026-12-01",
+    "confidence": 0.5,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Local agents on this computer are connected to another workspace. Add this workspace to use them here too.",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Connect this workspace",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Run coding agents on your computer, using the subscriptions you already have",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Update the desktop app to connect additional workspaces",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "In a terminal, run auth login with the OpenCode executable and environment that the settings file gives this agent, then check again",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Local coding agents are tied to a single workspace, so people with several workspaces have to reconnect them each time.",
+   "users": "Developers using Linear Code local agents on the desktop app, in more than one workspace.",
+   "what": "Connect and disconnect workspaces for local agents on a computer. Sign in to each agent (including OpenCode and Antigravity) and see its connection status.",
+   "how_it_appears": "Workspace settings for the local coding worker, with Connect and Disconnect workspace actions and a browser sign-in step. Status badges read Connected, Waiting to connect and No agents turned on.",
+   "rollout_guess": "Desktop app update first, since the strings gate on the desktop bridge version. Likely announced alongside Linear Code local agents.",
+   "open_questions": [
+    "Is this limited to the desktop app, or also available from the CLI?",
+    "Will local agents be available on all plans?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-12-01-zero-data-retention-enforcement-for-codi",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Zero data retention enforcement for coding agents",
+  "one_liner": "Workspace admins can enforce, ask about, or ignore zero data retention for coding models, and members get a one-time consent prompt for models that retain data.",
+  "category": "new_feature",
+  "created": "2026-12-01",
+  "first_evidence": "2026-12-01",
+  "window_days": 45,
+  "deadline": "2027-01-15",
+  "confidence": 0.6,
+  "history": [
+   {
+    "date": "2026-12-01",
+    "confidence": 0.6,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Enforce Zero Data Retention",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Require zero data retention for coding sessions",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Block models that retain data",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Ask each member once before using models that retain data",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Allow data retention?",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Some coding models retain session data, which is a problem for privacy-conscious workspaces.",
+   "users": "Workspace admins and members who run coding sessions.",
+   "what": "An admin policy with three modes: Enforce (block models that retain data), Ask (each member consents once) and Don't enforce. The model picker shows blocked models, and sessions that need consent show a waiting state.",
+   "how_it_appears": "The coding agent section of workspace settings. Members also see an Allow data retention? dialog, a Model not allowed dialog, and a Blocked by data retention note on the default model selector.",
+   "rollout_guess": "Ships alongside the other coding agent admin controls.",
+   "open_questions": [
+    "Which models count as zero-data-retention?",
+    "Is the policy limited to certain plans?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-12-01-pull-request-expected-outcomes",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Pull request expected outcomes",
+  "one_liner": "Track whether a pull request's expected outcome is live and met after release, merge, deploy or a flag change, with follow-up flagged.",
+  "category": "new_feature",
+  "created": "2026-12-01",
+  "first_evidence": "2026-12-01",
+  "window_days": 75,
+  "deadline": "2027-02-14",
+  "confidence": 0.4,
+  "history": [
+   {
+    "date": "2026-12-01",
+    "confidence": 0.4,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Expected outcome",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Follow-up needed",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Not measured",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Not live",
+    "kind": "copy",
+    "first_seen": "2026-12-01",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Teams can't tell whether a merged change did what it was supposed to do.",
+   "users": "Engineers and reviewers using Linear Reviews.",
+   "what": "Each pull request carries an outcome statement. Its status (Not live, Watching, Met, Not met, Reverted, Not measured) updates on release, merge, deploy or flag change, with a flag for needed follow-up.",
+   "how_it_appears": "The pull request overview in Reviews, as a status line with an Expected outcome tooltip.",
+   "rollout_guess": "Likely rolls out with the other pull request status and evidence work.",
+   "open_questions": [
+    "Who sets the expected outcome: the author or an agent?",
+    "Is this tied to feature-flag management on issues?"
    ]
   },
   "status": "open",
