@@ -1351,7 +1351,7 @@
   "first_evidence": "2026-11-06",
   "window_days": 60,
   "deadline": "2027-01-05",
-  "confidence": 0.6,
+  "confidence": 0.45,
   "history": [
    {
     "date": "2026-11-06",
@@ -1387,6 +1387,11 @@
     "date": "2026-12-01",
     "confidence": 0.6,
     "note": "There is more onboarding v2 copy: auto-filing of recurring meeting notes into a chosen database, a checklist, and a desktop download prompt. This points to a fully built flow."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.45,
+    "note": "The meeting_notes_signup_flow experiment has two variants, hard_paywall and soft_paywall. It sits next to meeting_notes_launch_intro and meeting_notes_daily_digest_email. This points to a Meeting Notes signup/onboarding funnel with paywall "
    }
   ],
   "evidence": [
@@ -1539,6 +1544,12 @@
     "kind": "copy",
     "first_seen": "2026-12-01",
     "new_chunk": false
+   },
+   {
+    "text": "hard_paywall",
+    "kind": "key",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -1659,7 +1670,7 @@
   "first_evidence": "2026-11-06",
   "window_days": 90,
   "deadline": "2027-02-04",
-  "confidence": 0.4,
+  "confidence": 0.42,
   "history": [
    {
     "date": "2026-11-06",
@@ -1670,6 +1681,11 @@
     "date": "2026-11-24",
     "confidence": 0.4,
     "note": "A new gate shows a convert modal when meeting blocks are moved between spaces or databases. This suggests the convert flow is being wired into the move interaction."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.42,
+    "note": "The new experiment flag is exposure-logged while the user is editing an AI meeting notes (aimn) title. This suggests the meeting block may be auto-converted into a regular page after a title edit. It is being tested, so rollout is probably "
    }
   ],
   "evidence": [
@@ -1707,6 +1723,12 @@
     "text": "meetings_db_convert_modal_on_move_enabled",
     "kind": "key",
     "first_seen": "2026-11-24",
+    "new_chunk": false
+   },
+   {
+    "text": "aimn_title_auto_conversion_experiment",
+    "kind": "flag",
+    "first_seen": "2026-12-03",
     "new_chunk": false
    }
   ],
@@ -2937,7 +2959,7 @@
   "first_evidence": "2026-11-07",
   "window_days": 75,
   "deadline": "2027-01-21",
-  "confidence": 0.5,
+  "confidence": 0.7,
   "history": [
    {
     "date": "2026-11-07",
@@ -2963,6 +2985,11 @@
     "date": "2026-11-20",
     "confidence": 0.5,
     "note": "Reviews can rerun evidence scenarios, all of them or only the failed ones, with extra instructions."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.7,
+    "note": "Evidence now has an actions menu, Copy as Markdown, and scenario reruns."
    }
   ],
   "evidence": [
@@ -3030,6 +3057,24 @@
     "text": "Rerun failed scenarios",
     "kind": "copy",
     "first_seen": "2026-11-20",
+    "new_chunk": false
+   },
+   {
+    "text": "Evidence actions",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Rerun failed scenario",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Evidence copied to clipboard",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
     "new_chunk": false
    }
   ],
@@ -3146,7 +3191,7 @@
   "first_evidence": "2026-11-07",
   "window_days": 90,
   "deadline": "2027-02-05",
-  "confidence": 0.5,
+  "confidence": 0.7,
   "history": [
    {
     "date": "2026-11-07",
@@ -3187,6 +3232,11 @@
     "date": "2026-11-30",
     "confidence": 0.5,
     "note": "Local agents get Windows and WSL 2 installation, sleep prevention and notes on what local sessions cannot yet do."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.7,
+    "note": "Handoff of a local session to the cloud has request, pending, completed and error states."
    }
   ],
   "evidence": [
@@ -3309,6 +3359,24 @@
     "kind": "copy",
     "first_seen": "2026-11-30",
     "new_chunk": false
+   },
+   {
+    "text": "Moving session to cloud…",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Session moved to cloud",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Wait for or cancel queued prompts before moving to cloud",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -3336,7 +3404,7 @@
   "first_evidence": "2026-11-07",
   "window_days": 90,
   "deadline": "2027-02-05",
-  "confidence": 0.6,
+  "confidence": 0.5,
   "history": [
    {
     "date": "2026-11-07",
@@ -3362,6 +3430,11 @@
     "date": "2026-11-16",
     "confidence": 0.6,
     "note": "Detach actions for issues and projects and a workspace feature flags navigation key add more build-out evidence."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.5,
+    "note": "Rollout stages per issue are now evident, with LaunchDarkly stage targeting and removal."
    }
   ],
   "evidence": [
@@ -3442,6 +3515,24 @@
     "kind": "key",
     "first_seen": "2026-11-16",
     "new_chunk": true
+   },
+   {
+    "text": "Remove rollout?",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Removing rollout stops stage targeting for",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "No rollout stage",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -3600,7 +3691,7 @@
   "first_evidence": "2026-11-09",
   "window_days": 45,
   "deadline": "2026-12-24",
-  "confidence": 0.5,
+  "confidence": 0.55,
   "history": [
    {
     "date": "2026-11-09",
@@ -3631,6 +3722,11 @@
     "date": "2026-12-01",
     "confidence": 0.5,
     "note": "New error copy shows skill sharing is built and stores skills in the user's Drive, with a storage-full failure case. This supports sharing being close to ready."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.55,
+    "note": "Skill creation now has a file-upload channel and a skill preview component, in addition to the existing library strings."
    }
   ],
   "evidence": [
@@ -3723,6 +3819,18 @@
     "kind": "copy",
     "first_seen": "2026-12-01",
     "new_chunk": true
+   },
+   {
+    "text": ",stagedEntries:i?s:void 0,pendingBlobId:i?void 0:e.blobId,creationChannel:",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "gemini-skill-preview",
+    "kind": "key",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -4995,7 +5103,7 @@
   "first_evidence": "2026-11-10",
   "window_days": 60,
   "deadline": "2027-01-09",
-  "confidence": 0.5,
+  "confidence": 0.72,
   "history": [
    {
     "date": "2026-11-10",
@@ -5026,6 +5134,11 @@
     "date": "2026-11-30",
     "confidence": 0.5,
     "note": "The agent now has an Autopilot tool that can check status, turn it on or off and update its tasks, which suggests the feature is further along."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.72,
+    "note": "Scopes are now defined: checks, conflicts, agent and human comments, reviewers and mark ready."
    }
   ],
   "evidence": [
@@ -5117,6 +5230,24 @@
     "text": "Turned off Autopilot",
     "kind": "copy",
     "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": "Turn off auto-merge",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Fixes failing checks, or reruns ones that failed for unrelated reasons",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Marks a draft ready once checks pass and there are no conflicts. Does nothing if the pull request is already open.",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
     "new_chunk": false
    }
   ],
@@ -5315,7 +5446,7 @@
   "first_evidence": "2026-11-10",
   "window_days": 75,
   "deadline": "2027-01-24",
-  "confidence": 0.5,
+  "confidence": 0.6,
   "history": [
    {
     "date": "2026-11-10",
@@ -5326,6 +5457,11 @@
     "date": "2026-11-21",
     "confidence": 0.5,
     "note": "Pinned documents are now called 'Key documents', with team and workspace scopes and add/remove actions."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.6,
+    "note": "Team home sections can now be edited through pin and section actions."
    }
   ],
   "evidence": [
@@ -5375,6 +5511,18 @@
     "text": "Add to key documents",
     "kind": "copy",
     "first_seen": "2026-11-21",
+    "new_chunk": false
+   },
+   {
+    "text": "Add to team home…",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "New section…",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
     "new_chunk": false
    }
   ],
@@ -6440,6 +6588,11 @@
     "date": "2026-11-30",
     "confidence": 0.4,
     "note": "More Vega UI is appearing in the code: stage overlays, a thinking-header preview and a spotlight bubble with an action slot. The experience is being built out, though nothing says when it ships."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.4,
+    "note": "More Vega UI appears: bubble spotlight frame and action slot, alongside a Daily Brief thread scrubber."
    }
   ],
   "evidence": [
@@ -6544,6 +6697,18 @@
     "kind": "key",
     "first_seen": "2026-11-30",
     "new_chunk": false
+   },
+   {
+    "text": ",background:pe?p:void 0,borderRadius:pe?",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Daily Brief Thread Scrubber",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -6571,7 +6736,7 @@
   "first_evidence": "2026-11-12",
   "window_days": 60,
   "deadline": "2027-01-11",
-  "confidence": 0.4,
+  "confidence": 0.45,
   "history": [
    {
     "date": "2026-11-12",
@@ -6607,6 +6772,11 @@
     "date": "2026-11-30",
     "confidence": 0.4,
     "note": "An out-of-credits state now drives an accent-styled purchase link with a plus icon, which fits the extra-usage purchase flow."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.45,
+    "note": "The usage-limits UI now has an out-of-credits state on its action link, a plus-icon purchase button, and 'if_extra_usage_enabled' RPC handling."
    }
   ],
   "evidence": [
@@ -6656,6 +6826,18 @@
     "text": ":void 0,onClick:j,ref:b,rel:",
     "kind": "copy",
     "first_seen": "2026-11-30",
+    "new_chunk": false
+   },
+   {
+    "text": ",\"data-out-of-credits\":V||void 0,href:W.url,icon:W.leadingPlusIcon?",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Gemini Usage limits are not available.",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
     "new_chunk": false
    }
   ],
@@ -7217,7 +7399,7 @@
   "first_evidence": "2026-11-12",
   "window_days": 90,
   "deadline": "2027-02-10",
-  "confidence": 0.5,
+  "confidence": 0.55,
   "history": [
    {
     "date": "2026-11-12",
@@ -7248,6 +7430,11 @@
     "date": "2026-11-24",
     "confidence": 0.5,
     "note": "Code review access state now has a GitLab-specific provider name, and review decisions from a GitLab source are handled. GitLab support extends into Reviews."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.55,
+    "note": "A setup flow now has health checks for GitLab project access."
    }
   ],
   "evidence": [
@@ -7303,6 +7490,18 @@
     "text": "in e&&e.integration.service===E.gitlab?",
     "kind": "copy",
     "first_seen": "2026-11-24",
+    "new_chunk": false
+   },
+   {
+    "text": "GitLab can’t reach any projects",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Give the GitLab account behind the workspace’s token access to the projects Linear should read",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
     "new_chunk": false
    }
   ],
@@ -8017,6 +8216,11 @@
     "date": "2026-11-20",
     "confidence": 0.4,
     "note": "Connection states \"Waiting for connection\" and \"Reconnecting\" now appear as thought-status text."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.4,
+    "note": "Conversation stream RPC names next to 'Remove Pending Steering Request' and 'Resume Turn Stream' suggest the steering and resume infrastructure is being built."
    }
   ],
   "evidence": [
@@ -8042,6 +8246,12 @@
     "text": "Waiting for connection",
     "kind": "copy",
     "first_seen": "2026-11-20",
+    "new_chunk": true
+   },
+   {
+    "text": "Attach Conversation Stream",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
     "new_chunk": true
    }
   ],
@@ -10464,6 +10674,11 @@
     "date": "2026-12-01",
     "confidence": 0.4,
     "note": "This code is now also in the non-logged-in web bundle. It maps the gem fields brandName, logoUrl, zeroStatePrompts and defaultFeatureMode, so the data model is wired through."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.4,
+    "note": "The Gem model in a newly seen chunk carries brandName, logoUrl, defaultFeatureMode and zeroStatePrompts fields, which supports the forecast."
    }
   ],
   "evidence": [
@@ -10543,6 +10758,12 @@
     "text": ",zeroStatePrompts:[...b.xD],defaultFeatureMode:(n=b.tja)!=null?n:null,brandName:(t=(e=b.cea)==null?void 0:e.eZa)!=null?t:",
     "kind": "copy",
     "first_seen": "2026-12-01",
+    "new_chunk": true
+   },
+   {
+    "text": ",zeroStatePrompts:[...b.OD],defaultFeatureMode:(n=b.u7)!=null?n:null,brandName:(t=(e=b.Fea)==null?void 0:e.c_a)!=null?t:",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
     "new_chunk": true
    }
   ],
@@ -10958,7 +11179,7 @@
   "first_evidence": "2026-11-18",
   "window_days": 60,
   "deadline": "2027-01-17",
-  "confidence": 0.6,
+  "confidence": 0.7,
   "history": [
    {
     "date": "2026-11-18",
@@ -10969,6 +11190,11 @@
     "date": "2026-11-21",
     "confidence": 0.6,
     "note": "The full set of Trunk queue states and tooltips is now in the code."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.7,
+    "note": "Trunk queue states are now mapped to labels."
    }
   ],
   "evidence": [
@@ -11013,6 +11239,18 @@
     "kind": "copy",
     "first_seen": "2026-11-21",
     "new_chunk": true
+   },
+   {
+    "text": "Tests failed, waiting for other pull requests to finish testing",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Running tests",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -11485,7 +11723,7 @@
   "first_evidence": "2026-11-19",
   "window_days": 75,
   "deadline": "2027-02-02",
-  "confidence": 0.6,
+  "confidence": 0.75,
   "history": [
    {
     "date": "2026-11-19",
@@ -11511,6 +11749,11 @@
     "date": "2026-11-28",
     "confidence": 0.6,
     "note": "Final confirmation dialog copy for public sharing has appeared."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.75,
+    "note": "Settings now include a workspace and team sharing policy (no sharing, admins, editors), denial messages and a Public links management page, so the feature looks near release."
    }
   ],
   "evidence": [
@@ -11578,6 +11821,30 @@
     "text": "Anyone on the web with the link can open this page and any pages inside it without signing in. The link is the page’s URL, so links already shared will work too.",
     "kind": "copy",
     "first_seen": "2026-11-28",
+    "new_chunk": false
+   },
+   {
+    "text": "Only team owners and admins can share this publicly",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Shared pages stop working",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": true
+   },
+   {
+    "text": "Couldn’t save who can share",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": true
+   },
+   {
+    "text": "Revoke public link",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
     "new_chunk": false
    }
   ],
@@ -11957,7 +12224,7 @@
   "first_evidence": "2026-11-20",
   "window_days": 45,
   "deadline": "2027-01-04",
-  "confidence": 0.5,
+  "confidence": 0.45,
   "history": [
    {
     "date": "2026-11-20",
@@ -11988,6 +12255,11 @@
     "date": "2026-12-01",
     "confidence": 0.5,
     "note": "Receiver-side upsells on shared pages now include a localised dictation variant ('receiver-dictation-upsell' with title, description and start button) next to the voice upsell. This shows a broader family of upsells for people who open shar"
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.45,
+    "note": "A new 'receiver voice' component has a start action and a dismiss button with a data-receiver-voice-dismiss attribute. This supports the shared-page Voice upsell having a dismissible UI, but it adds no copy."
    }
   ],
   "evidence": [
@@ -12314,6 +12586,11 @@
     "date": "2026-11-30",
     "confidence": 0.4,
     "note": "New code covers Space conversation binding, history queries and a Space-scoped MCP (Airlock) tool bridge. Spaces are getting real conversation and connector plumbing, not just a page."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.4,
+    "note": "Spaces now have conversation and sharing-gate components, which points to shareable spaces."
    }
   ],
   "evidence": [
@@ -12370,6 +12647,18 @@
     "kind": "copy",
     "first_seen": "2026-11-30",
     "new_chunk": true
+   },
+   {
+    "text": "Space conversation",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Space sharing gates",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -14458,6 +14747,11 @@
     "date": "2026-12-01",
     "confidence": 0.5,
     "note": "A Meetings project page now has its description copy."
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.5,
+    "note": "Notes-provider selection and a rerun of each member's notes are now in the UI."
    }
   ],
   "evidence": [
@@ -14513,6 +14807,24 @@
     "text": "Add the notes members share of this project's meetings",
     "kind": "copy",
     "first_seen": "2026-12-01",
+    "new_chunk": false
+   },
+   {
+    "text": "Choose meeting notes provider",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Share my notes from",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Checking each member's notes app again",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
     "new_chunk": false
    }
   ],
@@ -15926,12 +16238,17 @@
   "first_evidence": "2026-12-01",
   "window_days": 75,
   "deadline": "2027-02-14",
-  "confidence": 0.4,
+  "confidence": 0.5,
   "history": [
    {
     "date": "2026-12-01",
     "confidence": 0.4,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-12-03",
+    "confidence": 0.5,
+    "note": "An expected-outcome card on the PR is collapsible, which suggests a more finished UI."
    }
   ],
   "evidence": [
@@ -15958,6 +16275,18 @@
     "kind": "copy",
     "first_seen": "2026-12-01",
     "new_chunk": false
+   },
+   {
+    "text": "Expand expected outcome",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Minimize expected outcome",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
    }
   ],
   "prd": {
@@ -15969,6 +16298,471 @@
    "open_questions": [
     "Who sets the expected outcome: the author or an agent?",
     "Is this tied to feature-flag management on issues?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "chatgpt-2026-12-03-shared-image-recipient-page-with-create-",
+  "app": "chatgpt",
+  "app_name": "ChatGPT",
+  "title": "Shared image recipient page with 'Create your own' prompt",
+  "one_liner": "People who open a shared ChatGPT image link can download the image, see an 'Image saved' confirmation, and are prompted to create their own image.",
+  "category": "expansion",
+  "created": "2026-12-03",
+  "first_evidence": "2026-12-03",
+  "window_days": 45,
+  "deadline": "2027-01-17",
+  "confidence": 0.25,
+  "history": [
+   {
+    "date": "2026-12-03",
+    "confidence": 0.25,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Create your own",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Image saved",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Shared images do not clearly lead recipients into making their own images, which limits viral growth of image generation.",
+   "users": "Logged-out recipients of shared image links, who are potential new image-generation users.",
+   "what": "A lightweight image viewer for recipients of shared images. It has a download button, an 'Image saved' confirmation and a 'Create your own' call to action.",
+   "how_it_appears": "The lightweight logged-out web shell, on image share/receiver pages, under the keys lightweight-web.image-viewer.download-create-your-own, download-draft-saved and lightweight-web.sharing.image-receiver-download.",
+   "rollout_guess": "Inferred: a gradual rollout to share links. Localisation across dozens of languages suggests the UI is close to finished.",
+   "open_questions": [
+    "Is this a new image-sharing flow, or a localisation backfill for an existing shared-image page?",
+    "What does 'draft saved' mean in an image-download context?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "gemini-2026-12-03-sequence-step-deck-view-for-responses",
+  "app": "gemini",
+  "app_name": "Gemini",
+  "title": "Sequence step deck view for responses",
+  "one_liner": "Gemini shows multi-step responses as a deck of step pills and cards, with a toggle between sequence view modes.",
+  "category": "new_feature",
+  "created": "2026-12-03",
+  "first_evidence": "2026-12-03",
+  "window_days": 90,
+  "deadline": "2027-03-03",
+  "confidence": 0.2,
+  "history": [
+   {
+    "date": "2026-12-03",
+    "confidence": 0.2,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Sequence view mode",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": true
+   },
+   {
+    "text": "Sequence steps",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": true
+   },
+   {
+    "text": "step-deck-enabled",
+    "kind": "key",
+    "first_seen": "2026-12-03",
+    "new_chunk": true
+   }
+  ],
+  "prd": {
+   "problem": "Long multi-step answers or agent outputs are hard to scan as one block of text.",
+   "users": "Gemini web users receiving step-by-step or sequenced responses.",
+   "what": "A sequence container renders a step-deck card with a tablist of step pills and a view-mode toggle button group.",
+   "how_it_appears": "Inside a model response turn, as 'sequence-container-deck' with 'sequence-step-deck-card' and a 'sequence-view-toggle'.",
+   "rollout_guess": "Inferred: gated by 'step-deck-enabled' and tested with a small group before wider release.",
+   "open_questions": [
+    "Which response types produce a sequence (agent tasks, how-tos, plans)?",
+    "Is the deck the default view or an alternative to a list view?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "gemini-2026-12-03-reverse-trial-offer-and-student-verifica",
+  "app": "gemini",
+  "app_name": "Gemini",
+  "title": "Reverse trial offer and student verification upsell cards",
+  "one_liner": "Gemini shows upsell cards offering a reverse trial of the paid plan, or student verification for a student offer.",
+  "category": "pricing",
+  "created": "2026-12-03",
+  "first_evidence": "2026-12-03",
+  "window_days": 60,
+  "deadline": "2027-02-01",
+  "confidence": 0.3,
+  "history": [
+   {
+    "date": "2026-12-03",
+    "confidence": 0.3,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "advancedZsUpsellUtils_reverseTrialOfferCard",
+    "kind": "key",
+    "first_seen": "2026-12-03",
+    "new_chunk": true
+   },
+   {
+    "text": "advancedZsUpsellUtils_studentVerificationCard",
+    "kind": "key",
+    "first_seen": "2026-12-03",
+    "new_chunk": true
+   },
+   {
+    "text": "assistant_lamda_WebGetAdvancedZsUpsellResponse_ReverseTrialOfferCard",
+    "kind": "key",
+    "first_seen": "2026-12-03",
+    "new_chunk": true
+   },
+   {
+    "text": "assistant_lamda_WebGetAdvancedZsUpsellResponse_StudentVerificationCard",
+    "kind": "key",
+    "first_seen": "2026-12-03",
+    "new_chunk": true
+   }
+  ],
+  "prd": {
+   "problem": "Free users have little reason to try the paid tier, and eligible students may not know about their offer.",
+   "users": "Free-tier users and students.",
+   "what": "A 'getAdvancedZsUpsell' RPC returns either a reverse-trial offer card or a student-verification card, which the side nav and upsell surfaces render.",
+   "how_it_appears": "Upsell cards in the side nav ('sideNavUpsellUtils_viewer') and other upgrade surfaces.",
+   "rollout_guess": "Inferred: a 'reverse trial' gives temporary paid features that later revert to free. Likely a gradual regional rollout.",
+   "open_questions": [
+    "How long is the reverse trial and which plan does it unlock?",
+    "Is this new or a refactor of the existing student offer upsell?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-12-03-mcp-apps-interactive-views-in-agent-chat",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "MCP Apps: interactive views in Agent chats",
+  "one_liner": "Linear Agent renders the interactive UI view an MCP tool returns, inside the chat, in a sandboxed frame.",
+  "category": "new_feature",
+  "created": "2026-12-03",
+  "first_evidence": "2026-12-03",
+  "window_days": 60,
+  "deadline": "2027-02-01",
+  "confidence": 0.5,
+  "history": [
+   {
+    "date": "2026-12-03",
+    "confidence": 0.5,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Renders the interactive view that an MCP tool returned with its result.",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "The `mcpApp.id` of the MCP tool result whose view to show.",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "This view is no longer available",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Origins the view may connect to.",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "MCP connector results come back as plain text, so users cannot interact with them in Agent chats.",
+   "users": "Members who use MCP connectors with Linear Agent.",
+   "what": "A McpApp block shows the HTML view an MCP tool returns. It runs under a declared content security policy (connect, resource, frame and base-URI origins), and the host SDK is bundled.",
+   "how_it_appears": "Inline in Linear Agent and Workbench chats, with a 'couldn't load' retry state.",
+   "rollout_guess": "Likely rolls out alongside the connector directory. May ship in stages.",
+   "open_questions": [
+    "Is it available for all connectors or only an allow-list?",
+    "How does it relate to code widgets in Linear Agent?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-12-03-triage-autopilot-auto-land-fixes",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Triage Autopilot auto-land fixes",
+  "one_liner": "Triage Autopilot merges small, verified fixes automatically when it is confident, with a per-team auto-land setting.",
+  "category": "new_feature",
+  "created": "2026-12-03",
+  "first_evidence": "2026-12-03",
+  "window_days": 60,
+  "deadline": "2027-02-01",
+  "confidence": 0.4,
+  "history": [
+   {
+    "date": "2026-12-03",
+    "confidence": 0.4,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Auto-land fixes",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Linear merges small, verified fixes it's confident in. Linear turned this on for the team.",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Linear turns auto-land on for each team",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Small triaged bugs still need a human to merge the fix.",
+   "users": "Teams using Triage Autopilot.",
+   "what": "An 'Auto-land fixes' setting under the Autopilot investigate/resolve choices. It is locked on, and the copy says Linear turns it on per team.",
+   "how_it_appears": "Triage Autopilot settings, in a section that chooses how issues are investigated and resolved.",
+   "rollout_guess": "Ships with Triage Autopilot.",
+   "open_questions": [
+    "Can admins turn it off later?",
+    "What does 'confident' mean in practice?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-12-03-customer-signal-findings-in-linear-revie",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Customer signal findings in Linear Review",
+  "one_liner": "Review findings and PR tags show whether a pull request addresses, partially addresses or works against customer signals.",
+  "category": "new_feature",
+  "created": "2026-12-03",
+  "first_evidence": "2026-12-03",
+  "window_days": 90,
+  "deadline": "2027-03-03",
+  "confidence": 0.35,
+  "history": [
+   {
+    "date": "2026-12-03",
+    "confidence": 0.35,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Name the customer signal on customer signal findings, and only on them.",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Works against",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Partially addresses",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Partially addressed",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Reviewers cannot see how a change relates to customer demand.",
+   "users": "Engineers and PMs reviewing pull requests in Linear Reviews.",
+   "what": "A 'customerSignal' finding kind, and tags showing a relation (addresses, partially addresses, works against) with a customer count. Signal status is open, partially addressed or addressed.",
+   "how_it_appears": "Linear Review findings and PR tags.",
+   "rollout_guess": "Tied to customer signals and Linear Review.",
+   "open_questions": [
+    "Is it available without the Customers plan?",
+    "Is the relation inferred by the agent?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-12-03-import-documents-with-agent",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Import documents with Agent",
+  "one_liner": "Linear Agent brings in documents from the tools you already use, from an empty documents page.",
+  "category": "new_feature",
+  "created": "2026-12-03",
+  "first_evidence": "2026-12-03",
+  "window_days": 60,
+  "deadline": "2027-02-01",
+  "confidence": 0.45,
+  "history": [
+   {
+    "date": "2026-12-03",
+    "confidence": 0.45,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Import with Agent",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Documents for everyone in the workspace appear here",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Moving existing docs into Linear is manual.",
+   "users": "Workspace admins and members with an empty documents area.",
+   "what": "An 'Import with Agent' button starts an agent import. The empty state offers 'Import your existing documents' or 'Create your first document', with template suggestions.",
+   "how_it_appears": "The documents empty state.",
+   "rollout_guess": "Ships with the documents/pages and home work.",
+   "open_questions": [
+    "Which source tools are supported?",
+    "Does it need the Agent plan?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-12-03-native-pull-request-stacks-in-reviews",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Native pull request stacks in Reviews",
+  "one_liner": "Stacked pull requests are tracked as a native stack that merges as a unit, and can be unstacked so each PR merges into the one beneath it.",
+  "category": "new_feature",
+  "created": "2026-12-03",
+  "first_evidence": "2026-12-03",
+  "window_days": 75,
+  "deadline": "2027-02-16",
+  "confidence": 0.35,
+  "history": [
+   {
+    "date": "2026-12-03",
+    "confidence": 0.35,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Instead of merging as a unit, each stacked PR will merge into the branch of the PR beneath it. Merged and queued pull requests will remain in the stack.",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Merging with stack",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Large changes split into dependent PRs are hard to manage and merge.",
+   "users": "Engineers using Linear Reviews.",
+   "what": "A native stack id on pull requests, an 'Unstack these pull requests?' confirmation, and a merge-queue state for stacked PRs.",
+   "how_it_appears": "The Reviews pull request view and its merge controls.",
+   "rollout_guess": "Likely paired with split-PR-with-agent.",
+   "open_questions": [
+    "Does it work with Graphite stacks?",
+    "Can it be created in Linear?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-12-03-workbench-completion-sound",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Workbench completion sound",
+  "one_liner": "Play a sound when an agent in your Workbench finishes or needs your input.",
+  "category": "new_feature",
+  "created": "2026-12-03",
+  "first_evidence": "2026-12-03",
+  "window_days": 45,
+  "deadline": "2027-01-17",
+  "confidence": 0.4,
+  "history": [
+   {
+    "date": "2026-12-03",
+    "confidence": 0.4,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Workbench sound",
+    "kind": "copy",
+    "first_seen": "2026-12-03",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Users miss agents finishing or waiting on input.",
+   "users": "Heavy Workbench and agent users.",
+   "what": "A notification setting with sound options.",
+   "how_it_appears": "Notification and preferences settings.",
+   "rollout_guess": "Small setting, likely shipped with Workbench changes.",
+   "open_questions": [
+    "Is it desktop-only?",
+    "Which sounds are offered?"
    ]
   },
   "status": "open",

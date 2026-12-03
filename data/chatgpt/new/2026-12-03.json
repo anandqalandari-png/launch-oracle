@@ -1,0 +1,674 @@
+[
+ {
+  "text": ":void 0,n.g,l),a=El(n,a,5,e.initialFeed,n.h,l),a=El(n,a,6,e.experiment?",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": "&&(a=sx(l,a,1,e,n.c))}a=El(n,a,2,e.hidden,n.e,l),a=El(n,a,3,e.enabled?\"\":void 0,n.f,l),a=El(n,a,4,e.expanded?\"\":void 0,n.g,l),a=El(n,a,5,e.initialFeed,n.h,l),a=El(n,a,6,e.experiment?\"\":void 0,n.i,l),a=El(n,a,7,e.whileTyp",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,n.i,l),a=El(n,a,7,e.whileTyping?",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": "void 0,n.f,l),a=El(n,a,4,e.expanded?\"\":void 0,n.g,l),a=El(n,a,5,e.initialFeed,n.h,l),a=El(n,a,6,e.experiment?\"\":void 0,n.i,l),a=El(n,a,7,e.whileTyping?\"\":void 0,n.j,l),a=El(n,a,8,e.withHelp?\"\":void 0,n.k,l),a=El(n,a,9,e.",
+  "new_chunk": false
+ },
+ {
+  "text": "><use href=#lightweight-shell-scroll-to-bottom>'),ei=ut(",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": "type=button><span aria-hidden=true data-button-icon><svg aria-hidden=true fill=currentColor viewBox=\"0 0 20 20\"><use href=#lightweight-shell-scroll-to-bottom>'),ei=ut(\"<div data-scroll-to-bottom-anchor><!><div></div><div",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,hash:l?",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": "`),n.search=``,n.hash=``),i&&(i.search=``,i.hash=``),{url:n?.toString(),referrer:i?.toString(),search:c?`?${c}`:void 0,hash:l?`#?${l}`:void 0,referrerToken:t&&/^[a-zA-Z0-9_-]{1,128}$/.test(t)?t:void 0}}function R(e){let ",
+  "new_chunk": false
+ },
+ {
+  "text": "===e.detail.terminalKind)&&(ce.observation.dispose(),ce=void 0):(y(t)?.assistantMessageId===ce.messageId?o=ce.observation.finish():ce.observation.dispose(),ce=void 0):",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/conversation.js",
+  "ctx": "failed\"===e.detail.kind||e.detail.kind.startsWith(\"background-\")||\"terminal-received\"===e.detail.kind&&\"failed\"===e.detail.terminalKind)&&(ce.observation.dispose(),ce=void 0):(y(t)?.assistantMessageId===ce.messageId?o=ce",
+  "new_chunk": false
+ },
+ {
+  "text": ",icon:rc.close,iconOnly:!0,\"aria-label\":u.dismissLabel,\"data-receiver-voice-dismiss\":o?void 0:",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/application.js",
+  "ctx": "rel:`noreferrer`,label:u.startLabel,onClick:r,sx:Eg.start})),dismiss:ci(()=>la(`c:b8e2fa3f`,js,{variant:`ghost`,icon:rc.close,iconOnly:!0,\"aria-label\":u.dismissLabel,\"data-receiver-voice-dismiss\":o?void 0:``,\"data-receiv",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,\"data-has-attachments\":x.hasAttachments?",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/application.js",
+  "ctx": "id 0,\"data-default-prompt-placeholder\":e.imagesLanding?e.promptPlaceholder:void 0,\"data-expanded\":C.expanded?``:void 0,\"data-has-attachments\":x.hasAttachments?``:void 0,\"data-has-status\":x.hasStatus?``:void 0,\"data-dicta",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,\"data-has-status\":x.hasStatus?",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/application.js",
+  "ctx": "ding?e.promptPlaceholder:void 0,\"data-expanded\":C.expanded?``:void 0,\"data-has-attachments\":x.hasAttachments?``:void 0,\"data-has-status\":x.hasStatus?``:void 0,\"data-dictation-active\":h.dictationActive?``:void 0,\"data-fil",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,\"data-file-drag-active\":x.fileDragActive?",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/application.js",
+  "ctx": "x.hasAttachments?``:void 0,\"data-has-status\":x.hasStatus?``:void 0,\"data-dictation-active\":h.dictationActive?``:void 0,\"data-file-drag-active\":x.fileDragActive?``:void 0,\"data-mobile-submit-optimistic\":x.optimistic?``:vo",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,\"data-mobile-submit-optimistic\":x.optimistic?",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/application.js",
+  "ctx": "tatus?``:void 0,\"data-dictation-active\":h.dictationActive?``:void 0,\"data-file-drag-active\":x.fileDragActive?``:void 0,\"data-mobile-submit-optimistic\":x.optimistic?``:void 0,\"data-submitting\":x.submitting?``:void 0,\"data",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,\"data-submitting\":x.submitting?",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/application.js",
+  "ctx": "ve?``:void 0,\"data-file-drag-active\":x.fileDragActive?``:void 0,\"data-mobile-submit-optimistic\":x.optimistic?``:void 0,\"data-submitting\":x.submitting?``:void 0,\"data-thinking-selected\":x.thinking?``:void 0,\"data-landing\"",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,\"data-thinking-selected\":x.thinking?",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/application.js",
+  "ctx": "leDragActive?``:void 0,\"data-mobile-submit-optimistic\":x.optimistic?``:void 0,\"data-submitting\":x.submitting?``:void 0,\"data-thinking-selected\":x.thinking?``:void 0,\"data-landing\":h.landing?``:void 0,\"data-logged-out\":e.",
+  "new_chunk": false
+ },
+ {
+  "text": "Application document changed during frame runtime delivery",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/application.js",
+  "ctx": "etime.signal.aborted||a.some(({id:t,script:n,text:r})=>x(e,t)!==n||n?.textContent!==r))throw new DOMException(`Application document changed during frame runtime delivery`,`AbortError`);return f(),RL(e,t,n,s)}))}let C=!1,",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,e.sendLabel,e.stopLabel,z.send.paint.p3Name,z.send.canvas.height,z.send.canvas.viewBox,z.send.canvas.width,Y,z.stop.paint.p3Name,z.stop.canvas.height,z.stop.canvas.viewBox,z.stop.canvas.width,Z],handoff:",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": "ntAuthGate?\"img_gen_no_auth_inline_upsell\":void 0,e.imageHintAuthGate?\"automatic\":void 0,e.imageHintAuthGate?\"\":void 0,e.sendLabel,e.stopLabel,z.send.paint.p3Name,z.send.canvas.height,z.send.canvas.viewBox,z.send.canvas.",
+  "new_chunk": false
+ },
+ {
+  "text": "This response couldn’t load.",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/en.js",
+  "ctx": "open-complete\",\"Open complete conversation\"),Qf=e(\"lightweight-web.conversation.public-share-response-failed\",\"This response couldn’t load.\"),Zf=e(\"lightweight-web.conversation.save-search-image\",\"Save\"),Jf=e(\"lightweigh",
+  "new_chunk": false
+ },
+ {
+  "text": "Create your own",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/en.js",
+  "ctx": "(\"lightweight-web.errors.not-found\",\"Not found\"),ux=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Create your own\"),bx=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Image saved\"),mx=e(\"lightweight-w",
+  "new_chunk": false
+ },
+ {
+  "text": "Image saved",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/en.js",
+  "ctx": "-viewer.download-create-your-own\",\"Create your own\"),bx=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Image saved\"),mx=e(\"lightweight-web.sharing.image-receiver-download\",\"Download image\"),vx=e(\"lightweight-web.",
+  "new_chunk": false
+ },
+ {
+  "text": "Criar a sua",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/pt.js",
+  "ctx": "htweight-web.errors.not-found\",\"Não encontrada\"),mq=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Criar a sua\"),uq=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Imagem salva\"),bq=e(\"lightweight-web.",
+  "new_chunk": false
+ },
+ {
+  "text": "Imagem salva",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/pt.js",
+  "ctx": "mage-viewer.download-create-your-own\",\"Criar a sua\"),uq=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Imagem salva\"),bq=e(\"lightweight-web.sharing.image-receiver-download\",\"Baixar imagem\"),vq=e(\"lightweight-web.",
+  "new_chunk": false
+ },
+ {
+  "text": "Crear tu propia imagen",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/es.js",
+  "ctx": "ghtweight-web.errors.not-found\",\"No encontrado\"),uz=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Crear tu propia imagen\"),bz=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Imagen guardada\"),mz=e(\"li",
+  "new_chunk": false
+ },
+ {
+  "text": "Imagen guardada",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/es.js",
+  "ctx": ".download-create-your-own\",\"Crear tu propia imagen\"),bz=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Imagen guardada\"),mz=e(\"lightweight-web.sharing.image-receiver-download\",\"Descargar imagen\"),vz=e(\"lightweigh",
+  "new_chunk": false
+ },
+ {
+  "text": "Machaguo zaidi",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/sw.js",
+  "ctx": "(\"lightweight-web.auth.beacon-panel-email\",\"Baruapepe\"),Cu=a(\"lightweight-web.auth.beacon-panel-more-options\",\"Machaguo zaidi\"),Ku=a(\"lightweight-web.auth.beacon-panel-title\",\"Fungua akaunti au ingia\"),Gu=a(\"lightweight-",
+  "new_chunk": false
+ },
+ {
+  "text": "Unda yako mwenyewe",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/sw.js",
+  "ctx": "lightweight-web.errors.not-found\",\"Haipatikani\"),pT=a(\"lightweight-web.image-viewer.download-create-your-own\",\"Unda yako mwenyewe\"),cT=a(\"lightweight-web.image-viewer.download-draft-saved\",\"Picha imehifadhiwa\"),bT=a(\"lig",
+  "new_chunk": false
+ },
+ {
+  "text": "Picha imehifadhiwa",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/sw.js",
+  "ctx": "ewer.download-create-your-own\",\"Unda yako mwenyewe\"),cT=a(\"lightweight-web.image-viewer.download-draft-saved\",\"Picha imehifadhiwa\"),bT=a(\"lightweight-web.sharing.image-receiver-download\",\"Pakua picha\"),dT=a(\"lightweight-",
+  "new_chunk": false
+ },
+ {
+  "text": "Utwórz własny",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/pl.js",
+  "ctx": "htweight-web.errors.not-found\",\"Nie znaleziono\"),uP=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Utwórz własny\"),dP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Zapisano obraz\"),zP=e(\"lightweight-",
+  "new_chunk": false
+ },
+ {
+  "text": "Zapisano obraz",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/pl.js",
+  "ctx": "ge-viewer.download-create-your-own\",\"Utwórz własny\"),dP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Zapisano obraz\"),zP=e(\"lightweight-web.sharing.image-receiver-download\",\"Pobierz obraz\"),yP=e(\"lightweight-we",
+  "new_chunk": false
+ },
+ {
+  "text": "Izveido savu",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/lv.js",
+  "ctx": "lightweight-web.errors.not-found\",\"Nav atrasts\"),bP=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Izveido savu\"),dP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Attēls saglabāts\"),vP=e(\"lightweight",
+  "new_chunk": false
+ },
+ {
+  "text": "Attēls saglabāts",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/lv.js",
+  "ctx": "age-viewer.download-create-your-own\",\"Izveido savu\"),dP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Attēls saglabāts\"),vP=e(\"lightweight-web.sharing.image-receiver-download\",\"Lejupielādēt attēlu\"),mP=e(\"lightw",
+  "new_chunk": false
+ },
+ {
+  "text": "Csomagok és árképzés megtekintése",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/hu.js",
+  "ctx": "nység\"),Qz=e(\"lightweight-web.sidebar.pinned\",\"Rögzítettek\"),Yz=e(\"lightweight-web.sidebar.plans-and-pricing\",\"Csomagok és árképzés megtekintése\"),Zz=e(\"lightweight-web.sidebar.plugins\",\"Bővítmények\"),Xz=e(\"lightweight-w",
+  "new_chunk": false
+ },
+ {
+  "text": "Saját kép létrehozása",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/hu.js",
+  "ctx": "ghtweight-web.errors.not-found\",\"Nem található\"),mA=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Saját kép létrehozása\"),dA=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Kép mentve\"),kA=e(\"lightwei",
+  "new_chunk": false
+ },
+ {
+  "text": "Kreiraj vlastitu sliku",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/bs.js",
+  "ctx": "htweight-web.errors.not-found\",\"Nije pronađeno\"),cP=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Kreiraj vlastitu sliku\"),bP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Slika je sačuvana\"),dP=e(\"",
+  "new_chunk": false
+ },
+ {
+  "text": "Eigenes Bild erstellen",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/de.js",
+  "ctx": "htweight-web.errors.not-found\",\"Nicht gefunden\"),bE=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Eigenes Bild erstellen\"),pE=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Bild gespeichert\"),mE=e(\"l",
+  "new_chunk": false
+ },
+ {
+  "text": "Bild gespeichert",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/de.js",
+  "ctx": ".download-create-your-own\",\"Eigenes Bild erstellen\"),pE=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Bild gespeichert\"),mE=e(\"lightweight-web.sharing.image-receiver-download\",\"Bild herunterladen\"),vE=e(\"lightwe",
+  "new_chunk": false
+ },
+ {
+  "text": "Créer votre propre image",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/fr.js",
+  "ctx": "lightweight-web.errors.not-found\",\"Introuvable\"),dx=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Créer votre propre image\"),mx=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Image enregistrée\"),bx=e",
+  "new_chunk": false
+ },
+ {
+  "text": "Image enregistrée",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/fr.js",
+  "ctx": "ownload-create-your-own\",\"Créer votre propre image\"),mx=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Image enregistrée\"),bx=e(\"lightweight-web.sharing.image-receiver-download\",\"Télécharger l’image\"),vx=e(\"light",
+  "new_chunk": false
+ },
+ {
+  "text": "Gumawa ng sarili mong larawan",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/tl.js",
+  "ctx": "ghtweight-web.errors.not-found\",\"Hindi mahanap\"),uP=a(\"lightweight-web.image-viewer.download-create-your-own\",\"Gumawa ng sarili mong larawan\"),bP=a(\"lightweight-web.image-viewer.download-draft-saved\",\"Na-save ang image\")",
+  "new_chunk": false
+ },
+ {
+  "text": "Na-save ang image",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/tl.js",
+  "ctx": "ad-create-your-own\",\"Gumawa ng sarili mong larawan\"),bP=a(\"lightweight-web.image-viewer.download-draft-saved\",\"Na-save ang image\"),dP=a(\"lightweight-web.sharing.image-receiver-download\",\"I-download ang image\"),kP=a(\"ligh",
+  "new_chunk": false
+ },
+ {
+  "text": "Samee mid kuu gaar ah",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/so.js",
+  "ctx": "\"lightweight-web.errors.not-found\",\"Lama helin\"),cj=a(\"lightweight-web.image-viewer.download-create-your-own\",\"Samee mid kuu gaar ah\"),yj=a(\"lightweight-web.image-viewer.download-draft-saved\",\"Sawirka waa la kaydiyay\"),m",
+  "new_chunk": false
+ },
+ {
+  "text": "Sawirka waa la kaydiyay",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/so.js",
+  "ctx": "r.download-create-your-own\",\"Samee mid kuu gaar ah\"),yj=a(\"lightweight-web.image-viewer.download-draft-saved\",\"Sawirka waa la kaydiyay\"),mj=a(\"lightweight-web.sharing.image-receiver-download\",\"Soo dejiso sawirka\"),kj=a(\"",
+  "new_chunk": false
+ },
+ {
+  "text": "Opret dit eget",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/da.js",
+  "ctx": "lightweight-web.errors.not-found\",\"Ikke fundet\"),cP=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Opret dit eget\"),mP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Billede gemt\"),uP=e(\"lightweight-w",
+  "new_chunk": false
+ },
+ {
+  "text": "Billede gemt",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/da.js",
+  "ctx": "e-viewer.download-create-your-own\",\"Opret dit eget\"),mP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Billede gemt\"),uP=e(\"lightweight-web.sharing.image-receiver-download\",\"Download billede\"),vP=e(\"lightweight-w",
+  "new_chunk": false
+ },
+ {
+  "text": "Ustvari svojo sliko",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/sl.js",
+  "ctx": "ht-web.errors.not-found\",\"Ni bilo mogoče najti\"),dP=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Ustvari svojo sliko\"),cP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Slika je shranjena\"),uP=e(\"li",
+  "new_chunk": false
+ },
+ {
+  "text": "Slika je shranjena",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/sl.js",
+  "ctx": "wer.download-create-your-own\",\"Ustvari svojo sliko\"),cP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Slika je shranjena\"),uP=e(\"lightweight-web.sharing.image-receiver-download\",\"Prenesi sliko\"),mP=e(\"lightweigh",
+  "new_chunk": false
+ },
+ {
+  "text": "Maak je eigen afbeelding",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/nl.js",
+  "ctx": "ghtweight-web.errors.not-found\",\"Niet gevonden\"),bP=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Maak je eigen afbeelding\"),uP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Afbeelding opgeslagen\"),",
+  "new_chunk": false
+ },
+ {
+  "text": "Afbeelding opgeslagen",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/nl.js",
+  "ctx": "ownload-create-your-own\",\"Maak je eigen afbeelding\"),uP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Afbeelding opgeslagen\"),mP=e(\"lightweight-web.sharing.image-receiver-download\",\"Afbeelding downloaden\"),vP=e(",
+  "new_chunk": false
+ },
+ {
+  "text": "Búðu til þína eigin mynd",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/is.js",
+  "ctx": "lightweight-web.errors.not-found`,`Fannst ekki`),yT=e(`lightweight-web.image-viewer.download-create-your-own`,`Búðu til þína eigin mynd`),bT=e(`lightweight-web.image-viewer.download-draft-saved`,`Mynd vistuð`),xT=e(`ligh",
+  "new_chunk": false
+ },
+ {
+  "text": "Mynd vistuð",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/is.js",
+  "ctx": "ownload-create-your-own`,`Búðu til þína eigin mynd`),bT=e(`lightweight-web.image-viewer.download-draft-saved`,`Mynd vistuð`),xT=e(`lightweight-web.sharing.image-receiver-download`,`Sækja mynd`),ST=e(`lightweight-web.shar",
+  "new_chunk": false
+ },
+ {
+  "text": "Buat versi Anda sendiri",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/id.js",
+  "ctx": "tweight-web.errors.not-found\",\"Tidak ditemukan\"),dj=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Buat versi Anda sendiri\"),mj=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Gambar tersimpan\"),cj=e(\"",
+  "new_chunk": false
+ },
+ {
+  "text": "Gambar tersimpan",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/id.js",
+  "ctx": "download-create-your-own\",\"Buat versi Anda sendiri\"),mj=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Gambar tersimpan\"),cj=e(\"lightweight-web.sharing.image-receiver-download\",\"Unduh gambar\"),kj=e(\"lightweight-w",
+  "new_chunk": false
+ },
+ {
+  "text": "Creează-ți propria imagine",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/ro.js",
+  "ctx": "ightweight-web.errors.not-found\",\"Nu s-a găsit\"),dx=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Creează-ți propria imagine\"),mx=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Imagine salvată\"),bx=e",
+  "new_chunk": false
+ },
+ {
+  "text": "Imagine salvată",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/ro.js",
+  "ctx": "nload-create-your-own\",\"Creează-ți propria imagine\"),mx=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Imagine salvată\"),bx=e(\"lightweight-web.sharing.image-receiver-download\",\"Descarcă imaginea\"),vx=e(\"lightweig",
+  "new_chunk": false
+ },
+ {
+  "text": "Criar a tua própria imagem",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/pt.js",
+  "ctx": "htweight-web.errors.not-found\",\"Não encontrado\"),uC=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Criar a tua própria imagem\"),mC=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Imagem guardada\"),bC=e",
+  "new_chunk": false
+ },
+ {
+  "text": "Imagem guardada",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/pt.js",
+  "ctx": "nload-create-your-own\",\"Criar a tua própria imagem\"),mC=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Imagem guardada\"),bC=e(\"lightweight-web.sharing.image-receiver-download\",\"Transferir imagem\"),vC=e(\"lightweig",
+  "new_chunk": false
+ },
+ {
+  "text": "Kurti savo",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/lt.js",
+  "ctx": "=i(\"lightweight-web.errors.not-found\",\"Nerasta\"),dz=i(\"lightweight-web.image-viewer.download-create-your-own\",\"Kurti savo\"),bz=i(\"lightweight-web.image-viewer.download-draft-saved\",\"Vaizdas išsaugotas\"),mz=i(\"lightweight",
+  "new_chunk": false
+ },
+ {
+  "text": "Vaizdas išsaugotas",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/lt.js",
+  "ctx": "image-viewer.download-create-your-own\",\"Kurti savo\"),bz=i(\"lightweight-web.image-viewer.download-draft-saved\",\"Vaizdas išsaugotas\"),mz=i(\"lightweight-web.sharing.image-receiver-download\",\"Atsisiųsti vaizdą\"),cz=i(\"lightw",
+  "new_chunk": false
+ },
+ {
+  "text": "Izradi svoju sliku",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/hr.js",
+  "ctx": "htweight-web.errors.not-found`,`Nije pronađeno`),yT=e(`lightweight-web.image-viewer.download-create-your-own`,`Izradi svoju sliku`),bT=e(`lightweight-web.image-viewer.download-draft-saved`,`Slika je spremljena`),xT=e(`li",
+  "new_chunk": false
+ },
+ {
+  "text": "Slika je spremljena",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/hr.js",
+  "ctx": "ewer.download-create-your-own`,`Izradi svoju sliku`),bT=e(`lightweight-web.image-viewer.download-draft-saved`,`Slika je spremljena`),xT=e(`lightweight-web.sharing.image-receiver-download`,`Preuzmi sliku`),ST=e(`lightweig",
+  "new_chunk": false
+ },
+ {
+  "text": "Vytvořit vlastní",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/cs.js",
+  "ctx": "\"lightweight-web.errors.not-found\",\"Nenalezeno\"),bP=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Vytvořit vlastní\"),vP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Obrázek uložen\"),dP=e(\"lightweig",
+  "new_chunk": false
+ },
+ {
+  "text": "Obrázek uložen",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/cs.js",
+  "ctx": "viewer.download-create-your-own\",\"Vytvořit vlastní\"),vP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Obrázek uložen\"),dP=e(\"lightweight-web.sharing.image-receiver-download\",\"Stáhnout obrázek\"),mP=e(\"lightweight",
+  "new_chunk": false
+ },
+ {
+  "text": "Kendi görselini oluştur",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/tr.js",
+  "ctx": "`lightweight-web.errors.not-found`,`Bulunamadı`),yT=e(`lightweight-web.image-viewer.download-create-your-own`,`Kendi görselini oluştur`),bT=e(`lightweight-web.image-viewer.download-draft-saved`,`Görsel kaydedildi`),xT=e(",
+  "new_chunk": false
+ },
+ {
+  "text": "Görsel kaydedildi",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/tr.js",
+  "ctx": "download-create-your-own`,`Kendi görselini oluştur`),bT=e(`lightweight-web.image-viewer.download-draft-saved`,`Görsel kaydedildi`),xT=e(`lightweight-web.sharing.image-receiver-download`,`Görseli indir`),ST=e(`lightweight",
+  "new_chunk": false
+ },
+ {
+  "text": "Loo oma pilt",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/et.js",
+  "ctx": "(\"lightweight-web.errors.not-found\",\"Ei leitud\"),mT=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Loo oma pilt\"),cT=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Pilt salvestatud\"),bT=e(\"lightweight",
+  "new_chunk": false
+ },
+ {
+  "text": "Pilt salvestatud",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/et.js",
+  "ctx": "age-viewer.download-create-your-own\",\"Loo oma pilt\"),cT=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Pilt salvestatud\"),bT=e(\"lightweight-web.sharing.image-receiver-download\",\"Laadi pilt alla\"),vT=e(\"lightweigh",
+  "new_chunk": false
+ },
+ {
+  "text": "Créer la vôtre",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/fr.js",
+  "ctx": "\"lightweight-web.errors.not-found\",\"Non trouvé\"),dx=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Créer la vôtre\"),mx=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Image enregistrée\"),bx=e(\"lightwei",
+  "new_chunk": false
+ },
+ {
+  "text": "Vytvoriť si vlastný",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/sk.js",
+  "ctx": "\"lightweight-web.errors.not-found\",\"Nenašlo sa\"),bP=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Vytvoriť si vlastný\"),dP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Obrázok uložený\"),uP=e(\"light",
+  "new_chunk": false
+ },
+ {
+  "text": "Obrázok uložený",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/sk.js",
+  "ctx": "wer.download-create-your-own\",\"Vytvoriť si vlastný\"),dP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Obrázok uložený\"),uP=e(\"lightweight-web.sharing.image-receiver-download\",\"Stiahnuť obrázok\"),mP=e(\"lightweigh",
+  "new_chunk": false
+ },
+ {
+  "text": "Krijo imazhin tënd",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/sq.js",
+  "ctx": "\"lightweight-web.errors.not-found\",\"Nuk u gjet\"),dP=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Krijo imazhin tënd\"),cP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Imazhi u ruajt\"),bP=e(\"lightwe",
+  "new_chunk": false
+ },
+ {
+  "text": "Imazhi u ruajt",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/sq.js",
+  "ctx": "ewer.download-create-your-own\",\"Krijo imazhin tënd\"),cP=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Imazhi u ruajt\"),bP=e(\"lightweight-web.sharing.image-receiver-download\",\"Shkarko imazhin\"),kP=e(\"lightweight-",
+  "new_chunk": false
+ },
+ {
+  "text": "Crea la tua",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/it.js",
+  "ctx": "lightweight-web.errors.not-found\",\"Non trovata\"),dI=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Crea la tua\"),mI=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Immagine salvata\"),bI=e(\"lightweight-",
+  "new_chunk": false
+ },
+ {
+  "text": "Immagine salvata",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/it.js",
+  "ctx": "mage-viewer.download-create-your-own\",\"Crea la tua\"),mI=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Immagine salvata\"),bI=e(\"lightweight-web.sharing.image-receiver-download\",\"Scarica immagine\"),vI=e(\"lightweig",
+  "new_chunk": false
+ },
+ {
+  "text": "Opprett ditt eget",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/nb.js",
+  "ctx": "lightweight-web.errors.not-found\",\"Ikke funnet\"),cL=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Opprett ditt eget\"),mL=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Bildet er lagret\"),uL=e(\"lightw",
+  "new_chunk": false
+ },
+ {
+  "text": "Bildet er lagret",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/nb.js",
+  "ctx": "iewer.download-create-your-own\",\"Opprett ditt eget\"),mL=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Bildet er lagret\"),uL=e(\"lightweight-web.sharing.image-receiver-download\",\"Last ned bilde\"),vL=e(\"lightweight",
+  "new_chunk": false
+ },
+ {
+  "text": "Skapa en egen",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/sv.js",
+  "ctx": "ghtweight-web.errors.not-found\",\"Hittades inte\"),bS=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Skapa en egen\"),mS=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Bild sparad\"),uS=e(\"lightweight-web",
+  "new_chunk": false
+ },
+ {
+  "text": "Bild sparad",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/sv.js",
+  "ctx": "ge-viewer.download-create-your-own\",\"Skapa en egen\"),mS=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Bild sparad\"),uS=e(\"lightweight-web.sharing.image-receiver-download\",\"Ladda ner bild\"),vS=e(\"lightweight-web.",
+  "new_chunk": false
+ },
+ {
+  "text": "Crea la tuya",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/es.js",
+  "ctx": "ghtweight-web.errors.not-found\",\"No encontrado\"),dx=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Crea la tuya\"),bx=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Imagen guardada\"),mx=e(\"lightweight-",
+  "new_chunk": false
+ },
+ {
+  "text": "Kuva tallennettu",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/fi.js",
+  "ctx": "eb.image-viewer.download-create-your-own`,`Luo oma`),bT=e(`lightweight-web.image-viewer.download-draft-saved`,`Kuva tallennettu`),xT=e(`lightweight-web.sharing.image-receiver-download`,`Lataa kuva`),ST=e(`lightweight-web",
+  "new_chunk": false
+ },
+ {
+  "text": "Crea la teva",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/ca.js",
+  "ctx": "htweight-web.errors.not-found\",\"No s’ha trobat\"),dC=e(\"lightweight-web.image-viewer.download-create-your-own\",\"Crea la teva\"),bC=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Imatge desada\"),mC=e(\"lightweight-we",
+  "new_chunk": false
+ },
+ {
+  "text": "Imatge desada",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/ca.js",
+  "ctx": "age-viewer.download-create-your-own\",\"Crea la teva\"),bC=e(\"lightweight-web.image-viewer.download-draft-saved\",\"Imatge desada\"),mC=e(\"lightweight-web.sharing.image-receiver-download\",\"Baixa la imatge\"),vC=e(\"lightweight-w",
+  "new_chunk": false
+ },
+ {
+  "text": "Cipta imej anda sendiri",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/ms.js",
+  "ctx": "tweight-web.errors.not-found\",\"Tidak ditemukan\"),bP=a(\"lightweight-web.image-viewer.download-create-your-own\",\"Cipta imej anda sendiri\"),dP=a(\"lightweight-web.image-viewer.download-draft-saved\",\"Imej disimpan\"),cP=a(\"lig",
+  "new_chunk": false
+ },
+ {
+  "text": "Imej disimpan",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/ms.js",
+  "ctx": "download-create-your-own\",\"Cipta imej anda sendiri\"),dP=a(\"lightweight-web.image-viewer.download-draft-saved\",\"Imej disimpan\"),cP=a(\"lightweight-web.sharing.image-receiver-download\",\"Muat turun imej\"),kP=a(\"lightweight-w",
+  "new_chunk": false
+ },
+ {
+  "text": "Expected exactly one staticImageMediaId or customMediaEntryId",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/business.js",
+  "ctx": "diaId:n.optional(),customMediaEntryId:n.optional()}).refine(e=>!!e.staticImageMediaId!=!!e.customMediaEntryId,\"Expected exactly one staticImageMediaId or customMediaEntryId\");return ve({version:he(2),title:i,subtitle:i,p",
+  "new_chunk": false
+ },
+ {
+  "text": "fill=#202020 stroke=white stroke-width=1.5 stroke-linejoin=round>',1),Hs=rs(",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/custom.js",
+  "ctx": "8.043v11.188l2.53-2.442z\" fill=#000>',1),Bs=rs('<path d=\"M3 2.5v17l4.5-4.1 3.5 6.7 3.1-1.7-3.5-6.5 6-.9L3 2.5Z\" fill=#202020 stroke=white stroke-width=1.5 stroke-linejoin=round>',1),Hs=rs(\"<svg fill=none aria-hidden=true",
+  "new_chunk": false
+ },
+ {
+  "text": "),id=es('<path fill-rule=evenodd clip-rule=evenodd d=",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": "span><span></span><!>\"),ld=es(\"<!>\",0,1),ad=es(\"<span role=alert> \"),nd=es(\"<div data-generated-file-cards><!>\"),id=es('<path fill-rule=evenodd clip-rule=evenodd d=\"M5.53516 12.3701C5.87432 12.3702 6.18025 12.4338 6.4453",
+  "new_chunk": false
+ },
+ {
+  "text": ">',1,4),od=es('<path fill-rule=evenodd clip-rule=evenodd d=",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": "33 6.79787 15.3528 6.37196 15.041 6.05176L13.1729 4.13281C12.9374 3.89112 12.6457 3.72512 12.332 3.64258V6.25Z\">',1,4),od=es('<path fill-rule=evenodd clip-rule=evenodd d=\"M15.167 3.08496C16.8227 3.08514 18.1649 4.42733 1",
+  "new_chunk": false
+ },
+ {
+  "text": "fill=none stroke=currentColor stroke-width=1.4 stroke-linejoin=round>',1),rd=es('<svg viewBox=",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": "187 16.0881 4.41522 15.167 4.41504H4.83301Z\">',1),sd=es('<path d=\"M5 2.5h6l4 4V17H5V2.5Zm6 0v4h4M7 10h6M7 13h6\" fill=none stroke=currentColor stroke-width=1.4 stroke-linejoin=round>',1),rd=es('<svg viewBox=\"0 0 20 20\" fi",
+  "new_chunk": false
+ },
+ {
+  "text": ",0,4),Xx=es('<p><svg aria-hidden=true viewBox=",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": ",3,2),Ux=es(\"<div></div><!>\",0,2),Kx=es(\"<p role=status> \"),Wx=es(\"<!><h4 data-message-attribution></h4><!><!>\",0,4),Xx=es('<p><svg aria-hidden=true viewBox=\"0 0 20 20\" fill=currentColor></svg><!>'),Zx=es(\"<blockquote> \"",
+  "new_chunk": false
+ },
+ {
+  "text": "),Yx=es('<div data-shared-content-continuation><p><svg aria-hidden=true viewBox=",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": "olor></svg><!>'),Zx=es(\"<blockquote> \"),Qx=es(\"<p data-user-message-copy>\"),Jx=es(\"<p data-user-message-copy> \"),Yx=es('<div data-shared-content-continuation><p><svg aria-hidden=true viewBox=\"0 0 20 20\" fill=currentColor",
+  "new_chunk": false
+ },
+ {
+  "text": "),tu=es('<svg aria-hidden=true fill=none viewBox=",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": "olor></path></svg><!></p><!>'),eu=es(\"<div data-user-message-actions data-message-actions role=group><!><!><!>\"),tu=es('<svg aria-hidden=true fill=none viewBox=\"0 0 20 20\"><path d=\"m4 10 4 4 8-9\" stroke=currentColor stro",
+  "new_chunk": false
+ },
+ {
+  "text": "stroke=currentColor stroke-linecap=round stroke-linejoin=round stroke-width=1.5>',1),lu=es(",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": "tions role=group><!><!><!>\"),tu=es('<svg aria-hidden=true fill=none viewBox=\"0 0 20 20\"><path d=\"m4 10 4 4 8-9\" stroke=currentColor stroke-linecap=round stroke-linejoin=round stroke-width=1.5>',1),lu=es(\"<svg aria-hidden",
+  "new_chunk": false
+ },
+ {
+  "text": ",1),au=es('<svg aria-hidden=true fill=currentColor viewBox=",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": " stroke-linecap=round stroke-linejoin=round stroke-width=1.5>',1),lu=es(\"<svg aria-hidden=true fill=none><use>\",1),au=es('<svg aria-hidden=true fill=currentColor viewBox=\"0 0 20 20\"><path>',1),nu=ss(112),iu=[\"r\",\"d\",\"b\"]",
+  "new_chunk": false
+ },
+ {
+  "text": ">',1,3),yh=Vu('<path fill-rule=evenodd clip-rule=evenodd d=",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/a.js",
+  "ctx": "77948 14.0222 8.38125 14.1581 8.05179 13.9965C7.72221 13.8345 7.58602 13.4355 7.74808 13.1059L11.0586 6.37347Z\">',1,3),yh=Vu('<path fill-rule=evenodd clip-rule=evenodd d=\"M4.95996 5.22646C4.96014 3.70488 6.64926 2.79128 ",
+  "new_chunk": false
+ },
+ {
+  "text": "Tehtävä peruttu",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/fi.js",
+  "ctx": ":\"+{count} lisää\",\"widgets.hermes.taskSources.showLess\":\"näytä vähemmän\",\"widgets.hermes.taskStatus.canceled\":\"Tehtävä peruttu\",\"widgets.hermes.taskStatus.canceling\":\"Peruutetaan\",\"widgets.hermes.waitState.followUpMessag",
+  "new_chunk": false
+ },
+ {
+  "text": "),te=H('<svg width=20 height=20 viewBox=",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/conversation.js",
+  "ctx": "-suggestions><div data-writing-followup-suggestions-surface><div><div><!></div></div><div aria-hidden=true><!>\"),te=H('<svg width=20 height=20 viewBox=\"0 0 20 20\" aria-hidden=true focusable=false><path d=\"M12.5293 6.5293",
+  "new_chunk": false
+ },
+ {
+  "text": "Could not publish this share.",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/conversation.js",
+  "ctx": ".every(t=>Object.prototype.hasOwnProperty.call(e,t));Ix(()=>new J8(e9));var m9={status:E8.Error,statusMessage:\"Could not publish this share.\"},h9=e=>\"published\"===e?{status:E8.Success}:\"cancelled\"===e?{status:E8.Error,st",
+  "new_chunk": false
+ },
+ {
+  "text": "Sharing was cancelled.",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/conversation.js",
+  "ctx": "ublish this share.\"},h9=e=>\"published\"===e?{status:E8.Success}:\"cancelled\"===e?{status:E8.Error,statusMessage:\"Sharing was cancelled.\"}:m9,f9=e=>\"object\"==typeof e&&!!e&&!Array.isArray(e),g9=e=>f9(e)&&f9(e.opGenui)&&f9(e",
+  "new_chunk": false
+ },
+ {
+  "text": ",i=Ht(kt(ql.marker(void 0===l.color?",
+  "kind": "copy",
+  "file": "chatgpt.com/unauth-mweb/assets/CartesianChart.js",
+  "ctx": "i,\"b:ac5c5107\",!1))}function q(e,t,i){let l=i[0],a=t.slots[0],o=null;if(void 0===a){let e,i,o,n=Ai(hl);e=\"true\",i=Ht(kt(ql.marker(void 0===l.color?\"transparent\":_i(l.color)))),o=Pt(t,void 0,n,[[!1,\"aria-hidden\",e],[!0,i]",
+  "new_chunk": false
+ }
+]
