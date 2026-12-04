@@ -977,7 +977,7 @@
   "first_evidence": "2026-11-06",
   "window_days": 75,
   "deadline": "2027-01-20",
-  "confidence": 0.45,
+  "confidence": 0.5,
   "history": [
    {
     "date": "2026-11-06",
@@ -1003,6 +1003,11 @@
     "date": "2026-11-20",
     "confidence": 0.45,
     "note": "New quiz UI copy adds streak celebration messages and score-tier summaries, which suggests the quiz experience is close to finished."
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.5,
+    "note": "The quiz state adds hints, a timer, a time limit and streak celebrations."
    }
   ],
   "evidence": [
@@ -1112,6 +1117,12 @@
     "text": "Quiz royalty!",
     "kind": "copy",
     "first_seen": "2026-11-20",
+    "new_chunk": true
+   },
+   {
+    "text": ",questions:[],resolvedImageRefs:new Map,showAnswerFeedback:!0,showHint:!0,showTimer:!1,streakCelebrations:[],submitted:!1,timeLimitSeconds:0,title:",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": true
    }
   ],
@@ -3858,12 +3869,17 @@
   "first_evidence": "2026-11-09",
   "window_days": 75,
   "deadline": "2027-01-23",
-  "confidence": 0.3,
+  "confidence": 0.45,
   "history": [
    {
     "date": "2026-11-09",
     "confidence": 0.3,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.45,
+    "note": "Task items now include a NEEDS_INPUT pending state, browser screenshot thumbnails and a placeholder goal."
    }
   ],
   "evidence": [
@@ -3883,6 +3899,12 @@
     "text": "Add to project",
     "kind": "copy",
     "first_seen": "2026-11-09",
+    "new_chunk": true
+   },
+   {
+    "text": ",g=In(l)?er(t.browserScreenshotUrls):void 0,_=tr(t),v=(t.title??",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": true
    }
   ],
@@ -4046,7 +4068,7 @@
   "first_evidence": "2026-11-09",
   "window_days": 90,
   "deadline": "2027-02-07",
-  "confidence": 0.65,
+  "confidence": 0.6,
   "history": [
    {
     "date": "2026-11-09",
@@ -4092,6 +4114,11 @@
     "date": "2026-12-01",
     "confidence": 0.65,
     "note": "The triage investigation UI now has a recommendation (fix it or gather more information), a toggle to show or hide the investigation, and a path into a Linear Agent chat."
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.6,
+    "note": "New investigation and fix result states appear, along with an Open investigation panel."
    }
   ],
   "evidence": [
@@ -4237,6 +4264,24 @@
     "text": "Gather more information",
     "kind": "copy",
     "first_seen": "2026-12-01",
+    "new_chunk": true
+   },
+   {
+    "text": "Investigated issue",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   },
+   {
+    "text": "Could not investigate issue",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   },
+   {
+    "text": "Fix is ready for review",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": true
    }
   ],
@@ -5103,7 +5148,7 @@
   "first_evidence": "2026-11-10",
   "window_days": 60,
   "deadline": "2027-01-09",
-  "confidence": 0.72,
+  "confidence": 0.5,
   "history": [
    {
     "date": "2026-11-10",
@@ -5139,6 +5184,11 @@
     "date": "2026-12-03",
     "confidence": 0.72,
     "note": "Scopes are now defined: checks, conflicts, agent and human comments, reviewers and mark ready."
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.5,
+    "note": "Autopilot can now be toggled per pull request and in bulk from the command menu. A launch card lists Autopilot with a 'Dev' label."
    }
   ],
   "evidence": [
@@ -5249,6 +5299,30 @@
     "kind": "copy",
     "first_seen": "2026-12-03",
     "new_chunk": false
+   },
+   {
+    "text": "Enable autopilot",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   },
+   {
+    "text": "No pull requests can be rebased",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   },
+   {
+    "text": "Show Autopilot",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "Work moves. You stay in control.",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
    }
   ],
   "prd": {
@@ -5550,7 +5624,7 @@
   "first_evidence": "2026-11-10",
   "window_days": 120,
   "deadline": "2027-03-10",
-  "confidence": 0.45,
+  "confidence": 0.55,
   "history": [
    {
     "date": "2026-11-10",
@@ -5566,6 +5640,11 @@
     "date": "2026-11-20",
     "confidence": 0.45,
     "note": "The Signals page header has a copy-URL action."
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.55,
+    "note": "A launch card shows Customer signals with a 'Coming soon' label, and there is Intercom setup copy."
    }
   ],
   "evidence": [
@@ -5615,6 +5694,18 @@
     "text": "Copy signal URL",
     "kind": "copy",
     "first_seen": "2026-11-20",
+    "new_chunk": false
+   },
+   {
+    "text": "See what customers need.",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   },
+   {
+    "text": "Automatically capture customer requests from Intercom conversations as customer signals in Linear. Use them to see what customers are asking for and inform your product direction.",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": false
    }
   ],
@@ -6537,7 +6628,7 @@
   "first_evidence": "2026-11-12",
   "window_days": 90,
   "deadline": "2027-02-10",
-  "confidence": 0.4,
+  "confidence": 0.35,
   "history": [
    {
     "date": "2026-11-12",
@@ -6593,6 +6684,11 @@
     "date": "2026-12-03",
     "confidence": 0.4,
     "note": "More Vega UI appears: bubble spotlight frame and action slot, alongside a Daily Brief thread scrubber."
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.35,
+    "note": "Vega bubbles gain a reply option and a spotlight overlay, so the UI is still being developed."
    }
   ],
   "evidence": [
@@ -6709,6 +6805,12 @@
     "kind": "copy",
     "first_seen": "2026-12-03",
     "new_chunk": false
+   },
+   {
+    "text": ",bubbleRef:O,footer:ue,items:X,onOpenChange:b,onReply:Y?fe:void 0,onSpotlightActiveChange:C,open:y,spotlightSurface:",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
    }
   ],
   "prd": {
@@ -6866,7 +6968,7 @@
   "first_evidence": "2026-11-12",
   "window_days": 60,
   "deadline": "2027-01-11",
-  "confidence": 0.6,
+  "confidence": 0.55,
   "history": [
    {
     "date": "2026-11-12",
@@ -6882,6 +6984,11 @@
     "date": "2026-11-16",
     "confidence": 0.6,
     "note": "Review criteria can be listed, saved and deleted through agent tools, and each has an 'Open in settings' link. This shows the feature is wired end to end."
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.55,
+    "note": "A plan limit of 5 review criteria per workspace was added."
    }
   ],
   "evidence": [
@@ -6949,6 +7056,12 @@
     "text": "Open in settings",
     "kind": "copy",
     "first_seen": "2026-11-16",
+    "new_chunk": false
+   },
+   {
+    "text": "Linear Review criteria",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": false
    }
   ],
@@ -7112,7 +7225,7 @@
   "first_evidence": "2026-11-12",
   "window_days": 60,
   "deadline": "2027-01-11",
-  "confidence": 0.62,
+  "confidence": 0.6,
   "history": [
    {
     "date": "2026-11-12",
@@ -7143,6 +7256,11 @@
     "date": "2026-12-01",
     "confidence": 0.62,
     "note": "A tooltip on the Dry run button confirms the dry-run option."
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.6,
+    "note": "Dry-run result states (failed, finished without a result, waiting) are now in the code."
    }
   ],
   "evidence": [
@@ -7217,6 +7335,12 @@
     "kind": "copy",
     "first_seen": "2026-12-01",
     "new_chunk": false
+   },
+   {
+    "text": "The dry run failed",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
    }
   ],
   "prd": {
@@ -7722,7 +7846,7 @@
   "first_evidence": "2026-11-13",
   "window_days": 90,
   "deadline": "2027-02-11",
-  "confidence": 0.5,
+  "confidence": 0.45,
   "history": [
    {
     "date": "2026-11-13",
@@ -7738,6 +7862,11 @@
     "date": "2026-11-25",
     "confidence": 0.5,
     "note": "A synthetic experiment state for Glic (Gemini in Chrome) multi-tab tooltips sits next to a 'GlicEnableAtMentions' arm, so the at-mention work is in active experiment rollout."
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.45,
+    "note": "A 'More recent tabs' entry for the mention list points to tab mentions."
    }
   ],
   "evidence": [
@@ -7763,6 +7892,12 @@
     "text": "GlicMultiTabTooltips",
     "kind": "flag",
     "first_seen": "2026-11-25",
+    "new_chunk": true
+   },
+   {
+    "text": "More recent tabs",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": true
    }
   ],
@@ -9476,12 +9611,17 @@
   "first_evidence": "2026-11-17",
   "window_days": 45,
   "deadline": "2027-01-01",
-  "confidence": 0.45,
+  "confidence": 0.5,
   "history": [
    {
     "date": "2026-11-17",
     "confidence": 0.45,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.5,
+    "note": "Copy for enabling an app when the message is submitted, plus the Gemini Apps Activity prompt, fits the @ tool menu."
    }
   ],
   "evidence": [
@@ -9489,6 +9629,12 @@
     "text": "Type to search for more",
     "kind": "copy",
     "first_seen": "2026-11-17",
+    "new_chunk": true
+   },
+   {
+    "text": "Submitting this will enable",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": true
    }
   ],
@@ -10679,6 +10825,11 @@
     "date": "2026-12-03",
     "confidence": 0.4,
     "note": "The Gem model in a newly seen chunk carries brandName, logoUrl, defaultFeatureMode and zeroStatePrompts fields, which supports the forecast."
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.4,
+    "note": "The Gem model in the client code now carries brandName, defaultFeatureMode and zeroStatePrompts."
    }
   ],
   "evidence": [
@@ -10764,6 +10915,12 @@
     "text": ",zeroStatePrompts:[...b.OD],defaultFeatureMode:(n=b.u7)!=null?n:null,brandName:(t=(e=b.Fea)==null?void 0:e.c_a)!=null?t:",
     "kind": "copy",
     "first_seen": "2026-12-03",
+    "new_chunk": true
+   },
+   {
+    "text": ",zeroStatePrompts:[...b.VD],defaultFeatureMode:(n=b.L7)!=null?n:null,brandName:(t=(e=b.bfa)==null?void 0:e.J_a)!=null?t:",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": true
    }
   ],
@@ -11723,7 +11880,7 @@
   "first_evidence": "2026-11-19",
   "window_days": 75,
   "deadline": "2027-02-02",
-  "confidence": 0.75,
+  "confidence": 0.55,
   "history": [
    {
     "date": "2026-11-19",
@@ -11754,6 +11911,11 @@
     "date": "2026-12-03",
     "confidence": 0.75,
     "note": "Settings now include a workspace and team sharing policy (no sharing, admins, editors), denial messages and a Public links management page, so the feature looks near release."
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.55,
+    "note": "New admin and locked states for public links appear in the code."
    }
   ],
   "evidence": [
@@ -11845,6 +12007,18 @@
     "text": "Revoke public link",
     "kind": "copy",
     "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Public links are off for workspace documents",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "Linear unpublished this page",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": false
    }
   ],
@@ -12565,7 +12739,7 @@
   "first_evidence": "2026-11-20",
   "window_days": 90,
   "deadline": "2027-02-18",
-  "confidence": 0.4,
+  "confidence": 0.45,
   "history": [
    {
     "date": "2026-11-20",
@@ -12591,6 +12765,11 @@
     "date": "2026-12-03",
     "confidence": 0.4,
     "note": "Spaces now have conversation and sharing-gate components, which points to shareable spaces."
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.45,
+    "note": "New Spaces UI parts (a split-pane resize handle and card icons) show the Spaces surface is being built out."
    }
   ],
   "evidence": [
@@ -12658,6 +12837,18 @@
     "text": "Space sharing gates",
     "kind": "copy",
     "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Space split resize handle",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   },
+   {
+    "text": "Space card icon",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": false
    }
   ],
@@ -13280,12 +13471,17 @@
   "first_evidence": "2026-11-21",
   "window_days": 90,
   "deadline": "2027-02-19",
-  "confidence": 0.3,
+  "confidence": 0.4,
   "history": [
    {
     "date": "2026-11-21",
     "confidence": 0.3,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.4,
+    "note": "A new Google Ads target map component suggests Gemini will show more Ads campaign visuals alongside the previews."
    }
   ],
   "evidence": [
@@ -13311,6 +13507,12 @@
     "text": "ad-preview-iframe",
     "kind": "key",
     "first_seen": "2026-11-21",
+    "new_chunk": false
+   },
+   {
+    "text": "Google Ads target map",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": false
    }
   ],
@@ -15106,7 +15308,7 @@
   "first_evidence": "2026-11-26",
   "window_days": 75,
   "deadline": "2027-02-09",
-  "confidence": 0.5,
+  "confidence": 0.55,
   "history": [
    {
     "date": "2026-11-26",
@@ -15117,6 +15319,11 @@
     "date": "2026-11-27",
     "confidence": 0.5,
     "note": "New strings show a toolset picker with all, recommended and custom options, and read and write tool counts per toolset."
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.55,
+    "note": "Toolset selection UI with an Allow all option is now in the code."
    }
   ],
   "evidence": [
@@ -15178,6 +15385,18 @@
     "text": "Issues, projects, documents, comments, and pull requests",
     "kind": "copy",
     "first_seen": "2026-11-27",
+    "new_chunk": false
+   },
+   {
+    "text": "Allow all toolsets",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "Grants access to every available toolset, including any added later",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": false
    }
   ],
@@ -16644,12 +16863,17 @@
   "first_evidence": "2026-12-03",
   "window_days": 60,
   "deadline": "2027-02-01",
-  "confidence": 0.45,
+  "confidence": 0.6,
   "history": [
    {
     "date": "2026-12-03",
     "confidence": 0.45,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.6,
+    "note": "This is now a command-menu action whose keywords include notion and confluence."
    }
   ],
   "evidence": [
@@ -16663,6 +16887,12 @@
     "text": "Documents for everyone in the workspace appear here",
     "kind": "copy",
     "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Import documents with Agent",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": false
    }
   ],
@@ -16738,12 +16968,17 @@
   "first_evidence": "2026-12-03",
   "window_days": 45,
   "deadline": "2027-01-17",
-  "confidence": 0.4,
+  "confidence": 0.7,
   "history": [
    {
     "date": "2026-12-03",
     "confidence": 0.4,
     "note": "forecast made"
+   },
+   {
+    "date": "2026-12-04",
+    "confidence": 0.7,
+    "note": "The sound now appears as a 'Notification sound' field in a Workbench settings group, which means a real settings UI exists."
    }
   ],
   "evidence": [
@@ -16751,6 +16986,12 @@
     "text": "Workbench sound",
     "kind": "copy",
     "first_seen": "2026-12-03",
+    "new_chunk": false
+   },
+   {
+    "text": "Configure notification sounds for agents in your Workbench",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
     "new_chunk": false
    }
   ],
@@ -16763,6 +17004,471 @@
    "open_questions": [
     "Is it desktop-only?",
     "Which sounds are offered?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "gemini-2026-12-04-share-a-single-response-as-a-link",
+  "app": "gemini",
+  "app_name": "Gemini",
+  "title": "Share a single response as a link",
+  "one_liner": "Users can share one Gemini response by link, instead of sharing the whole conversation.",
+  "category": "new_feature",
+  "created": "2026-12-04",
+  "first_evidence": "2026-12-04",
+  "window_days": 60,
+  "deadline": "2027-02-02",
+  "confidence": 0.35,
+  "history": [
+   {
+    "date": "2026-12-04",
+    "confidence": 0.35,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Share response as a link",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   }
+  ],
+  "prd": {
+   "problem": "Sharing currently exposes the whole conversation, even when the user wants to share only one answer.",
+   "users": "All Gemini users who share answers with others.",
+   "what": "A share action that switches its label from 'Share conversation' to 'Share response as a link' when response-level sharing applies.",
+   "how_it_appears": "Share button or menu on a response; the label is chosen conditionally in the share component.",
+   "rollout_guess": "Gradual rollout on web, probably starting with a subset of accounts.",
+   "open_questions": [
+    "Is a response link a public snapshot or a live link?",
+    "Does it appear on all response types or only some?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "gemini-2026-12-04-brand-kit-onboarding-card",
+  "app": "gemini",
+  "app_name": "Gemini",
+  "title": "Brand Kit onboarding card",
+  "one_liner": "Gemini shows a dismissible onboarding card introducing a Brand Kit, so users can set brand identity for generated content.",
+  "category": "new_feature",
+  "created": "2026-12-04",
+  "first_evidence": "2026-12-04",
+  "window_days": 90,
+  "deadline": "2027-03-04",
+  "confidence": 0.2,
+  "history": [
+   {
+    "date": "2026-12-04",
+    "confidence": 0.2,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Failed to persist HAS_DISMISSED_BRAND_KIT_ONBOARDING_CARD:",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "if_vsb_onboarding_card_enabled",
+    "kind": "key",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Generated content such as images and documents does not stay consistent with a user's or business's brand.",
+   "users": "Small business owners and marketers.",
+   "what": "A Brand Kit capability with a first-run card that users can dismiss, and the dismissal is saved as a user preference. The card is gated by a flag whose name includes 'VSB' and 'ONBOARDING_CARD'.",
+   "how_it_appears": "Onboarding card in the Gemini app, with the dismissal saved to user preferences.",
+   "rollout_guess": "Flag-gated experiment first, with a possible tie-in to business or creative tools.",
+   "open_questions": [
+    "What does VSB stand for?",
+    "Is it a standalone page or part of Gems or Styles?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "gemini-2026-12-04-mobile-computer-use-bridge-for-the-gemin",
+  "app": "gemini",
+  "app_name": "Gemini",
+  "title": "Mobile computer-use bridge for the Gemini agent",
+  "one_liner": "Gemini's agent can operate a mobile device or mobile browser to complete tasks.",
+  "category": "new_feature",
+  "created": "2026-12-04",
+  "first_evidence": "2026-12-04",
+  "window_days": 120,
+  "deadline": "2027-04-03",
+  "confidence": 0.15,
+  "history": [
+   {
+    "date": "2026-12-04",
+    "confidence": 0.15,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Failed to mount mobile computer-use bridge host:",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   }
+  ],
+  "prd": {
+   "problem": "Agent tasks that need a real mobile environment are not possible today.",
+   "users": "Agent users on mobile.",
+   "what": "A host that bridges Gemini's computer-use agent to a mobile page or device.",
+   "how_it_appears": "Inside the agent task flow, likely in the live task view.",
+   "rollout_guess": "Early testing or limited release first.",
+   "open_questions": [
+    "Does it control the user's own phone or a cloud device?",
+    "Which platforms are supported?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "notion-2026-12-04-custom-agents-sidebar-and-library-redesi",
+  "app": "notion",
+  "app_name": "Notion",
+  "title": "Custom Agents sidebar and library redesign",
+  "one_liner": "Custom Agents get a new sidebar section and a new agents library UI.",
+  "category": "experiment",
+  "created": "2026-12-04",
+  "first_evidence": "2026-12-04",
+  "window_days": 75,
+  "deadline": "2027-02-17",
+  "confidence": 0.3,
+  "history": [
+   {
+    "date": "2026-12-04",
+    "confidence": 0.3,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "new_custom_agents_sidebar",
+    "kind": "key",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "new_custom_agents_library",
+    "kind": "key",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Custom Agents are growing in number and use, and the current sidebar and library are not enough for finding and managing them.",
+   "users": "Workspaces using Custom Agents, especially Business and Enterprise.",
+   "what": "Redesigned sidebar entry and library view for browsing, opening and managing Custom Agents.",
+   "how_it_appears": "Inferred: a revamped agents section in the left sidebar and a library or gallery page. Both keys sit in the same flag group as custom_agents_sidebar and custom_agents_launch_modal.",
+   "rollout_guess": "Gradual experiment rollout, probably with no dedicated announcement. It may be mentioned in release notes under Custom Agents improvements.",
+   "open_questions": [
+    "Is this a visual refresh or a change in how agents are organised?",
+    "Will the library include marketplace agents?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "notion-2026-12-04-agent-ready-onboarding-workspace-with-ex",
+  "app": "notion",
+  "app_name": "Notion",
+  "title": "Agent-ready onboarding workspace with example Project, Tasks, Meetings and Docs",
+  "one_liner": "New workspaces start with a sample project whose tasks, meetings and docs are connected, plus a task to onboard an AI agent.",
+  "category": "experiment",
+  "created": "2026-12-04",
+  "first_evidence": "2026-12-04",
+  "window_days": 60,
+  "deadline": "2027-02-02",
+  "confidence": 0.15,
+  "history": [
+   {
+    "date": "2026-12-04",
+    "confidence": 0.15,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Welcome to your first project!\n\nUpdate this page with an overview of the project for your team and your agents.\n\nClick on the tabs above to add Tasks, Meetings, and Docs that tie back to a project so all the work is in one place.",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "Onboard an agent",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "Use the agent setup button on the Welcome to Notion page",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "Connect your favorite agent to your Notion",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "new_dbs_and_landing",
+    "kind": "key",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "New users do not know how to set up Notion for team and agent work.",
+   "users": "New signups and new workspaces.",
+   "what": "Seeded Projects, Tasks, Meetings, Docs and Goals databases with example pages. The pages are written to be read by both teams and agents, and include a checklist for connecting an external agent.",
+   "how_it_appears": "Created automatically on first workspace setup, with a 'Welcome to Notion' page and an agent setup button. The onboarding_leaptoad_landing_core_dbs experiment has new_dbs and new_landing variants.",
+   "rollout_guess": "A/B test within onboarding. It is unlikely to get a public announcement.",
+   "open_questions": [
+    "Which variant wins the experiment?",
+    "Is the agent setup button a separate feature?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "notion-2026-12-04-maintainer-agent-proposals-on-pages",
+  "app": "notion",
+  "app_name": "Notion",
+  "title": "Maintainer agent proposals on pages",
+  "one_liner": "A maintainer agent proposes updates to a page, shown in a proposal section on the page.",
+  "category": "new_feature",
+  "created": "2026-12-04",
+  "first_evidence": "2026-12-04",
+  "window_days": 120,
+  "deadline": "2027-04-03",
+  "confidence": 0.15,
+  "history": [
+   {
+    "date": "2026-12-04",
+    "confidence": 0.15,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "maintainer_agent_enabled",
+    "kind": "key",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   }
+  ],
+  "prd": {
+   "problem": "Docs and wiki pages go stale and need ongoing upkeep.",
+   "users": "Teams with wikis or docs, and Custom Agent users.",
+   "what": "Inferred: an agent keeps pages up to date and surfaces proposed edits in a gated proposal section on the page for the user to review.",
+   "how_it_appears": "A MaintainerProposalSectionGateContent component rendered on the page when the flag is on.",
+   "rollout_guess": "Likely internal or early-access testing first.",
+   "open_questions": [
+    "Is this tied to the existing agent Revisions or suggested edits?",
+    "Who is allowed to approve proposals?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-12-04-image-markup-and-editing-in-documents",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Image markup and editing in documents",
+  "one_liner": "Open an image in a document, draw marks on it, and save the edited image in place or revert it.",
+  "category": "new_feature",
+  "created": "2026-12-04",
+  "first_evidence": "2026-12-04",
+  "window_days": 75,
+  "deadline": "2027-02-17",
+  "confidence": 0.45,
+  "history": [
+   {
+    "date": "2026-12-04",
+    "confidence": 0.45,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "Image saved. Loading preview…",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   },
+   {
+    "text": "Can’t save edits over an animated image",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "Couldn’t undo this image edit",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "This drawing is too large to save",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   },
+   {
+    "text": "Zoom · Middle-drag or press Alt + arrow keys to pan",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   }
+  ],
+  "prd": {
+   "problem": "Annotating screenshots means leaving Linear for another tool and re-uploading the result.",
+   "users": "Anyone editing documents, issues or comments with images.",
+   "what": "An image edit mode with drawing marks, pan and zoom, copy and download, and save. The saved edit replaces the image, and the edit can be undone or reverted. Animated images are not supported.",
+   "how_it_appears": "Inside the editor's image viewer, with 'Exit edit mode', Save and Download actions.",
+   "rollout_guess": "Probably a gradual rollout through the editor, possibly gated by a flag.",
+   "open_questions": [
+    "Does it also apply to issue and comment images, or only documents?",
+    "Is the original image kept after saving?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-12-04-review-test-scenarios-in-reviews",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Review test scenarios in Reviews",
+  "one_liner": "Pull request reviews list the scenarios to verify, such as core, edge case, regression and automated checks, ranked by importance.",
+  "category": "new_feature",
+  "created": "2026-12-04",
+  "first_evidence": "2026-12-04",
+  "window_days": 60,
+  "deadline": "2027-02-02",
+  "confidence": 0.45,
+  "history": [
+   {
+    "date": "2026-12-04",
+    "confidence": 0.45,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "How prominent this scenario should be for reviewers: 'key' for the main behavior or fix this pull request delivers, 'normal' for standard checks (default when omitted), or 'low' for secondary details such as passing edge cases or routine checks",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "What kind of case this scenario checks: 'core' for primary behavior or the main bug fix, 'edgeCase' for boundary, empty, error, or fallback cases, 'regression' for existing behavior that must keep working, or 'automated' for unit tests, type checks, lint, or Storybook runs",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "Other scenarios",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   },
+   {
+    "text": "Edge cases & checks",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   },
+   {
+    "text": "Regression checks",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": true
+   }
+  ],
+  "prd": {
+   "problem": "Reviewers don't know what to verify beyond reading the diff.",
+   "users": "Pull request authors and reviewers using Linear Reviews.",
+   "what": "An agent produces test scenarios for a PR. Each has a title, a kind (core, edgeCase, regression or automated) and an importance (key, normal or low). Key ones show first and the rest collapse under a label such as 'Edge cases & checks'.",
+   "how_it_appears": "A scenarios section on the pull request overview or Guide in Reviews.",
+   "rollout_guess": "Rolls out with Reviews Beta.",
+   "open_questions": [
+    "Are scenarios checked off manually or verified by an agent?",
+    "Do they feed into evidence reports?"
+   ]
+  },
+  "status": "open",
+  "resolution": null
+ },
+ {
+  "id": "linear-2026-12-04-release-rules",
+  "app": "linear",
+  "app_name": "Linear",
+  "title": "Release rules",
+  "one_liner": "Teams define release rules that automate how issues are assigned to releases.",
+  "category": "new_feature",
+  "created": "2026-12-04",
+  "first_evidence": "2026-12-04",
+  "window_days": 90,
+  "deadline": "2027-03-04",
+  "confidence": 0.3,
+  "history": [
+   {
+    "date": "2026-12-04",
+    "confidence": 0.3,
+    "note": "forecast made"
+   }
+  ],
+  "evidence": [
+   {
+    "text": "No release rules yet",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "Delete this release rule?",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   },
+   {
+    "text": "Only [role] can add release rules",
+    "kind": "copy",
+    "first_seen": "2026-12-04",
+    "new_chunk": false
+   }
+  ],
+  "prd": {
+   "problem": "Placing issues into releases is manual.",
+   "users": "Team admins who use Linear Releases.",
+   "what": "A team settings list of release rules with add, edit and delete. Rules are workflow definitions tied to pipelines and issue states.",
+   "how_it_appears": "Team settings under Releases.",
+   "rollout_guess": "Likely a gradual rollout alongside the rest of the Releases work.",
+   "open_questions": [
+    "What triggers a rule?",
+    "Are rules available on all plans?"
    ]
   },
   "status": "open",

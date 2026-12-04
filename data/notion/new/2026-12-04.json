@@ -1,0 +1,345 @@
+[
+ {
+  "text": "Switch to the previous space in the workspace switcher",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/ClientFramework.js",
+  "ctx": "hift+6\",\"alt+shift+7\",\"alt+shift+8\",\"alt+shift+9\"],visibleToUsers:!1},{id:\"switchToPreviousSpace\",description:\"Switch to the previous space in the workspace switcher\",defaultKeyCombination:t.isApple?[\"ctrl+shift+[\",\"ctrl",
+  "new_chunk": false
+ },
+ {
+  "text": "Switch to the next space in the workspace switcher",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/ClientFramework.js",
+  "ctx": "ketLeft\"]:[\"alt+shift+[\",\"alt+shift+code:BracketLeft\"],visibleToUsers:!1},{id:\"switchToNextSpace\",description:\"Switch to the next space in the workspace switcher\",defaultKeyCombination:t.isApple?[\"ctrl+shift+]\",\"ctrl+shi",
+  "new_chunk": false
+ },
+ {
+  "text": "Apps | Notion Developers",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "ts | Notion Developers\"},developersAppsTitle:{id:\"documentTitleListener.developersApps.title\",defaultMessage:\"Apps | Notion Developers\"},developersWorkersTitle:{id:\"documentTitleListener.developersWorkers.title\",defaultM",
+  "new_chunk": false
+ },
+ {
+  "text": "Couldn’t join the workspace. Try again.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "let n=(0,i(752010).YK)({joinFailed:{id:\"handleJoinSpaceFromWorkspaceDiscoveryLink.joinFailed\",defaultMessage:\"Couldn’t join the workspace. Try again.\"}});async function o(e){let{environment:t,rawSpaceId:r,rawUserId:o}=e,",
+  "new_chunk": false
+ },
+ {
+  "text": "mcp_tool_upsell_mcp_business_plan_education",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "cannot_add\":\"can_add\")?{type:\"can_request\"}:void 0!==i?{type:i}:{type:n}}i.d(t,{v:()=>r})},90416(e,t,i){let r=\"mcp_tool_upsell_mcp_business_plan_education\",n=\"mcp_tool_upsell\",o={query_data_sources:\"mcp_tool_upsell_query",
+  "new_chunk": false
+ },
+ {
+  "text": "mcp_tool_upsell",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": " 0!==i?{type:i}:{type:n}}i.d(t,{v:()=>r})},90416(e,t,i){let r=\"mcp_tool_upsell_mcp_business_plan_education\",n=\"mcp_tool_upsell\",o={query_data_sources:\"mcp_tool_upsell_query_data_sources\",query_database_view:\"mcp_tool_ups",
+  "new_chunk": false
+ },
+ {
+  "text": "mcp_tool_upsell_query_data_sources",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": ")},90416(e,t,i){let r=\"mcp_tool_upsell_mcp_business_plan_education\",n=\"mcp_tool_upsell\",o={query_data_sources:\"mcp_tool_upsell_query_data_sources\",query_database_view:\"mcp_tool_upsell_query_database_view\",query_meeting_n",
+  "new_chunk": false
+ },
+ {
+  "text": "mcp_tool_upsell_query_database_view",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "education\",n=\"mcp_tool_upsell\",o={query_data_sources:\"mcp_tool_upsell_query_data_sources\",query_database_view:\"mcp_tool_upsell_query_database_view\",query_meeting_notes:\"mcp_tool_upsell_query_meeting_notes\",mcp_business_p",
+  "new_chunk": false
+ },
+ {
+  "text": "mcp_tool_upsell_query_meeting_notes",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "tool_upsell_query_data_sources\",query_database_view:\"mcp_tool_upsell_query_database_view\",query_meeting_notes:\"mcp_tool_upsell_query_meeting_notes\",mcp_business_plan_education:r},a=\"mcp_self_discovery\",l=[\"ios_us_storefr",
+  "new_chunk": false
+ },
+ {
+  "text": "ios_us_storefront_link_out_new_page_dialog",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "_education:r},a=\"mcp_self_discovery\",l=[\"ios_us_storefront_link_out_banner\",\"ios_us_storefront_link_out_menu\",\"ios_us_storefront_link_out_new_page_dialog\"];function s(e){var t;if(e.source===a)return a;let r=d(e.source);r",
+  "new_chunk": false
+ },
+ {
+  "text": "mcp_business_plan_education",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": " e}function c(e){var t;return((t=e.source)===n||(null==t?void 0:t.startsWith(`${n}_`))&&t.length>n.length+1)&&\"mcp_business_plan_education\"===e.tool?r:e.fallback}i.d(t,{if:()=>d,nk:()=>c,tA:()=>s},{CP:n,CT:[\"ai_meeting_n",
+  "new_chunk": false
+ },
+ {
+  "text": "new_custom_agents_sidebar",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "eeting_notes\",\"ai_meeting_notes_custom_transcript_retention\"],HR:a,K_:[\"custom_agent\",\"custom_agents_sidebar\",\"new_custom_agents_sidebar\",\"new_custom_agents_library\",\"slippery_slope_flyout_menu\",\"custom_agents_launch_mod",
+  "new_chunk": false
+ },
+ {
+  "text": "new_custom_agents_library",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "tes_custom_transcript_retention\"],HR:a,K_:[\"custom_agent\",\"custom_agents_sidebar\",\"new_custom_agents_sidebar\",\"new_custom_agents_library\",\"slippery_slope_flyout_menu\",\"custom_agents_launch_modal\",\"custom_agent_creation_n",
+  "new_chunk": false
+ },
+ {
+  "text": "mail_oracle_inchat_upsell_card",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "enu\",\"custom_agents_launch_modal\",\"custom_agent_creation_nudge\",\"custom_agents_gift_box\",\"marketplace_agents\",\"mail_oracle_inchat_upsell_card\"],Mi:[\"database_agents\",\"database_agent_autofill_button\",\"database_agent_run_d",
+  "new_chunk": false
+ },
+ {
+  "text": "database_agent_preview_generate",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "ase_agent_autofill_button\",\"database_agent_run_dropdown\",\"database_agent_fill_rows\",\"database_agent_fill_all\",\"database_agent_preview_generate\",\"database_agent_edit_modal_toggle\",\"database_agent_setup_menu_item\"],q5:[\"mc",
+  "new_chunk": false
+ },
+ {
+  "text": "onboarding_agent_free_window_paywall",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "_page_chatgpt\",\"mcp_landing_page_generic\",\"mcp_landing_page_claude\",r],uv:[\"ai_research_mode\"],zL:[\"ai_agent\",\"onboarding_agent_free_window_paywall\"],zj:[\"ai_unified_find_search_modal\",\"ai_unified_find_chat\",\"ai_chat_wit",
+  "new_chunk": false
+ },
+ {
+  "text": "ai_limited_qna_upsell_action_button",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "limit_in_app\",\"ai_limit_property_autofill\",\"ai_limit_sidebar\",\"ai_limit_settings\",\"ai_limited_qna_no_results\",\"ai_limited_qna_upsell_action_button\",\"ai_qna_waitlist\",\"ai_qna_limit_in_app\",\"ai_upsell_notice\",\"ai_upsell_se",
+  "new_chunk": false
+ },
+ {
+  "text": "ai_qna_waitlist",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "ill\",\"ai_limit_sidebar\",\"ai_limit_settings\",\"ai_limited_qna_no_results\",\"ai_limited_qna_upsell_action_button\",\"ai_qna_waitlist\",\"ai_qna_limit_in_app\",\"ai_upsell_notice\",\"ai_upsell_settings\",\"ai_restricted_access_model_up",
+  "new_chunk": false
+ },
+ {
+  "text": "ai_upsell_notice",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "gs\",\"ai_limited_qna_no_results\",\"ai_limited_qna_upsell_action_button\",\"ai_qna_waitlist\",\"ai_qna_limit_in_app\",\"ai_upsell_notice\",\"ai_upsell_settings\",\"ai_restricted_access_model_upsell\",\"ai_page_translation\",\"ai_plans_pa",
+  "new_chunk": false
+ },
+ {
+  "text": "ai_upsell_settings",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "_no_results\",\"ai_limited_qna_upsell_action_button\",\"ai_qna_waitlist\",\"ai_qna_limit_in_app\",\"ai_upsell_notice\",\"ai_upsell_settings\",\"ai_restricted_access_model_upsell\",\"ai_page_translation\",\"ai_plans_page\",\"ai_formulas\"]}",
+  "new_chunk": false
+ },
+ {
+  "text": "ai_restricted_access_model_upsell",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "ted_qna_upsell_action_button\",\"ai_qna_waitlist\",\"ai_qna_limit_in_app\",\"ai_upsell_notice\",\"ai_upsell_settings\",\"ai_restricted_access_model_upsell\",\"ai_page_translation\",\"ai_plans_page\",\"ai_formulas\"]})},982473(e,t,i){func",
+  "new_chunk": false
+ },
+ {
+  "text": "new_dbs",
+  "kind": "key",
+  "file": "app.notion.com/_assets/DNUtl.js",
+  "ctx": "_page_reveal:[\"control\",\"sidebar_only\",\"landing_and_sidebar\"],onboarding_leaptoad_landing_core_dbs:[\"control\",\"new_dbs\",\"new_landing\",\"new_dbs_and_landing\"],revamped_onboarding_private_page_v3:[\"text\",\"shimmer\",\"copy\"],o",
+  "new_chunk": false
+ },
+ {
+  "text": "new_landing",
+  "kind": "key",
+  "file": "app.notion.com/_assets/DNUtl.js",
+  "ctx": "al:[\"control\",\"sidebar_only\",\"landing_and_sidebar\"],onboarding_leaptoad_landing_core_dbs:[\"control\",\"new_dbs\",\"new_landing\",\"new_dbs_and_landing\"],revamped_onboarding_private_page_v3:[\"text\",\"shimmer\",\"copy\"],onboarding_",
+  "new_chunk": false
+ },
+ {
+  "text": "new_dbs_and_landing",
+  "kind": "key",
+  "file": "app.notion.com/_assets/DNUtl.js",
+  "ctx": "\"sidebar_only\",\"landing_and_sidebar\"],onboarding_leaptoad_landing_core_dbs:[\"control\",\"new_dbs\",\"new_landing\",\"new_dbs_and_landing\"],revamped_onboarding_private_page_v3:[\"text\",\"shimmer\",\"copy\"],onboarding_hide_sidebar:[",
+  "new_chunk": false
+ },
+ {
+  "text": "We can’t reach our transcription server right now. Please check your connection",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/8948.js",
+  "ctx": "){let o=(0,i(752010).YK)({transcription:{id:\"dictationConnectionBanner.transcription.message\",defaultMessage:\"We can’t reach our transcription server right now. Please check your connection\"}});function n(){let{unstableS",
+  "new_chunk": true
+ },
+ {
+  "text": "maintainer_agent_enabled",
+  "kind": "key",
+  "file": "app.notion.com/_assets/8948.js",
+  "ctx": ",452244))),O=(0,i(552709)._h)(D,e=>e.MaintainerProposalSectionGateContent);function H(e){return(0,i(83208).X)(\"maintainer_agent_enabled\")?(0,a.jsx)(O,{pageBlockStore:e.pageBlockStore}):null}function W({pageStore:e,disabl",
+  "new_chunk": true
+ },
+ {
+  "text": "Your free blocks have been used up. Upgrade for more blocks.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/mainApp.js",
+  "ctx": "reeBlockLimitWebCheckoutDialog:{id:\"subscriptionActions.overFreeBlockLimit.webCheckoutDialog\",defaultMessage:\"Your free blocks have been used up. Upgrade for more blocks.\"},overFreeBlockLimitWebCheckoutDialogUpgrade:{id:",
+  "new_chunk": false
+ },
+ {
+  "text": "Set up your Notion",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": ")=>d,E3:()=>i,am:()=>v}),o(393626),o(740776),o(206806),o(777478),o(939248);let a={key:\"setUpYourNotion\",title:\"Set up your Notion\",icon:\"🌻\",status:\"Not started\",blocks:[{type:\"callout\",icon:\"💡\",background:\"blue_backgroun",
+  "new_chunk": false
+ },
+ {
+  "text": "If you onboard an agent to Notion, they will keep your goals in mind and help you work towards them.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "s:[{type:\"callout\",icon:\"💡\",background:\"blue_background\",paragraphs:[\"A goal is what you’re working towards.\",\"If you onboard an agent to Notion, they will keep your goals in mind and help you work towards them.\"]},{type",
+  "new_chunk": false
+ },
+ {
+  "text": "Welcome to your first project!\n\nUpdate this page with an overview of the project for your team and your agents.\n\nClick on the tabs above to add Tasks, Meetings, and Docs that tie back to a project so all the work is in one place.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "s page with it.\"]}]},r={project:{key:o(179081).LE,title:\"Your first project\",icon:\"👋\",blocks:(0,o(117038).Gj)(`Welcome to your first project! Update this page with an overview of the project for your team and your agent",
+  "new_chunk": false
+ },
+ {
+  "text": "Onboard an agent",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "s, and Docs that tie back to a project so all the work is in one place.`)},tasks:[{key:\"onboardAnAgent\",title:\"Onboard an agent\",status:\"Not started\",blocks:[{type:\"callout\",paragraphs:[\"This is an example task page that",
+  "new_chunk": false
+ },
+ {
+  "text": "This is an example task page that is connected to Your first project.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "asks:[{key:\"onboardAnAgent\",title:\"Onboard an agent\",status:\"Not started\",blocks:[{type:\"callout\",paragraphs:[\"This is an example task page that is connected to Your first project.\",\"Type / anywhere on the page to add ch",
+  "new_chunk": false
+ },
+ {
+  "text": "Type / anywhere on the page to add checklists, screenshots, links, and anything else this task needs.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "\",blocks:[{type:\"callout\",paragraphs:[\"This is an example task page that is connected to Your first project.\",\"Type / anywhere on the page to add checklists, screenshots, links, and anything else this task needs.\"]},{typ",
+  "new_chunk": false
+ },
+ {
+  "text": "Use the agent setup button on the Welcome to Notion page",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "ts, screenshots, links, and anything else this task needs.\"]},{type:\"heading\",text:\"To do\"},{type:\"todo\",text:\"Use the agent setup button on the Welcome to Notion page\"},{type:\"todo\",text:\"Connect your favorite agent to ",
+  "new_chunk": false
+ },
+ {
+  "text": "Connect your favorite agent to your Notion",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "text:\"To do\"},{type:\"todo\",text:\"Use the agent setup button on the Welcome to Notion page\"},{type:\"todo\",text:\"Connect your favorite agent to your Notion\"},{type:\"todo\",text:\"Tell your agent to update this task page\"}]}]",
+  "new_chunk": false
+ },
+ {
+  "text": "Tell your agent to update this task page",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "he Welcome to Notion page\"},{type:\"todo\",text:\"Connect your favorite agent to your Notion\"},{type:\"todo\",text:\"Tell your agent to update this task page\"}]}],meeting:{key:o(179081).fH,title:\"Brainstorm session\",status:\"No",
+  "new_chunk": false
+ },
+ {
+  "text": "Brainstorm session",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "our Notion\"},{type:\"todo\",text:\"Tell your agent to update this task page\"}]}],meeting:{key:o(179081).fH,title:\"Brainstorm session\",status:\"Not started\",blocks:[{type:\"callout\",paragraphs:[\"This is an example meeting page",
+  "new_chunk": false
+ },
+ {
+  "text": "This is an example meeting page that’s connected to Your first project.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "meeting:{key:o(179081).fH,title:\"Brainstorm session\",status:\"Not started\",blocks:[{type:\"callout\",paragraphs:[\"This is an example meeting page that’s connected to Your first project.\",\"Capture meeting notes in Notion so ",
+  "new_chunk": false
+ },
+ {
+  "text": "Capture meeting notes in Notion so that your team and your agents know what was decided and why.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "blocks:[{type:\"callout\",paragraphs:[\"This is an example meeting page that’s connected to Your first project.\",\"Capture meeting notes in Notion so that your team and your agents know what was decided and why.\"]},{type:\"he",
+  "new_chunk": false
+ },
+ {
+  "text": "Align on one important first-use moment to improve and how we’ll learn whether the change helps our customers.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "your team and your agents know what was decided and why.\"]},{type:\"heading\",text:\"Purpose\"},{type:\"text\",text:\"Align on one important first-use moment to improve and how we’ll learn whether the change helps our customers",
+  "new_chunk": false
+ },
+ {
+  "text": "Review the customer’s path to their first useful outcome.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": " how we’ll learn whether the change helps our customers.\"},{type:\"heading\",text:\"Agenda\"},{type:\"bullet\",text:\"Review the customer’s path to their first useful outcome.\"},{type:\"bullet\",text:\"Identify all friction points",
+  "new_chunk": false
+ },
+ {
+  "text": "Identify all friction points and prioritize those worth addressing first.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "Agenda\"},{type:\"bullet\",text:\"Review the customer’s path to their first useful outcome.\"},{type:\"bullet\",text:\"Identify all friction points and prioritize those worth addressing first.\"},{type:\"bullet\",text:\"Agree on a s",
+  "new_chunk": false
+ },
+ {
+  "text": "Agree on a small test and the signals we’ll use to learn.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "bullet\",text:\"Identify all friction points and prioritize those worth addressing first.\"},{type:\"bullet\",text:\"Agree on a small test and the signals we’ll use to learn.\"},{type:\"heading\",text:\"Related\"},{type:\"bullet\",te",
+  "new_chunk": false
+ },
+ {
+  "text": "Scaling our ambitions",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "ree on a small test and the signals we’ll use to learn.\"},{type:\"heading\",text:\"Related\"},{type:\"bullet\",text:\"Scaling our ambitions\"}]},doc:{key:\"scalingOurAmbitions\",title:\"Scaling our ambitions\",icon:\"/icons/sunrise_o",
+  "new_chunk": false
+ },
+ {
+  "text": "This is an example doc page that’s connected to Your first project.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": ":\"Scaling our ambitions\",icon:\"/icons/sunrise_orange.svg\",type:\"Strategy\",blocks:[{type:\"callout\",paragraphs:[\"This is an example doc page that’s connected to Your first project.\",\"Add guidelines, policies, strategies to",
+  "new_chunk": false
+ },
+ {
+  "text": "Add guidelines, policies, strategies to Docs so that your team and your agents can share knowledge.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "gy\",blocks:[{type:\"callout\",paragraphs:[\"This is an example doc page that’s connected to Your first project.\",\"Add guidelines, policies, strategies to Docs so that your team and your agents can share knowledge.\"]},...(0,",
+  "new_chunk": false
+ },
+ {
+  "text": "Last updated by",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "tus\",type:\"status\",options:r.taskStatusOptions,groups:_,defaultOption:\"Not started\"}),n(\"lastUpdatedBy\",{name:\"Last updated by\",type:\"select\",options:w}),n(\"source\",{name:\"Source\",type:\"select\",options:w}),n(\"lastEditedT",
+  "new_chunk": false
+ },
+ {
+  "text": "A private place to track what you’re working towards.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "\"lastEditedTime\"].map(e=>({property:e,visible:!0}))}},dependencyMap:u},k({templateId:p,db:\"goals\",description:\"A private place to track what you’re working towards.\",dependencyMap:u,templateItems:[m.templateId,...d.map(e",
+  "new_chunk": false
+ },
+ {
+  "text": "Claude Code",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/11327.js",
+  "ctx": "d:\"chatgpt\",value:\"ChatGPT\",color:\"blue\"},{id:\"claude\",value:\"Claude\",color:\"orange\"},{id:\"claude-code\",value:\"Claude Code\",color:\"orange\"},{id:\"cursor\",value:\"Cursor\",color:\"gray\"},{id:\"grokbot\",value:\"Grokbot\",color:\"g",
+  "new_chunk": false
+ }
+]
