@@ -1,0 +1,51 @@
+[
+ {
+  "text": "Your verification code was incorrect. Please try again.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "another one.\"},invalid_or_expired_password:{id:\"emailErrors.invalidOrExpiredPassword.message\",defaultMessage:\"Your verification code was incorrect. Please try again.\"},email_does_not_have_existing_account:{id:\"emailError",
+  "new_chunk": false
+ },
+ {
+  "text": "Loading video…",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/53270.js",
+  "ctx": "=i(635790),l=i(440302);let o=(0,i(752010).YK)({loading:{id:\"filePropertyVideoPreview.loading\",defaultMessage:\"Loading video…\"},error:{id:\"filePropertyVideoPreview.error\",defaultMessage:\"This video couldn’t be played.\"}})",
+  "new_chunk": true
+ },
+ {
+  "text": "This video couldn’t be played.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/53270.js",
+  "ctx": "oPreview.loading\",defaultMessage:\"Loading video…\"},error:{id:\"filePropertyVideoPreview.error\",defaultMessage:\"This video couldn’t be played.\"}}),a={position:\"relative\",display:\"flex\",alignItems:\"center\",justifyContent:\"c",
+  "new_chunk": true
+ },
+ {
+  "text": "block_limit_new_page_dialog_web_checkout_clicked",
+  "kind": "key",
+  "file": "app.notion.com/_assets/mainApp.js",
+  "ctx": "sage(r.overFreeBlockLimitWebCheckoutDialogUpgrade),acceptColor:\"blue\"});l&&((0,n(104310).u)({event:{eventName:\"block_limit_new_page_dialog_web_checkout_clicked\",eventProperties:{}}}),!await (0,n(567179).F)({environment:e",
+  "new_chunk": false
+ },
+ {
+  "text": "new_page_dialog",
+  "kind": "key",
+  "file": "app.notion.com/_assets/mainApp.js",
+  "ctx": "dialog_web_checkout_clicked\",eventProperties:{}}}),!await (0,n(567179).F)({environment:e,spaceId:t,entryPoint:\"new_page_dialog\"}))?o(e):await s(e)}function o(e){n(647095).rG({message:n(962299).A.formatMessage(r.overFreeB",
+  "new_chunk": false
+ },
+ {
+  "text": ",cancelButtonText:(null==s||null==(r=s.cancel_button)?void 0:r.text)??",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/62329.js",
+  "ctx": "tProperties())?void 0:o.icon,text:u,continueButtonText:(null==s||null==(n=s.continue_button)?void 0:n.text)??\"\",cancelButtonText:(null==s||null==(r=s.cancel_button)?void 0:r.text)??\"\"}});return i().Q.isFail(c)?c:\"cancel\"",
+  "new_chunk": true
+ },
+ {
+  "text": ",pointer:null==n?void 0:n.target.page,minimumRole:",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/62329.js",
+  "ctx": "nfig();return(null==n||null==(i=n.target)?void 0:i.type)===\"page\"?a(358021).q.return([{type:\"record_permission\",pointer:null==n?void 0:n.target.page,minimumRole:\"reader\"}]):(null==n||null==(o=n.target)?void 0:o.type)===\"",
+  "new_chunk": true
+ }
+]
