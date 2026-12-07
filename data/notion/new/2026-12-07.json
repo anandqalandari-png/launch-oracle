@@ -1,0 +1,163 @@
+[
+ {
+  "text": "Import file cannot exceed {maxSize}.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "0).YK)({upload_file_size_exceeded:{id:\"confluenceImportErrors.uploadFileSizeExceeded.message\",defaultMessage:\"Import file cannot exceed {maxSize}.\"},failed_to_extract_zip:{id:\"confluenceImportErrors.failedToExtractZip.me",
+  "new_chunk": false
+ },
+ {
+  "text": "Unable to extract ZIP file. ZIP is not in Confluence export format. Please re-export and try again.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "ed {maxSize}.\"},failed_to_extract_zip:{id:\"confluenceImportErrors.failedToExtractZip.message\",defaultMessage:\"Unable to extract ZIP file. ZIP is not in Confluence export format. Please re-export and try again.\"},no_index",
+  "new_chunk": false
+ },
+ {
+  "text": "This file doesn’t appear to be a valid Confluence HTML export. When exporting from Confluence, make sure to select HTML format, then try again.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "port and try again.\"},no_index_html_file:{id:\"confluenceImportErrors.noIndexHtmlFile.message\",defaultMessage:\"This file doesn’t appear to be a valid Confluence HTML export. When exporting from Confluence, make sure to se",
+  "new_chunk": false
+ },
+ {
+  "text": "Your import failed because the index page doesn’t list any available pages. Please check your file and retry.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "l_missing_available_pages:{id:\"confluenceImportErrors.indexHtmlMissingAvailablePages.message\",defaultMessage:\"Your import failed because the index page doesn’t list any available pages. Please check your file and retry.\"",
+  "new_chunk": false
+ },
+ {
+  "text": "Your import failed because we couldn’t find a Confluence ID on the index page. Please check your file and retry.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "},no_confluence_id_in_page_link:{id:\"confluenceImportErrors.noConfluenceIdInPageLink.message\",defaultMessage:\"Your import failed because we couldn’t find a Confluence ID on the index page. Please check your file and retr",
+  "new_chunk": false
+ },
+ {
+  "text": "Failed to parse upload.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": " and retry.\"},failed_to_find_element:{id:\"confluenceImportErrors.failedToFindElement.message\",defaultMessage:\"Failed to parse upload.\"},found_element_is_incorrect_type:{id:\"confluenceImportErrors.foundElementIsIncorrectT",
+  "new_chunk": false
+ },
+ {
+  "text": "Failed to upload attachment from buffer.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": " parse upload.\"},buffer_upload_failed:{id:\"confluenceImportErrors.bufferUploadFailed.message\",defaultMessage:\"Failed to upload attachment from buffer.\"},attachment_not_found:{id:\"confluenceImportErrors.attachmentNotFound",
+  "new_chunk": false
+ },
+ {
+  "text": "Failed to find attachment in ZIP file.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "t from buffer.\"},attachment_not_found:{id:\"confluenceImportErrors.attachmentNotFound.message\",defaultMessage:\"Failed to find attachment in ZIP file.\"},attachment_upload_failed:{id:\"confluenceImportErrors.attachmentUpload",
+  "new_chunk": false
+ },
+ {
+  "text": "Failed to upload attachment from file.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": " file.\"},attachment_upload_failed:{id:\"confluenceImportErrors.attachmentUploadFailed.message\",defaultMessage:\"Failed to upload attachment from file.\"},failed_to_build_page:{id:\"confluenceImportErrors.failedToBuildPage.me",
+  "new_chunk": false
+ },
+ {
+  "text": "Failed to import page.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "ment from file.\"},failed_to_build_page:{id:\"confluenceImportErrors.failedToBuildPage.message\",defaultMessage:\"Failed to import page.\"},macro_processing_failed:{id:\"confluenceImportErrors.macroProcessingFailed.message\",de",
+  "new_chunk": false
+ },
+ {
+  "text": "Failed to process macro.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "rt page.\"},macro_processing_failed:{id:\"confluenceImportErrors.macroProcessingFailed.message\",defaultMessage:\"Failed to process macro.\"},page_size_exceeded:{id:\"confluenceImportErrors.pageSizeExceeded.message\",defaultMes",
+  "new_chunk": false
+ },
+ {
+  "text": "Page skipped due to size limit.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": " to process macro.\"},page_size_exceeded:{id:\"confluenceImportErrors.pageSizeExceeded.message\",defaultMessage:\"Page skipped due to size limit.\"},api_error:{id:\"confluenceImportErrors.apiError.message\",defaultMessage:\"Fail",
+  "new_chunk": false
+ },
+ {
+  "text": "Failed to fetch data from api.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "ge:\"Page skipped due to size limit.\"},api_error:{id:\"confluenceImportErrors.apiError.message\",defaultMessage:\"Failed to fetch data from api.\"},unknown:{id:\"confluenceImportErrors.unknown.message\",defaultMessage:\"Import f",
+  "new_chunk": false
+ },
+ {
+  "text": "Import failed. Please try again.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "essage:\"Failed to fetch data from api.\"},unknown:{id:\"confluenceImportErrors.unknown.message\",defaultMessage:\"Import failed. Please try again.\"},invalid_site_url_format:{id:\"confluenceImportErrors.invalidSiteUrlFormat.me",
+  "new_chunk": false
+ },
+ {
+  "text": "Please enter a valid site URL. Example: https://example.com",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "ry again.\"},invalid_site_url_format:{id:\"confluenceImportErrors.invalidSiteUrlFormat.message\",defaultMessage:\"Please enter a valid site URL. Example: https://example.com\"},invalid_file_extension:{id:\"confluenceImportErro",
+  "new_chunk": false
+ },
+ {
+  "text": "Your import failed because the file doesn’t have a .html extension. Please use an .html file and try again.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "xample.com\"},invalid_file_extension:{id:\"confluenceImportErrors.invalidFileExtension.message\",defaultMessage:\"Your import failed because the file doesn’t have a .html extension. Please use an .html file and try again.\"},",
+  "new_chunk": false
+ },
+ {
+  "text": "Invalid file type. Please upload the zip exported from Confluence.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "e and try again.\"},incorrect_file_type:{id:\"confluenceImportErrors.incorrectFileType.message\",defaultMessage:\"Invalid file type. Please upload the zip exported from Confluence.\"},confluence_credentials_rejected:{id:\"conf",
+  "new_chunk": false
+ },
+ {
+  "text": "Reconnect your Confluence account and try again.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "uence_credentials_rejected:{id:\"confluenceImportErrors.confluenceCredentialsRejected.message\",defaultMessage:\"Reconnect your Confluence account and try again.\"},confluence_spaces_not_found:{id:\"confluenceImportErrors.con",
+  "new_chunk": false
+ },
+ {
+  "text": "No spaces found. Reconnect your Confluence account and try again.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": ".\"},confluence_spaces_not_found:{id:\"confluenceImportErrors.confluenceSpacesNotFound.message\",defaultMessage:\"No spaces found. Reconnect your Confluence account and try again.\"},confluence_import_concurrency_limit:{id:\"c",
+  "new_chunk": false
+ },
+ {
+  "text": "A Confluence import is already in progress for this workspace. Please wait for it to complete before starting a new import.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "mport_concurrency_limit:{id:\"confluenceImportErrors.confluenceImportConcurrencyLimit.message\",defaultMessage:\"A Confluence import is already in progress for this workspace. Please wait for it to complete before starting ",
+  "new_chunk": false
+ },
+ {
+  "text": "meeting_notes_home",
+  "kind": "flag",
+  "file": "app.notion.com/_assets/95809.js",
+  "ctx": "t{intl:a,isChatUnavailable:s,experiments:n}=t,o={home:5,chats:2,meetings:1}[e],i=\"home\"===e&&n.isGateEnabled(\"meeting_notes_home\")&&\"test\"===n.getExperimentGroup(\"grow_aimn_meetings_home_shortcut\");return{configVersion:o",
+  "new_chunk": false
+ },
+ {
+  "text": "grow_aimn_meetings_home_shortcut",
+  "kind": "flag",
+  "file": "app.notion.com/_assets/95809.js",
+  "ctx": ":5,chats:2,meetings:1}[e],i=\"home\"===e&&n.isGateEnabled(\"meeting_notes_home\")&&\"test\"===n.getExperimentGroup(\"grow_aimn_meetings_home_shortcut\");return{configVersion:o+(s&&\"meetings\"!==e?1:0)+2*!!i,config:(0,r(775345).q)",
+  "new_chunk": false
+ },
+ {
+  "text": "+(new Date).getTimezoneOffset(),v=window.location.ancestorOrigins?Array.from(window.location.ancestorOrigins).toString():",
+  "kind": "copy",
+  "file": "scripts.clarity.ms/0.8.78/clarity.js",
+  "ctx": "DateTimeFormat())||void 0===t?void 0:t.resolvedOptions())||void 0===e?void 0:e.timeZone))&&void 0!==n?n:\"\",g=\"\"+(new Date).getTimezoneOffset(),v=window.location.ancestorOrigins?Array.from(window.location.ancestorOrigins)",
+  "new_chunk": true
+ }
+]
