@@ -1,0 +1,107 @@
+[
+ {
+  "text": "{count, plural, one {# item} other {# items}}",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "Block.untitledFolder\",defaultMessage:\"Untitled folder\"},itemCount:{id:\"folderBlock.itemCount\",defaultMessage:\"{count, plural, one {# item} other {# items}}\"}}),tf={container:{border:`1px solid ${i(632079).Tj.border.secon",
+  "new_chunk": false
+ },
+ {
+  "text": "Couldn’t upload this folder. Folders can include up to 1,000 files and folders.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "{i(740776),i(576102);let n=(0,i(752010).YK)({readFailed:{id:\"droppedFolderEntries.readFailed\",defaultMessage:\"Couldn’t upload this folder. Folders can include up to 1,000 files and folders.\"}});function r(e){if(!e||!(0,i",
+  "new_chunk": false
+ },
+ {
+  "text": "Heard through {meetTileName} in the call",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "ker {speakerNumber}\"},meetTileNoteTooltip:{id:\"dictation.speakerRunBadge.meetTileNoteTooltip\",defaultMessage:\"Heard through {meetTileName} in the call\"},rawSpeakerLabel:{id:\"dictation.speakerRunBadge.rawSpeakerLabel\",def",
+  "new_chunk": false
+ },
+ {
+  "text": "file_preview_client_render",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "r.endsWith(\".pptx\")?\"pptx\":void 0}function r(){return(0,i(663969).r)()&&i(211589).default.checkGate({gateName:\"file_preview_client_render\",disableExposureLogging:!0})}i.d(t,{B:()=>r,P:()=>n})},773271(e,t,i){function n(){",
+  "new_chunk": false
+ },
+ {
+  "text": "show_more_default",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "k\",\"peek_open\",\"view_details\"],otherPage:[\"give_access\",\"copy_link\",\"error_page\"],library:[\"dashboard_header\",\"show_more_default\",\"show_more_recents\",\"show_more_favorites\",\"error_library\"],root:[\"error_root\"]},IE:n})},70",
+  "new_chunk": false
+ },
+ {
+  "text": "show_more_recents",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "_details\"],otherPage:[\"give_access\",\"copy_link\",\"error_page\"],library:[\"dashboard_header\",\"show_more_default\",\"show_more_recents\",\"show_more_favorites\",\"error_library\"],root:[\"error_root\"]},IE:n})},700369(e,t,i){i(740776",
+  "new_chunk": false
+ },
+ {
+  "text": "show_more_favorites",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": ":[\"give_access\",\"copy_link\",\"error_page\"],library:[\"dashboard_header\",\"show_more_default\",\"show_more_recents\",\"show_more_favorites\",\"error_library\"],root:[\"error_root\"]},IE:n})},700369(e,t,i){i(740776),i(607833),i(777478",
+  "new_chunk": false
+ },
+ {
+  "text": "maintainer_agent_ui_enabled",
+  "kind": "key",
+  "file": "app.notion.com/_assets/8948.js",
+  "ctx": ",452244))),O=(0,i(552709)._h)(D,e=>e.MaintainerProposalSectionGateContent);function H(e){return(0,i(83208).X)(\"maintainer_agent_ui_enabled\")?(0,a.jsx)(O,{pageBlockStore:e.pageBlockStore}):null}function W({pageStore:e,dis",
+  "new_chunk": false
+ },
+ {
+  "text": "Immutable Session Status Record",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/DNUtl.js",
+  "ctx": "expertmissedredirect\"},setup_sessions_confirm_webhook:{property_names:{booking_id:\"Booking ID\",session_status:\"Immutable Session Status Record\",client_email:\"Client Email\",consultant_id:\"Expert ID\"},attended_statuses:[\"D",
+  "new_chunk": false
+ },
+ {
+  "text": "Client Email",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/DNUtl.js",
+  "ctx": "ebhook:{property_names:{booking_id:\"Booking ID\",session_status:\"Immutable Session Status Record\",client_email:\"Client Email\",consultant_id:\"Expert ID\"},attended_statuses:[\"Done\"],no_show_statuses:[\"No-show (by client)\"]}",
+  "new_chunk": false
+ },
+ {
+  "text": "No-show (by client)",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/DNUtl.js",
+  "ctx": "s Record\",client_email:\"Client Email\",consultant_id:\"Expert ID\"},attended_statuses:[\"Done\"],no_show_statuses:[\"No-show (by client)\"]},setup_sessions_usage_profile_targeting:{personaWorkMinConfidence:.98,collaborativeInte",
+  "new_chunk": false
+ },
+ {
+  "text": "navigable_file_blocks_explorer",
+  "kind": "flag",
+  "file": "app.notion.com/_assets/40095.js",
+  "ctx": "t)=>({...e,id:t(e.id)})},files:{teamOwner:\"editor\",isSupported:e=>\"applecart\"!==e.surface&&n(e)&&e.checkGate(\"navigable_file_blocks_explorer\"),getKey:e=>`${e.type}:${e.id}`,limit:1,mapIds:(e,t)=>({...e,id:t(e.id)})},sett",
+  "new_chunk": false
+ },
+ {
+  "text": "Anyone can stop transcription for this meeting: {link}",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/52075.js",
+  "ctx": "r.\"},participantStopLinkMessage:{id:\"transcription.consentActions.participantStopLinkMessage\",defaultMessage:\"Anyone can stop transcription for this meeting: {link}\"},defaultConsentMessage:{id:\"transcription.consentActio",
+  "new_chunk": false
+ },
+ {
+  "text": "Participant link fetch failed",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/23555.js",
+  "ctx": "61),i(910556),i(20323),i(971272),i(721770);let n=[300,1e3];class o extends Error{failure;constructor(e){super(\"Participant link fetch failed\"),this.name=\"RetryableLinkFetchError\",this.failure=e}}class r{latestGeneration=",
+  "new_chunk": false
+ },
+ {
+  "text": "),h=String(null!==(f=e.tw_document_href)&&void 0!==f?f:",
+  "kind": "copy",
+  "file": "static.ads-twitter.com/uwt.js",
+  "ctx": "alyticsOnly||l(r(t.adsApiVersion),o(t.adsApiVersion),e,m,_);const p=String(null!==(d=e.txn_id)&&void 0!==d?d:\"\"),h=String(null!==(f=e.tw_document_href)&&void 0!==f?f:\"\");return l(a(t.adsApiVersion),c(t.adsApiVersion),e,m",
+  "new_chunk": false
+ }
+]
