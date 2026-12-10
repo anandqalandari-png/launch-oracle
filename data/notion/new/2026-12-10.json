@@ -1,0 +1,233 @@
+[
+ {
+  "text": ",pageType:g,slug:h,kind:S.query.kind||void 0,duplicateFromId:",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/app.js",
+  "ctx": ",slug:h,peekViewBlockId:o,peekMode:s},a(168962).JZ.nboPageTypeSlug];case\"outreach-templates\":return[{name:\"nbo\",pageType:g,slug:h,kind:S.query.kind||void 0,duplicateFromId:\"new\"===h&&S.query.duplicateFrom||void 0,peekVie",
+  "new_chunk": false
+ },
+ {
+  "text": "This project was just updated. Refresh the page and try again.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "arketplaceServiceRequestError.clientNotWorkspaceMember\"},marketplace_service_request_changed:{defaultMessage:\"This project was just updated. Refresh the page and try again.\",id:\"marketplaceServiceRequestError.changed\"},m",
+  "new_chunk": false
+ },
+ {
+  "text": "Expected a slice key",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/854.js",
+  "ctx": "593),d=()=>r(576066);function*s(e){let t=new Set,r=[e[i().f9.root]];for(;r.length>0;){let s=(0,n().g)(r.pop(),\"Expected a slice key\");(0,d().A)(t,s);let l=(0,n().g)(e[i().f9.nodes][s],\"node for sliceKey should exist\");yi",
+  "new_chunk": true
+ },
+ {
+  "text": "Serialized text slice tree reaches a slice more than once",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/854.js",
+  "ctx": "e().getSliceKey(),[i().f9.nodes]:t}}r.d(t,{g:()=>a})},576066(e,t,r){function i(e,t){(0,r(892161).o)(!e.has(t),\"Serialized text slice tree reaches a slice more than once\"),e.add(t)}r.d(t,{A:()=>i})},955297(e,t,r){function",
+  "new_chunk": true
+ },
+ {
+  "text": "A space entry's entityId must be its spaceId",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/90155.js",
+  "ctx": "\":if(i.entityId!==n)return void g({spaceId:n,entityType:i.entityType,type:\"creditUsageEntityNotServed\",reason:\"A space entry's entityId must be its spaceId\"});return await u(e,n,r);case\"workflow\":return await p(e,{spaceI",
+  "new_chunk": true
+ },
+ {
+  "text": "Couldn’t download this file. Try again.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "tions.downloading.label\",defaultMessage:\"Downloading…\"},failed:{id:\"filePage.download.failed\",defaultMessage:\"Couldn’t download this file. Try again.\"}});i.d(t,{},{v:n})},526762(e,t,i){var n;i.d(t,{ZO:()=>l,BL:()=>_,$C:(",
+  "new_chunk": false
+ },
+ {
+  "text": "agent_file_preview_config",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "5965(e,t,i){function n(e){let t=(0,i(352146).K)(e);return void 0!==t&&i(211589).default.getConfig({configName:\"agent_file_preview_config\",disableExposureLogging:!0}).enabled_formats.includes(t)}i.d(t,{N:()=>n})},487702(e",
+  "new_chunk": false
+ },
+ {
+  "text": "notion:file-preview:loaded",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "rtifactBaseOrigin:u}=e,p=(0,n.useRef)(null),g=(0,n.useCallback)(e=>{var t,n,u;if(t=e.data,(0,i(48697).u4)(t)&&\"notion:file-preview:loaded\"===t.type){null==c||c();return}if(n=e.data,(0,i(48697).u4)(n)&&\"notion:file-previe",
+  "new_chunk": false
+ },
+ {
+  "text": "notion:file-preview:close",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "0,i(48697).u4)(t)&&\"notion:file-preview:loaded\"===t.type){null==c||c();return}if(n=e.data,(0,i(48697).u4)(n)&&\"notion:file-preview:close\"===n.type){null==r||r();return}if(u=e.data,(0,i(48697).u4)(u)&&\"notion:file-preview",
+  "new_chunk": false
+ },
+ {
+  "text": "notion:file-preview:navigating",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "(0,i(48697).u4)(n)&&\"notion:file-preview:close\"===n.type){null==r||r();return}if(u=e.data,(0,i(48697).u4)(u)&&\"notion:file-preview:navigating\"===u.type){null==s||s();return}let p=function(e){if((0,i(48697).u4)(e)&&\"notio",
+  "new_chunk": false
+ },
+ {
+  "text": "notion:file-preview:resize",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": ")(u)&&\"notion:file-preview:navigating\"===u.type){null==s||s();return}let p=function(e){if((0,i(48697).u4)(e)&&\"notion:file-preview:resize\"===e.type&&\"number\"==typeof e.height&&Number.isFinite(e.height)&&!(e.height<=0))re",
+  "new_chunk": false
+ },
+ {
+  "text": "notion:file-preview:bridge-init",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "|i.close();let n=new MessageChannel;p.current=n.port1,n.port1.onmessage=g,n.port1.start(),e.postMessage({type:\"notion:file-preview:bridge-init\"},t,[n.port2])},[g]),m=(0,n.useCallback)(()=>{var e;let i=null==(e=t.current)",
+  "new_chunk": false
+ },
+ {
+  "text": "notion:file-preview:bridge-request",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "=(0,n.useCallback)(()=>{var e;let i=null==(e=t.current)?void 0:e.contentWindow;i&&(f(i,u),i.postMessage({type:\"notion:file-preview:bridge-request\"},\"*\"))},[f,t,u]);return(0,n.useEffect)(()=>{function e(e){var n;let r=nul",
+  "new_chunk": false
+ },
+ {
+  "text": "===ey||eR||eE),eD=ew.apple&&!eE,eK=ew.passkey&&!eE,eU=ew.sso&&ef&&!eE,eG=ew.email&&eL,ez=eE?void 0:ew.widthVariant,eH=L||eP||eS||eB||eD||eK||eU||eG,eq=eb?",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/45010.js",
+  "ctx": "me,eW=f||eO===i(25408).GJ.startupsApplication||eO===i(25408).GJ.smbApplication,eR=!eu,eV=!L&&(eb&&\"email_above\"===ey||eR||eE),eD=ew.apple&&!eE,eK=ew.passkey&&!eE,eU=ew.sso&&ef&&!eE,eG=ew.email&&eL,ez=eE?void 0:ew.widthVa",
+  "new_chunk": false
+ },
+ {
+  "text": "==typeof i?i.apply(null,[t,e]):",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/40075.js",
+  "ctx": "n(\"\")},t.prototype._renderWithCallbacks=function(t,e,n){var r=\"\",i=this.callbacks.beforeRender_cb;(r=\"function\"==typeof i?i.apply(null,[t,e]):\"\")||(r=n());var o=this.callbacks.afterRender_cb;return\"function\"==typeof o?o.",
+  "new_chunk": false
+ },
+ {
+  "text": "Topic intent",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "efaultMessage:\"Startup workspace growth\"},topic_intent:{id:\"nboSignal.shortLabel.topicIntent\",defaultMessage:\"Topic intent\"},keywords_post_engagement:{id:\"nboSignal.shortLabel.keywordsPostEngagement\",defaultMessage:\"Link",
+  "new_chunk": false
+ },
+ {
+  "text": "Tool fragmentation",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "e:\"LinkedIn post engagement\"},tool_fragmentation:{id:\"nboSignal.shortLabel.toolFragmentation\",defaultMessage:\"Tool fragmentation\"},new_tools_fragmentation:{id:\"nboSignal.shortLabel.newToolsFragmentation\",defaultMessage:\"",
+  "new_chunk": false
+ },
+ {
+  "text": "New tools fragmentation",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "Tool fragmentation\"},new_tools_fragmentation:{id:\"nboSignal.shortLabel.newToolsFragmentation\",defaultMessage:\"New tools fragmentation\"},confluence_sharepoint_displacement:{id:\"nboSignal.shortLabel.confluenceSharepointDis",
+  "new_chunk": false
+ },
+ {
+  "text": "Confluence / SharePoint detected",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "onfluence_sharepoint_displacement:{id:\"nboSignal.shortLabel.confluenceSharepointDisplacement\",defaultMessage:\"Confluence / SharePoint detected\"}}),r=(0,a(752010).YK)({topicIntentTierScoreDate:{id:\"nboSignal.detail.topicI",
+  "new_chunk": false
+ },
+ {
+  "text": "{tier} · score {score} · {date}",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": ",r=(0,a(752010).YK)({topicIntentTierScoreDate:{id:\"nboSignal.detail.topicIntentTierScoreDate\",defaultMessage:\"{tier} · score {score} · {date}\"},topicIntentTierScore:{id:\"nboSignal.detail.topicIntentTierScore\",defaultMess",
+  "new_chunk": false
+ },
+ {
+  "text": "{tier} · score {score}",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "} · score {score} · {date}\"},topicIntentTierScore:{id:\"nboSignal.detail.topicIntentTierScore\",defaultMessage:\"{tier} · score {score}\"},topicIntentTierDate:{id:\"nboSignal.detail.topicIntentTierDate\",defaultMessage:\"{tier}",
+  "new_chunk": false
+ },
+ {
+  "text": "{tier} · {date}",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "sage:\"{tier} · score {score}\"},topicIntentTierDate:{id:\"nboSignal.detail.topicIntentTierDate\",defaultMessage:\"{tier} · {date}\"},topicIntentTier:{id:\"nboSignal.detail.topicIntentTier\",defaultMessage:\"{tier}\"},topicIntentS",
+  "new_chunk": false
+ },
+ {
+  "text": "{tier}",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "ate\",defaultMessage:\"{tier} · {date}\"},topicIntentTier:{id:\"nboSignal.detail.topicIntentTier\",defaultMessage:\"{tier}\"},topicIntentScoreDate:{id:\"nboSignal.detail.topicIntentScoreDate\",defaultMessage:\"Score {score} · {dat",
+  "new_chunk": false
+ },
+ {
+  "text": "Score {score} · {date}",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "er\",defaultMessage:\"{tier}\"},topicIntentScoreDate:{id:\"nboSignal.detail.topicIntentScoreDate\",defaultMessage:\"Score {score} · {date}\"},topicIntentScore:{id:\"nboSignal.detail.topicIntentScore\",defaultMessage:\"Score {score",
+  "new_chunk": false
+ },
+ {
+  "text": "Score {score}",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "ultMessage:\"Score {score} · {date}\"},topicIntentScore:{id:\"nboSignal.detail.topicIntentScore\",defaultMessage:\"Score {score}\"},topicIntentDate:{id:\"nboSignal.detail.topicIntentDate\",defaultMessage:\"Signal date {date}\"},st",
+  "new_chunk": false
+ },
+ {
+  "text": "Signal date {date}",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "Score\",defaultMessage:\"Score {score}\"},topicIntentDate:{id:\"nboSignal.detail.topicIntentDate\",defaultMessage:\"Signal date {date}\"},startupWorkspaceGrowthMembersAndSeats:{id:\"nboSignal.detail.startupWorkspaceGrowthMembers",
+  "new_chunk": false
+ },
+ {
+  "text": "Detected {tools}",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "other {Engaged with a post by {author}}}\"},toolsDetected:{id:\"nboSignal.detail.toolsDetected\",defaultMessage:\"Detected {tools}\"},lastCheckedDate:{id:\"nboSignal.detail.lastCheckedDate\",defaultMessage:\"Last checked {date}\"",
+  "new_chunk": false
+ },
+ {
+  "text": "Last checked {date}",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "ed\",defaultMessage:\"Detected {tools}\"},lastCheckedDate:{id:\"nboSignal.detail.lastCheckedDate\",defaultMessage:\"Last checked {date}\"},engagedDate:{id:\"nboSignal.detail.engagedDate\",defaultMessage:\"Engaged {date}\"},joinedDa",
+  "new_chunk": false
+ },
+ {
+  "text": "Clay detected several core collaboration tools at the account. Detection isn’t proof that anyone uses them.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "Notion or a Notion leader.\"},tool_fragmentation:{id:\"pitCrewSignalGlossary.toolFragmentation\",defaultMessage:\"Clay detected several core collaboration tools at the account. Detection isn’t proof that anyone uses them.\"},",
+  "new_chunk": false
+ },
+ {
+  "text": "Clay detected several newer collaboration tools at the account. Detection isn’t proof that anyone uses them.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "anyone uses them.\"},new_tools_fragmentation:{id:\"pitCrewSignalGlossary.newToolsFragmentation\",defaultMessage:\"Clay detected several newer collaboration tools at the account. Detection isn’t proof that anyone uses them.\"}",
+  "new_chunk": false
+ },
+ {
+  "text": "People at the account are researching topics Notion can help with.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "dded members or has a large paid team.\"},topic_intent:{id:\"pitCrewSignalGlossary.topicIntent\",defaultMessage:\"People at the account are researching topics Notion can help with.\"},confluence_sharepoint_displacement:{id:\"p",
+  "new_chunk": false
+ },
+ {
+  "text": "Confluence or SharePoint was detected in the account’s tech stack.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "nfluence_sharepoint_displacement:{id:\"pitCrewSignalGlossary.confluenceSharepointDisplacement\",defaultMessage:\"Confluence or SharePoint was detected in the account’s tech stack.\"}});function r(e){return\"auto_outbound_elig",
+  "new_chunk": false
+ },
+ {
+  "text": "new_tools_fragmentation",
+  "kind": "key",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "ement\":return{primary:b(e.data,t),secondary:w(\"engagedDate\",e.data.engagedAt,t)};case\"tool_fragmentation\":case\"new_tools_fragmentation\":return{primary:t.formatMessage(r.toolsDetected,{tools:t.formatList(e.data.toolsFound",
+  "new_chunk": false
+ }
+]
