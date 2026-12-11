@@ -1,0 +1,93 @@
+[
+ {
+  "text": "The Sentry SDK was accessed before `sentryInitializeLight` was called! This should never happen.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/46549.js",
+  "ctx": "kInstance;isInitialized(){return void 0!==this.sdkInstance}get sdk(){if(void 0===this.sdkInstance)throw Error(\"The Sentry SDK was accessed before `sentryInitializeLight` was called! This should never happen.\");return thi",
+  "new_chunk": true
+ },
+ {
+  "text": "This workspace was created from a Land link and can’t be changed. To request access to a different workspace, create a new client.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "customerNotWorkspaceMember\"},marketplace_workspace_access_request_land_link_workspace_locked:{defaultMessage:\"This workspace was created from a Land link and can’t be changed. To request access to a different workspace, ",
+  "new_chunk": false
+ },
+ {
+  "text": "Your password settings changed before we could save your new password. Please try again.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "assword set.\"},password_update_conflict:{id:\"passwordSettings.passwordUpdateConflict.message\",defaultMessage:\"Your password settings changed before we could save your new password. Please try again.\"}}):null;t.d(a,{},{K:",
+  "new_chunk": false
+ },
+ {
+  "text": "Choose a valid timezone, an hour from 0 to 23, and a minute from 0 to 59 for trigger batching.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "r target.\"},trigger_batching_invalid_time:{id:\"transactionErrors.triggerBatching.invalidTime\",defaultMessage:\"Choose a valid timezone, an hour from 0 to 23, and a minute from 0 to 59 for trigger batching.\"},personal_sche",
+  "new_chunk": false
+ },
+ {
+  "text": "More properties",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/82535.js",
+  "ctx": "bel\",defaultMessage:\"More\"},ariaLabel:{id:\"pageProperties.pinnedPropertiesMorePill.ariaLabel\",defaultMessage:\"More properties\"}}),y=(0,o(752010).YK)({scrollToPreviousAriaLabel:{defaultMessage:\"Scroll to previous pinned p",
+  "new_chunk": true
+ },
+ {
+  "text": "block_limit_new_page_dialog_in_app_purchase_shown",
+  "kind": "key",
+  "file": "app.notion.com/_assets/mainApp.js",
+  "ctx": "onment:e,billingData:i,isSpaceAdmin:r,memberCount:a})}async function s(e,t){(0,n(104310).u)({event:{eventName:\"block_limit_new_page_dialog_in_app_purchase_shown\",eventProperties:{}}});let{accept:r}=await l();if(await c(e",
+  "new_chunk": false
+ },
+ {
+  "text": "block_limit_new_page_dialog_in_app_purchase_clicked",
+  "kind": "key",
+  "file": "app.notion.com/_assets/mainApp.js",
+  "ctx": "shown\",eventProperties:{}}});let{accept:r}=await l();if(await c(e),r){var i;(0,n(104310).u)({event:{eventName:\"block_limit_new_page_dialog_in_app_purchase_clicked\",eventProperties:{}}}),null==(i=e.mobileNative)||i.openUp",
+  "new_chunk": false
+ },
+ {
+  "text": "block_limit_new_page_dialog",
+  "kind": "key",
+  "file": "app.notion.com/_assets/mainApp.js",
+  "ctx": "g_in_app_purchase_clicked\",eventProperties:{}}}),null==(i=e.mobileNative)||i.openUpgradeModal({spaceId:t,from:\"block_limit_new_page_dialog\"})}}function l(){return n(647095).Gh({message:n(962299).A.formatMessage(r.overFre",
+  "new_chunk": false
+ },
+ {
+  "text": "Allow Accessibility access to add Teams speaker names to your meeting notes.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/15584.js",
+  "ctx": "onDescription:{id:\"transcription.teamsSpeakerAttribution.accessibilityPermission.description\",defaultMessage:\"Allow Accessibility access to add Teams speaker names to your meeting notes.\"}});function a(e){var i;if(null==",
+  "new_chunk": true
+ },
+ {
+  "text": "transcription.teamsChatDisclosure.accessibilityPermission.enable",
+  "kind": "key",
+  "file": "app.notion.com/_assets/15584.js",
+  "ctx": "t(740776),t(939248),t(777478)},967826(e,i,t){t(740776),t(576102);let s=(0,t(752010).YK)({enablePermission:{id:\"transcription.teamsChatDisclosure.accessibilityPermission.enable\",defaultMessage:\"Enable access\"}});function ",
+  "new_chunk": true
+ },
+ {
+  "text": "Startup trial ending soon",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "orkspace growth\"},startup_trial_ending_soon:{id:\"nboSignal.shortLabel.startupTrialEndingSoon\",defaultMessage:\"Startup trial ending soon\"},topic_intent:{id:\"nboSignal.shortLabel.topicIntent\",defaultMessage:\"Topic intent\"}",
+  "new_chunk": false
+ },
+ {
+  "text": "A Notion for Startups trial ends in the next few days and the workspace has not upgraded.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/36153.js",
+  "ctx": "rge paid team.\"},startup_trial_ending_soon:{id:\"pitCrewSignalGlossary.startupTrialEndingSoon\",defaultMessage:\"A Notion for Startups trial ends in the next few days and the workspace has not upgraded.\"},topic_intent:{id:\"",
+  "new_chunk": false
+ },
+ {
+  "text": ":(null==n?void 0:n.kind)===\"personalAgent\"?",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/42639.js",
+  "ctx": "ll==(t=t.changeAttribution)?void 0:t.source;return(null==n?void 0:n.kind)===\"mcp\"?`${r}:mcp:${n.mcpClientType}`:(null==n?void 0:n.kind)===\"personalAgent\"?`${r}:personalAgent`:r}function u(e){let{existing:t,authors:r,curr",
+  "new_chunk": true
+ }
+]
