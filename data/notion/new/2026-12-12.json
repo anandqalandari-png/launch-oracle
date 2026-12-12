@@ -1,0 +1,100 @@
+[
+ {
+  "text": "Changed cell",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "_h)(K,e=>e.SimpleTableRowColumnSelector);var q=i(440302);let $=(0,i(752010).YK)({changedCell:{defaultMessage:\"Changed cell\",id:\"simpleTableCell.changedCell\"},clearedCell:{defaultMessage:\"Cleared\",id:\"simpleTableCell.clea",
+  "new_chunk": false
+ },
+ {
+  "text": "Cleared",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "K)({changedCell:{defaultMessage:\"Changed cell\",id:\"simpleTableCell.changedCell\"},clearedCell:{defaultMessage:\"Cleared\",id:\"simpleTableCell.clearedCell\"},tableCellRoledescription:{defaultMessage:\"table cell row {row} colu",
+  "new_chunk": false
+ },
+ {
+  "text": "XLDB",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "s.skills.title\",defaultMessage:\"Skills\"},xldbTitle:{id:\"libraryPageHelpers.xldbCatalog.title\",defaultMessage:\"XLDB\"},routinesTitle:{id:\"libraryPageHelpers.routines.title\",defaultMessage:\"Routines\"}});function u(e,t){swit",
+  "new_chunk": false
+ },
+ {
+  "text": "notion:file-preview:open-link",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "ps://artifact.notionusercontent.com\":\"artifact-2.notionusercontent.com\"};function a(e){if((0,i(48697).u4)(e)&&\"notion:file-preview:open-link\"===e.type)return\"string\"==typeof e.href?e.href:void 0}function l(e){let t=(0,i(",
+  "new_chunk": false
+ },
+ {
+  "text": "Some invites couldn’t be confirmed. Check the workspace member list before retrying.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "orkspace.\"},workspace_invites_unconfirmed:{id:\"transactionErrors.workspaceInvitesUnconfirmed\",defaultMessage:\"Some invites couldn’t be confirmed. Check the workspace member list before retrying.\"},workspace_invites_pendi",
+  "new_chunk": false
+ },
+ {
+  "text": "Submitted invites are still processing. Check the workspace member list again shortly before retrying anyone missing.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": " before retrying.\"},workspace_invites_pending:{id:\"transactionErrors.workspaceInvitesPending\",defaultMessage:\"Submitted invites are still processing. Check the workspace member list again shortly before retrying anyone m",
+  "new_chunk": false
+ },
+ {
+  "text": "An organization group gives you access to this workspace. Ask an admin to remove your group access before leaving.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "g.\"},group_grants_workspace_access:{id:\"transactionErrors.groupGrantsWorkspaceAccess.message\",defaultMessage:\"An organization group gives you access to this workspace. Ask an admin to remove your group access before leav",
+  "new_chunk": false
+ },
+ {
+  "text": "Uploading to Private…",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/mainApp.js",
+  "ctx": "pported. Choose individual files instead.\"},libraryUploading:{id:\"library.fileDrop.uploading\",defaultMessage:\"Uploading to Private…\"},libraryFolderAdded:{id:\"library.fileDrop.folderAdded\",defaultMessage:\"Added to Private",
+  "new_chunk": false
+ },
+ {
+  "text": "Added to Private",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/mainApp.js",
+  "ctx": "defaultMessage:\"Uploading to Private…\"},libraryFolderAdded:{id:\"library.fileDrop.folderAdded\",defaultMessage:\"Added to Private\"},libraryViewFile:{id:\"library.fileDrop.viewFile\",defaultMessage:\"View file\"},libraryViewFold",
+  "new_chunk": false
+ },
+ {
+  "text": "View file",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/mainApp.js",
+  "ctx": "lderAdded\",defaultMessage:\"Added to Private\"},libraryViewFile:{id:\"library.fileDrop.viewFile\",defaultMessage:\"View file\"},libraryViewFolder:{id:\"library.fileDrop.viewFolder\",defaultMessage:\"View folder\"}}),i=new(n(552709",
+  "new_chunk": false
+ },
+ {
+  "text": "View folder",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/mainApp.js",
+  "ctx": "rop.viewFile\",defaultMessage:\"View file\"},libraryViewFolder:{id:\"library.fileDrop.viewFolder\",defaultMessage:\"View folder\"}}),i=new(n(552709)).O2(\"quickAddFilePage\",async()=>{let{quickAddFilePage:e}=await n.e(52787).then",
+  "new_chunk": false
+ },
+ {
+  "text": ":(null==r?void 0:r.kind)===\"personalAgent\"?",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/64071.js",
+  "ctx": "ll==(t=t.changeAttribution)?void 0:t.source;return(null==r?void 0:r.kind)===\"mcp\"?`${n}:mcp:${r.mcpClientType}`:(null==r?void 0:r.kind)===\"personalAgent\"?`${n}:personalAgent`:n}function u(e){let{existing:t,authors:n,curr",
+  "new_chunk": true
+ },
+ {
+  "text": "enable_yt_permissions",
+  "kind": "key",
+  "file": "accounts.google.com/gsi/client",
+  "ctx": "sponse_mode\",Mv);Ct(c,\"gislp\",Nv);Ct(c,\"upstream_experiment_id\",Ov);Ct(c,\"color_scheme\",Pv);Vp!==void 0&&Ct(c,\"enable_yt_permissions\",Vp?\"true\":\"false\");e=[];for(var Wp in c)Xs(Wp,c[Wp],e);return _.ql(b,e.join(\"&\"))},Et=",
+  "new_chunk": false
+ },
+ {
+  "text": "Client origin is unavailable or opaque (\"null\"). IDP iframe cannot be initialized.",
+  "kind": "copy",
+  "file": "accounts.google.com/gsi/client",
+  "ctx": "c.N)!=null&&e.isConnected||!document.body||c.init();return c}a=new Cu(b,a);a.init(); Bu.set(d,a);return a}_.H('Client origin is unavailable or opaque (\"null\"). IDP iframe cannot be initialized.',\"MESSAGE_CLIENT\")},Eu=fun",
+  "new_chunk": false
+ }
+]

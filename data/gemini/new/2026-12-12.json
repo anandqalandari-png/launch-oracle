@@ -1,0 +1,1178 @@
+[
+ {
+  "text": ",title:(ob=c==null?void 0:c.getName())!=null?ob:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": ",pb,ub,Eb,Zb,Rb,fc,ec,Nb,bc,Qc,hd,Rc,jd,Vd;return Object.assign({},{id:(eb=a==null?void 0:_.m(a,1))!=null?eb:\"\",title:(ob=c==null?void 0:c.getName())!=null?ob:\"\",instruction:(pb=b==null?void 0:_.m(b,1))!=null?pb:\"\",descr",
+  "new_chunk": true
+ },
+ {
+  "text": ",description:(Rb=c==null?void 0:c.ue())!=null?Rb:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "l?ub:\"\",title:(Eb= c==null?void 0:c.getName())!=null?Eb:\"\",instruction:(Zb=b==null?void 0:_.m(b,1))!=null?Zb:\"\",description:(Rb=c==null?void 0:c.ue())!=null?Rb:\"\",nF:(fc=c==null?void 0:_.og(c,4).map(oe=>oe))!=null?fc:[],",
+  "new_chunk": true
+ },
+ {
+  "text": ",value:(Vc=(ec=Rb.getValue)==null?void 0:ec.call(Rb))!=null?Vc:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "Zd,ee,oe,zc,Tc,Vc,Mc;return Object.assign({},{label:(Tc=(fc=Rb.getLabel)==null?void 0:fc.call(Rb))!= null?Tc:\"\",value:(Vc=(ec=Rb.getValue)==null?void 0:ec.call(Rb))!=null?Vc:\"\",h1c:(Mc=(Nb=Rb.oa)==null?void 0:Nb.call(Rb)",
+  "new_chunk": true
+ },
+ {
+  "text": ",value:($c=(Rc=Eb.getValue)==null?void 0:Rc.call(Eb))!=null?$c:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": ",Tc,Vc,Mc,kd,vd,$c,Sc;return Object.assign({},{label:(vd=(hd=Eb.getLabel)==null?void 0:hd.call(Eb))!=null?vd:\"\",value:($c=(Rc=Eb.getValue)==null?void 0:Rc.call(Eb))!=null?$c:\"\"},Nb&&{description:Nb},Rb?{N9:{pQ:(Sc=(jd=Rb",
+  "new_chunk": true
+ },
+ {
+  "text": ",text:(M=c==null?void 0:c.getText())!=null?M:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "e 32:c=_.tg(a,_.oMd,32,_.rA);let I,M;return{artifactType:13,businessName:(I= c==null?void 0:c.RTa())!=null?I:\"\",text:(M=c==null?void 0:c.getText())!=null?M:\"\"};case 31:b=b.draftId;a=_.tg(a,_.D6d,31,_.rA);let S;return Obj",
+  "new_chunk": true
+ },
+ {
+  "text": ",metadata:(M=c==null?void 0:c.getMetadata())!=null?M:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "?C:0),initializationData:{vMf:(E=c==null?void 0:_.m(c,1))!=null?E:\"\",Sad:(I=c==null?void 0:_.m(c,2))!=null?I:\"\",metadata:(M=c==null?void 0:c.getMetadata())!=null?M:\"\",BEe:(S=c==null?void 0:_.m(c,4))!=null?S:\"\",locale:(V=",
+  "new_chunk": true
+ },
+ {
+  "text": "in a?a.KO:a.title)!=null?e:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "){if(!a)return!1;var b,c,d=(c=(b=a.artifactId)==null?void 0:b.toLowerCase())!=null?c:\"\",e;b=((e=\"artifactTitle\"in a?a.KO:a.title)!=null?e:\"\").toLowerCase();return\"sparkArtifactType\"in a&&a.Ok===6||d.includes(\"personal_sn",
+  "new_chunk": true
+ },
+ {
+  "text": ",draftId:(pb=fb==null?void 0:fb.id)!=null?pb:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "pb;ba={responseId:(ob=fb==null?void 0:fb.id)!=null?ob:\"\",pR:_.gg(b,15),zf:{conversationId:S,turnId:M!=null?M:\"\",draftId:(pb=fb==null?void 0:fb.id)!=null?pb:\"\"}}; pb=_.L1d(b);ob=d.fe===26;w=a.xd||w?u:void 0;var ub;(u=!!(u",
+  "new_chunk": true
+ },
+ {
+  "text": "Failed to get GE_OPTIONAL_RETURNED_KEY from session storage",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": ".window)==null?void 0:b.sessionStorage.getItem(\"ge_optional_returned\"))===\"true\"}catch(b){return a.logger.log(\"Failed to get GE_OPTIONAL_RETURNED_KEY from session storage\"),!1}};Kjj=function(a){try{let b;(b=a.window)==nu",
+  "new_chunk": true
+ },
+ {
+  "text": "Failed to clear GE_OPTIONAL_RETURNED_KEY from session storage",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "on(a){try{let b;(b=a.window)==null||b.sessionStorage.removeItem(\"ge_optional_returned\")}catch(b){a.logger.log(\"Failed to clear GE_OPTIONAL_RETURNED_KEY from session storage\")}}; _.Ljj=function(a){a.Ca&&a.qd&&!a.isEmbedde",
+  "new_chunk": true
+ },
+ {
+  "text": "Failed to set GE_OPTIONAL_RETURNED_KEY in session storage",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "){try{let b;(b=a.window)==null||b.sessionStorage.setItem(\"ge_optional_returned\",\"true\")}catch(b){a.logger.log(\"Failed to set GE_OPTIONAL_RETURNED_KEY in session storage\")}}; _.R0=class{constructor(){this.Ka=_.r(_.Ox);thi",
+  "new_chunk": true
+ },
+ {
+  "text": "New ways to put Gemini to work for you",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "case \"AI_TRANSPARENCY_NOTICE\":w=\"Meet Gemini, Google's AI for everyone\";break a;case \"GE_OPTIONAL_REDIRECT\":w=\"New ways to put Gemini to work for you\";break a;default:w=\"Gemini Feature Information\"}w= c.call(u,{},b,t,{da",
+  "new_chunk": true
+ },
+ {
+  "text": ",disabled:this.RJa().xn,selected:!1,fH:this.RJa().tooltip||void 0,veId:194114,kind:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "null?void 0:a.N3)});this.od=_.X(()=>({id:_.YQ.SXb,label:\"Photos\",ariaLabel:\"Open mobile gallery\",Wm:\"add_image\",disabled:this.RJa().xn,selected:!1,fH:this.RJa().tooltip||void 0,veId:194114,kind:\"menu-item\"}));this.c8=_.X",
+  "new_chunk": true
+ },
+ {
+  "text": ",disabled:this.Ba().xn,selected:!1,fH:this.Ba().tooltip||void 0,veId:241113,kind:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "r a;return _.IS((a=this.Fv())==null?void 0:a.dfa)});this.Lc=_.X(()=>({id:_.YQ.tzb,label:\"Import code\",Wm:\"code\",disabled:this.Ba().xn,selected:!1,fH:this.Ba().tooltip||void 0,veId:241113,kind:\"menu-item\"})); this.k6=_.X(",
+  "new_chunk": true
+ },
+ {
+  "text": ",Fg:a.displayText,category:b,icon:c,Mbi:a.dCe,type:d,BAh:(h=(f=a.yqf)==null?void 0:_.m(f,1))!=null?h:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "DASHER\": a.dib.includes(8)?\"LICENSED_EDU\":a.dib.includes(9)?\"UNLICENSED_EDU\":\"\");var f,g,h,k;b={prompt:a.C0||\"\",Fg:a.displayText,category:b,icon:c,Mbi:a.dCe,type:d,BAh:(h=(f=a.yqf)==null?void 0:_.m(f,1))!=null?h:\"\",N0g:(",
+  "new_chunk": true
+ },
+ {
+  "text": ":(qa=M==null?void 0:M.title)!=null?qa:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "return((ob=_.GB(eb))!=null?ob:eb)===((pb=_.GB(ca))!=null?pb:ca)}):S.turns;S=!!ca&&ha.length=== 0;var qa,ya=S?\"\":(qa=M==null?void 0:M.title)!=null?qa:\"\";M=_.Yff(ha);var Da=t&&t.turnId?M.filter(eb=>eb.response.turnId===t.t",
+  "new_chunk": true
+ },
+ {
+  "text": "Manage history (opens in a new window)",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "\"Manage\":\"Manage activity\",a.isEmbedded?\"\":\"Dismiss\",188406,!1,void 0,void 0,void 0,void 0,a.isEmbedded&&a.wx?\"Manage history (opens in a new window)\":\"Manage activity (opens in a new window)\").Yj().pipe(_.oB(a.Ka)).subs",
+  "new_chunk": true
+ },
+ {
+  "text": "Agent isn’t available for your account",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "ceof _.TF||c instanceof _.SF&&c.code!==0),_.nu(1)).subscribe(c=>{(c instanceof _.RF||c instanceof _.UF)&&b.Md(\"Agent isn\\u2019t available for your account\",\"\",_.yF)})};p6s=function(a){a=Object.assign({},a);delete a.redir",
+  "new_chunk": true
+ },
+ {
+  "text": "Gemini Remix ’26",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=_b/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=vLefie",
+  "ctx": "ll\",Sf:[()=>_.r(_.yA).Ha(_.tZc)&&_.r(_.$x).startsWith(\"en\")],oi:()=>(0,_.Bc)(\"GjsGfc\").then(()=> _.X$e),title:\"Gemini Remix \\u201926\",data:_.E4s},{path:\"remix\",Nf:\"full\",component:R$,Bj:[()=>_.r(_.aG).zg([\"app\"])]},_.O$(",
+  "new_chunk": true
+ },
+ {
+  "text": ",description:b.description,logoUrl:(g=(d=b.A9)==null?void 0:d.gUa)!=null?g:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=EkDMQc,Z8wCif,_b,vLefie/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=UE0P2d",
+  "ctx": "ol(\"\", {Hl:!0}))});var d,e,f,g,h,k,t;this.uL.setValue({id:b.id,title:b.title,readableUrlId:(f=b.j2c)!=null?f:\"\",description:b.description,logoUrl:(g=(d=b.A9)==null?void 0:d.gUa)!=null?g:\"\",instruction:(h=b.instruction)!=",
+  "new_chunk": true
+ },
+ {
+  "text": ",zeroStatePrompts:[...b.nF],defaultFeatureMode:(k=b.X9)!=null?k:null,brandName:(t=(e=b.Bha)==null?void 0:e.S3a)!=null?t:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=EkDMQc,Z8wCif,_b,vLefie/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=UE0P2d",
+  "ctx": "ption:b.description,logoUrl:(g=(d=b.A9)==null?void 0:d.gUa)!=null?g:\"\",instruction:(h=b.instruction)!=null?h:\"\",zeroStatePrompts:[...b.nF],defaultFeatureMode:(k=b.X9)!=null?k:null,brandName:(t=(e=b.Bha)==null?void 0:e.S3",
+  "new_chunk": true
+ },
+ {
+  "text": ",content:(f=(c=b.zSa)==null?void 0:c.description)!=null?f:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=EkDMQc,UE0P2d,Z8wCif,_b,vLefie/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=HwBxOc",
+  "ctx": "a.next(a.text), !0;default:return!1}}Uj(a){if(a.type===\"showTooltip\"){var b=a.tooltip,c;let e,f;var d={title:\"\",content:(f=(c=b.zSa)==null?void 0:c.description)!=null?f:\"\",aAa:(e=b.ri)==null?void 0:e.veId};b=this.Ob.oa.g",
+  "new_chunk": true
+ },
+ {
+  "text": "experiment_ids",
+  "kind": "key",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=EkDMQc,HwBxOc,SJ81r,UE0P2d,Z8wCif,_b,vLefie/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=OpU7Tc",
+  "ctx": ".OBd.pipe(_.nu(Number.MAX_SAFE_INTEGER)).subscribe({next:Rb=>{Ka.closed||(Rb=CYb(Rb),Rb.length>0&&kw(Ka,{type:\"experiment_ids\",experimentIds:Rb}))},error:()=>{}}));qa=u(_.fMb);var ob=u(_.eMb),pb,ub,Eb,Zb=Da.uFc({K_c:()=>",
+  "new_chunk": true
+ },
+ {
+  "text": "Failed to load ConversationSummaryService for Punctual update",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=AdpaDf,DTcCS,DtRio,EkDMQc,HwBxOc,KqWfBc,MGIlxc,OpU7Tc,SJ81r,UE0P2d,VE9xFe,Z8wCif,_b,aEAvwc,eK0zfd,mwljBd,sJ1ASb,tWlZ7,vLefie/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=BenWQc",
+  "ctx": ".NGb)return\"RESULT_SUCCESS\";a.Hb.pipe(_.nu(1),_.oB(a.Ka)).subscribe({next:g=>{g.Ca(d)},error:g=>{a.logger.log(\"Failed to load ConversationSummaryService for Punctual update\",g)}});return\"RESULT_SUCCESS\";default:return a.",
+  "new_chunk": true
+ },
+ {
+  "text": "&&((t=(k=d.get(e))==null?void 0:k.primaryButton.url)!=null?t:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=ABELSd,AdpaDf,BenWQc,Bincme,DTcCS,DtRio,EkDMQc,HbEaCf,HwBxOc,KqWfBc,LVUOyb,MGIlxc,No94jc,OpU7Tc,QuxHpf,SJ81r,UE0P2d,VE9xFe,Z1MNA,Z8wCif,_b,aEAvwc,awWKFf,eK0zfd,fSXoCf,mwljBd,o2mxrc,sJ1ASb,tWlZ7,v9r4Te,vLefie,zSgmx/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=TRJwtb",
+  "ctx": "ter(e=>{var f,g,h;e=(h=(f=e.eca)==null?void 0:(g=f.Seb)==null?void 0:g.trim())!=null?h:\"\";var k,t;return e!==\"\"&&((t=(k=d.get(e))==null?void 0:k.primaryButton.url)!=null?t:\"\")!==\"\"})),_.ou((c,d)=>JSON.stringify(c)===JSON",
+  "new_chunk": true
+ },
+ {
+  "text": ",status:1,pinned:!1,iNb:void 0,Qfc:new Date,kYa:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=ABELSd,AdpaDf,BenWQc,Bincme,DTcCS,DtRio,EkDMQc,HbEaCf,HwBxOc,KqWfBc,LVUOyb,MGIlxc,No94jc,OpU7Tc,QuxHpf,SJ81r,TRJwtb,UE0P2d,VE9xFe,VSiC6e,Z1MNA,Z8wCif,_b,aEAvwc,awWKFf,eK0zfd,fSXoCf,mwljBd,o2mxrc,sJ1ASb,tWlZ7,v9r4Te,vLefie,xrScke,zSgmx/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=GzXWE",
+  "ctx": "e.dispatch((0,_.qqg)({pageSize:11,filter:a}))}PAc(){var a={conversationId:\"__placeholder_goal__\",description:\"\",status:1,pinned:!1,iNb:void 0,Qfc:new Date,kYa:\"Initializing task\\u2026\",eM:\"\"};this.store.dispatch((0,_.wqg",
+  "new_chunk": true
+ },
+ {
+  "text": ",containerId:_.m(a,2)||void 0,displayName:(t=a.Oh())!=null?t:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=ABELSd,AdpaDf,BenWQc,Bincme,DTcCS,DtRio,EkDMQc,GzXWE,HbEaCf,HwBxOc,ItLZxc,KqWfBc,LVUOyb,MGIlxc,No94jc,OpU7Tc,PdaDwd,QuxHpf,SJ81r,TMsYl,TRJwtb,UE0P2d,VE9xFe,VSiC6e,Z1MNA,Z8wCif,_b,aEAvwc,awWKFf,eK0zfd,fSXoCf,h4lope,k9O9ef,mwljBd,o2mxrc,sJ1ASb,tWlZ7,v9r4Te,vLefie,xrScke,xy0Mif,zSgmx/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=mqe9lc",
+  "ctx": "ull?f:[],h;f=((h=_.Vf(a,_.Nz,8))!=null?h:[]).map(u=>R3h(u));var k,t;return{collectionId:(k=_.m(a,1))!=null?k:\"\",containerId:_.m(a,2)||void 0,displayName:(t=a.Oh())!=null?t:\"\",handle:_.m(a,4)||void 0,Vp:_.m(a,13)?_.m(a,13",
+  "new_chunk": true
+ },
+ {
+  "text": ",priority:b.ztb>=1E3?\"P0\":\"P1\",iGb:\"Quick Win\",category:\"CACHE_ORDERING\",A$c:[b.NHc,b.Fzh],title:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=ABELSd,AdpaDf,BIsfnb,BenWQc,Bincme,BtUEvd,CsakMb,DTcCS,DtRio,EkDMQc,GzXWE,HbEaCf,HwBxOc,ItLZxc,KqWfBc,LVUOyb,MGIlxc,No94jc,OpU7Tc,PdaDwd,QuxHpf,SJ81r,TK6Kl,TMsYl,TRJwtb,UE0P2d,VE9xFe,VSiC6e,Z1MNA,Z8wCif,_b,aEAvwc,aUupj,awWKFf,eK0zfd,f8N0N,fSXoCf,h4lope,jCFZSc,k9O9ef,mqe9lc,mwljBd,n2sUFb,o2mxrc,o2nH0b,ponblb,qxlpjc,sJ1ASb,tWlZ7,v9r4Te,vLefie,vZ5Kfd,xmtx9e,xrScke,xy0Mif,y3kiEd,zSgmx/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=bNyBZd",
+  "ctx": "y[1]}>\\n${y[2]}`,c-20,c+y[0].length+25)}}return b},aen=function(a){return[...a.Mhb.map(b=>({id:`action-${b.id}`,priority:b.ztb>=1E3?\"P0\":\"P1\",iGb:\"Quick Win\",category:\"CACHE_ORDERING\",A$c:[b.NHc,b.Fzh],title:`Move dynami",
+  "new_chunk": true
+ },
+ {
+  "text": ",priority:b.severity===\"HIGH\"?\"P0\":\"P1\",iGb:\"Quick Win\",category:\"CONFLICT\",\nA$c:[b.Bsa,b.Csa],title:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=ABELSd,AdpaDf,BIsfnb,BenWQc,Bincme,BtUEvd,CsakMb,DTcCS,DtRio,EkDMQc,GzXWE,HbEaCf,HwBxOc,ItLZxc,KqWfBc,LVUOyb,MGIlxc,No94jc,OpU7Tc,PdaDwd,QuxHpf,SJ81r,TK6Kl,TMsYl,TRJwtb,UE0P2d,VE9xFe,VSiC6e,Z1MNA,Z8wCif,_b,aEAvwc,aUupj,awWKFf,eK0zfd,f8N0N,fSXoCf,h4lope,jCFZSc,k9O9ef,mqe9lc,mwljBd,n2sUFb,o2mxrc,o2nH0b,ponblb,qxlpjc,sJ1ASb,tWlZ7,v9r4Te,vLefie,vZ5Kfd,xmtx9e,xrScke,xy0Mif,y3kiEd,zSgmx/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=bNyBZd",
+  "ctx": "on:b.VY,VGb:b.ztb,PRb:b.ztb*1.5+300,owner:\"ALS Runtime & Context Team\"})),...a.Mib.map(b=>({id:`action-${b.id}`,priority:b.severity===\"HIGH\"?\"P0\":\"P1\",iGb:\"Quick Win\",category:\"CONFLICT\", A$c:[b.Bsa,b.Csa],title:`Resolve",
+  "new_chunk": true
+ },
+ {
+  "text": ",priority:b.severity===\"CRITICAL\"?\"P0\":b.severity===\"HIGH\"?\"P1\":\"P2\",iGb:b.severity===\"CRITICAL\"||b.severity===\"HIGH\"&&!b.FPd?\"Major Overhaul\":\"Quick Win\",category:\"BLOAT\",A$c:[b.Chb],title:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=ABELSd,AdpaDf,BIsfnb,BenWQc,Bincme,BtUEvd,CsakMb,DTcCS,DtRio,EkDMQc,GzXWE,HbEaCf,HwBxOc,ItLZxc,KqWfBc,LVUOyb,MGIlxc,No94jc,OpU7Tc,PdaDwd,QuxHpf,SJ81r,TK6Kl,TMsYl,TRJwtb,UE0P2d,VE9xFe,VSiC6e,Z1MNA,Z8wCif,_b,aEAvwc,aUupj,awWKFf,eK0zfd,f8N0N,fSXoCf,h4lope,jCFZSc,k9O9ef,mqe9lc,mwljBd,n2sUFb,o2mxrc,o2nH0b,ponblb,qxlpjc,sJ1ASb,tWlZ7,v9r4Te,vLefie,vZ5Kfd,xmtx9e,xrScke,xy0Mif,y3kiEd,zSgmx/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=bNyBZd",
+  "ctx": "b:60,PRb:b.severity===\"HIGH\"?950:550,owner:\"Gemini SI Governance Team\"})),...a.Zkb.map(b=>({id:`action-${b.id}`,priority:b.severity===\"CRITICAL\"?\"P0\":b.severity===\"HIGH\"?\"P1\":\"P2\",iGb:b.severity===\"CRITICAL\"||b.severity=",
+  "new_chunk": true
+ },
+ {
+  "text": ",priority:b.severity===\"HIGH\"?\"P1\":b.severity===\"MEDIUM\"?\"P2\":\"P3\",iGb:\"Quick Win\",category:\"REDUNDANCY\",A$c:[b.Bsa,b.Csa],title:b.HPb===\"CROSS_SILO_CAPABILITY\"?",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=ABELSd,AdpaDf,BIsfnb,BenWQc,Bincme,BtUEvd,CsakMb,DTcCS,DtRio,EkDMQc,GzXWE,HbEaCf,HwBxOc,ItLZxc,KqWfBc,LVUOyb,MGIlxc,No94jc,OpU7Tc,PdaDwd,QuxHpf,SJ81r,TK6Kl,TMsYl,TRJwtb,UE0P2d,VE9xFe,VSiC6e,Z1MNA,Z8wCif,_b,aEAvwc,aUupj,awWKFf,eK0zfd,f8N0N,fSXoCf,h4lope,jCFZSc,k9O9ef,mqe9lc,mwljBd,n2sUFb,o2mxrc,o2nH0b,ponblb,qxlpjc,sJ1ASb,tWlZ7,v9r4Te,vLefie,vZ5Kfd,xmtx9e,xrScke,xy0Mif,y3kiEd,zSgmx/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=bNyBZd",
+  "ctx": "ns} tok)`,action:b.VY,VGb:b.t7b,PRb:b.t7b* (b.FPd?1.2:1),owner:b.owner})),...a.usb.map(b=>({id:`action-${b.id}`,priority:b.severity===\"HIGH\"?\"P1\":b.severity===\"MEDIUM\"?\"P2\":\"P3\",iGb:\"Quick Win\",category:\"REDUNDANCY\",A$c:",
+  "new_chunk": true
+ },
+ {
+  "text": ",priority:c?\"P1\":\"P2\",iGb:\"Quick Win\",category:\"TYPO\",A$c:[b.Chb],title:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=ABELSd,AdpaDf,BIsfnb,BenWQc,Bincme,BtUEvd,CsakMb,DTcCS,DtRio,EkDMQc,GzXWE,HbEaCf,HwBxOc,ItLZxc,KqWfBc,LVUOyb,MGIlxc,No94jc,OpU7Tc,PdaDwd,QuxHpf,SJ81r,TK6Kl,TMsYl,TRJwtb,UE0P2d,VE9xFe,VSiC6e,Z1MNA,Z8wCif,_b,aEAvwc,aUupj,awWKFf,eK0zfd,f8N0N,fSXoCf,h4lope,jCFZSc,k9O9ef,mqe9lc,mwljBd,n2sUFb,o2mxrc,o2nH0b,ponblb,qxlpjc,sJ1ASb,tWlZ7,v9r4Te,vLefie,vZ5Kfd,xmtx9e,xrScke,xy0Mif,y3kiEd,zSgmx/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=bNyBZd",
+  "ctx": "= \"UNBALANCED_XML_TAG\"||b.xtc===\"UNBALANCED_PARENTHESES\",d=b.hEd.replace(/\\s+/g,\" \");return{id:`action-${b.id}`,priority:c?\"P1\":\"P2\",iGb:\"Quick Win\",category:\"TYPO\",A$c:[b.Chb],title:`Fix ${Zdn[b.xtc]} '${d}' in '${b.Chb",
+  "new_chunk": true
+ },
+ {
+  "text": ",nexusLink:(e=(b=this.Bv())==null?void 0:b.zXa)!=null?e:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=ABELSd,AdpaDf,BIsfnb,BenWQc,Bincme,BtUEvd,CsakMb,DTcCS,DtRio,EkDMQc,GzXWE,HbEaCf,HwBxOc,ItLZxc,KqWfBc,LVUOyb,MGIlxc,No94jc,OpU7Tc,PdaDwd,QuxHpf,SJ81r,TK6Kl,TMsYl,TRJwtb,UE0P2d,VE9xFe,VSiC6e,Z1MNA,Z8wCif,_b,aEAvwc,aUupj,awWKFf,eK0zfd,f8N0N,fSXoCf,h4lope,jCFZSc,k9O9ef,mqe9lc,mwljBd,n2sUFb,o2mxrc,o2nH0b,ponblb,qxlpjc,sJ1ASb,tWlZ7,v9r4Te,vLefie,vZ5Kfd,xmtx9e,xrScke,xy0Mif,y3kiEd,zSgmx/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=bNyBZd",
+  "ctx": ".isMobile=_.Jy(null)}nHb(){var a,b,c,d,e,f={sherlogLink:(d=(a=this.Bv())==null?void 0:a.sherlogLink)!=null?d:\"\",nexusLink:(e=(b=this.Bv())==null?void 0:b.zXa)!=null?e:\"\",nexusTraceId:(c=this.Bv())==null?void 0:c.nexusTra",
+  "new_chunk": true
+ },
+ {
+  "text": ",action:(eb=V==null?void 0:V.action)!=null?eb:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=ABELSd,AdpaDf,BIsfnb,BenWQc,Bincme,BtUEvd,CsakMb,DTcCS,DtRio,EkDMQc,GzXWE,HbEaCf,HwBxOc,ItLZxc,KqWfBc,LVUOyb,MGIlxc,No94jc,OpU7Tc,PdaDwd,QuxHpf,SJ81r,TK6Kl,TMsYl,TRJwtb,UE0P2d,VE9xFe,VSiC6e,Z1MNA,Z8wCif,_b,aEAvwc,aUupj,awWKFf,eK0zfd,f8N0N,fSXoCf,h4lope,jCFZSc,k9O9ef,mqe9lc,mwljBd,n2sUFb,o2mxrc,o2nH0b,ponblb,qxlpjc,sJ1ASb,tWlZ7,v9r4Te,vLefie,vZ5Kfd,xmtx9e,xrScke,xy0Mif,y3kiEd,zSgmx/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=bNyBZd",
+  "ctx": "is.turn())==null?void 0:Ka.Knc);var fb,eb;return{title:ca,condition:(fb=V==null?void 0:V.condition)!=null?fb:\"\",action:(eb=V==null?void 0:V.action)!=null?eb:\"\",Qn:Y,badge:Da}}}}});this.mb=_.rB(this.Dh);this.k8c=_.Jy(!0);",
+  "new_chunk": true
+ },
+ {
+  "text": ",ek:(k=b==null?void 0:(e=b.response)==null?void 0:e.turnId)!=null?k:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=ABELSd,AdpaDf,BenWQc,Bincme,DTcCS,DtRio,EkDMQc,GzXWE,HbEaCf,HwBxOc,ItLZxc,KqWfBc,LVUOyb,MGIlxc,No94jc,OpU7Tc,PdaDwd,QuxHpf,SJ81r,TMsYl,TRJwtb,UE0P2d,VE9xFe,VSiC6e,Z1MNA,Z8wCif,_b,aEAvwc,awWKFf,eK0zfd,fSXoCf,k9O9ef,mwljBd,o2mxrc,sJ1ASb,tWlZ7,v9r4Te,vLefie,xrScke,xy0Mif,zSgmx/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=h4lope",
+  "ctx": ">{var d,e,f,g,h,k,t,u={conversationId:(h=b==null?void 0:(d=b.request)==null?void 0:d.conversationId)!=null?h:\"\",ek:(k=b==null?void 0:(e=b.response)==null?void 0:e.turnId)!=null?k:\"\",parentResponseId:(t=b==null?void 0:(f=",
+  "new_chunk": true
+ },
+ {
+  "text": "Let Gemini shop and buy for you",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=ABELSd,AdpaDf,BenWQc,Bincme,DTcCS,DtRio,EkDMQc,GzXWE,HbEaCf,HwBxOc,ItLZxc,KqWfBc,LVUOyb,MGIlxc,No94jc,OpU7Tc,PdaDwd,QuxHpf,SJ81r,TMsYl,TRJwtb,UE0P2d,VE9xFe,VSiC6e,Z1MNA,Z8wCif,_b,aEAvwc,awWKFf,eK0zfd,fSXoCf,k9O9ef,mwljBd,o2mxrc,sJ1ASb,tWlZ7,v9r4Te,vLefie,xrScke,xy0Mif,zSgmx/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=h4lope",
+  "ctx": "is.Qhd=\"Authorization\";this.ub=\"Set up purchase\";this.mb=\"Estimated total\"; this.cig=\"Google Wallet\";this.aig=\"Let Gemini shop and buy for you\";this.Yhg=\"Continue\";this.Zhg=\"Not now\";this.TYg={type:_.oA.Qs,url:\"https://w",
+  "new_chunk": true
+ },
+ {
+  "text": ",draftId:(k=e==null?void 0:e.id)!=null?k:",
+  "kind": "copy",
+  "file": "gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.Zk8yhfJhkuc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.z2BivdLCAsA.L.B1.O/am=SL4RgD72AbDO_-G--2VkUAEFKBYwLwRBLgIAAAAAhA/d=1/exm=ABELSd,AdpaDf,BenWQc,Bincme,DTcCS,DtRio,EkDMQc,GzXWE,HbEaCf,HwBxOc,ItLZxc,KqWfBc,LVUOyb,MGIlxc,No94jc,OpU7Tc,PdaDwd,QuxHpf,SJ81r,TMsYl,TRJwtb,UE0P2d,VE9xFe,VSiC6e,Z1MNA,Z8wCif,_b,aEAvwc,awWKFf,eK0zfd,fSXoCf,k9O9ef,mwljBd,o2mxrc,sJ1ASb,tWlZ7,v9r4Te,vLefie,xrScke,xy0Mif,zSgmx/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMq4WWhEnIjT1n41YiPTPUnOrlQAxw/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=h4lope",
+  "ctx": ":d.request.conversationId)!=null?g:\"\",turnId:(h=d==null?void 0:(f=d.response)==null?void 0:f.turnId)!=null?h:\"\",draftId:(k=e==null?void 0:e.id)!=null?k:\"\"},u;_.BZ(this.oa,t,a,b,c,void 0,void 0,void 0,{Wk:\"\",contentId:(u=",
+  "new_chunk": true
+ },
+ {
+  "text": ",icon:N(e.icon),isPinned:e.isPinned,label:e.title,pinnedLabel:e.isPinned?da():void 0,reserveActionsSlot:!0,rowDataTestId:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/sidenav.js",
+  "ctx": "ct/${encodeURIComponent(e.projectId)}`,n=i===t||i.startsWith(`${t}/`);return(0,Q.jsx)(J.Item,{active:n,as:`div`,icon:N(e.icon),isPinned:e.isPinned,label:e.title,pinnedLabel:e.isPinned?da():void 0,reserveActionsSlot:!0,ro",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,h=n?kg.fullWidthButton:kg.signInButton,g=n?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/sidenav.js",
+  "ctx": "ve:325777})}),t[5]=f,t[6]=e),e}let p;t[7]===n?p=t[8]:(p=n?{horizontal:`s`}:void 0,t[7]=n,t[8]=p);let m=n?`100%`:void 0,h=n?kg.fullWidthButton:kg.signInButton,g=n?`accent`:`tonal`,_;t[9]!==f||t[10]!==h||t[11]!==g?(_=(0,Q.",
+  "new_chunk": false
+ },
+ {
+  "text": ",sx:kg.fullWidthButton,target:d?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/sidenav.js",
+  "ctx": "-test-id\":`mavatar-get-app-button`,href:p,icon:`download`,onClick:_,rel:d?void 0:`noopener noreferrer`,size:`s`,sx:kg.fullWidthButton,target:d?void 0:`_blank`,variant:`tonal`,ve:v,children:h}),t[10]=p,t[11]=_,t[12]=y):y=",
+  "new_chunk": false
+ },
+ {
+  "text": "in t?t.hideLogo??!1:e.hideLogo??!1,isCompactPanel:S,isLeadingBack:T,isShellMobile:_,label:e.label??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "`leading-menu`?null:e.renderBrand?e.renderBrand(t=>(0,Z.jsx)(Ae,{anchorRef:n,collapsed:m,hideLogo:t&&`hideLogo`in t?t.hideLogo??!1:e.hideLogo??!1,isCompactPanel:S,isLeadingBack:T,isShellMobile:_,label:e.label??`Gemini`,l",
+  "new_chunk": false
+ },
+ {
+  "text": ",src:j,sx:C?[$.coverArtwork,U&&$.coverArtworkZoomed]:void 0,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/LibraryOverviewSurface.js",
+  "ctx": "Q.jsx)(ve,{alt:q||n._({id:`rnw7vv`}),height:`full`,inset:0,loading:`lazy`,objectFit:`cover`,position:`absolute`,src:j,sx:C?[$.coverArtwork,U&&$.coverArtworkZoomed]:void 0,width:`full`})}),L?(0,Q.jsx)(_,{\"aria-hidden\":`tr",
+  "new_chunk": false
+ },
+ {
+  "text": ",minHeight:Be?void 0:48,padding:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/WorldsPageSurface.js",
+  "ctx": ":`true`,as:`span`,sx:qn.mutedText,variant:`body-small`,children:mt}):null,(0,Q.jsx)(_,{as:`child`,margin:`none`,minHeight:Be?void 0:48,padding:`none`,sx:qn.promptInput,children:(0,Q.jsx)(w,{as:`child`,variant:`body-large",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,sx:e.mono?mr.valueMonoText:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/netDoctorHost.js",
+  "ctx": "0,$.jsxs)(v,{muted:!0,variant:`body-small`,children:[e.label,`:`]}),(0,$.jsx)(v,{overflowWrap:e.mono?`anywhere`:void 0,sx:e.mono?mr.valueMonoText:void 0,variant:`body-small`,children:e.value})]},e.key)}function fr(e){ret",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,P=s?Ji.interactiveCard:Ji.passthroughCard,F=m?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/netDoctorHost.js",
+  "ctx": "e`||D>0),j=A||E!==null||s,M;t[11]===s?M=t[12]:(M=s?n._({id:`rFe9ig`}):void 0,t[11]=s,t[12]=M);let ee=s?`region`:void 0,P=s?Ji.interactiveCard:Ji.passthroughCard,F=m?`surface-container-high`:`surface-bright`,I;t[13]===Sym",
+  "new_chunk": false
+ },
+ {
+  "text": ",id:c,ref:i,tabIndex:i?-1:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "nd`,width:`full`,children:[S?(0,x.jsx)(g,{children:(0,x.jsx)(a,{as:`child`,grow:1,children:(0,x.jsx)(s,{as:`h2`,id:c,ref:i,tabIndex:i?-1:void 0,variant:`headline-small`,children:r})})}):null,l?(0,x.jsx)(f,{\"aria-label\":v",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,s=a?.optimizationStrategy&&Ht.has(a.optimizationStrategy)?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "a=t?.pageContextOptimizationMetadata,o=a?.classifierLabel&&Vt.has(a.classifierLabel)?`PCO_${a.classifierLabel}`:void 0,s=a?.optimizationStrategy&&Ht.has(a.optimizationStrategy)?`PCO_${a.optimizationStrategy}`:void 0,c=a?",
+  "new_chunk": false
+ },
+ {
+  "text": "in e&&km(e.thumbnailDataUrl)?e.thumbnailDataUrl:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "Name`in e&&typeof e.appName==`string`?e.appName.trim():``;if(t===void 0||!n&&!r)return;let i=`thumbnailDataUrl`in e&&km(e.thumbnailDataUrl)?e.thumbnailDataUrl:``,a=`appIconDataUrl`in e&&km(e.appIconDataUrl)?e.appIconData",
+  "new_chunk": false
+ },
+ {
+  "text": ",maxWidth:O?600:void 0,overflow:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/YoutubeNodeView.js",
+  "ctx": ",borderRadius:`xl`,\"data-testid\":O?`youtube-single-card`:`youtube-list-item`,direction:i?`row`:`column`,gap:`m`,maxWidth:O?600:void 0,overflow:`hidden`,padding:O?`m`:`s`,ve:270365,width:O?`full`:void 0,children:[n&&t?(0,",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,Ns=!A,Ps=A?_o:a.initialHeightPx,Fs=nr?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/MiniAppContent.js",
+  "ctx": ":`auto`}:void 0,t[489]=A,t[490]=Os);let ks=A?vo:void 0,As=H||A?`hidden`:void 0,js=yo&&!H?void 0:`full`,Ms=nr?``:void 0,Ns=!A,Ps=A?_o:a.initialHeightPx,Fs=nr?`allow-pointer-lock allow-forms allow-same-origin`:void 0,Is=er",
+  "new_chunk": false
+ },
+ {
+  "text": ",sx:k?st.disabledButton:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/useImmersiveProductBrowse.js",
+  "ctx": "abel\":b,\"data-test-id\":`product-actions-overflow-button`,disabled:k,focusRing:`inset`,icon:`moreHoriz`,size:`m`,sx:k?st.disabledButton:void 0,variant:`tonal`,ve:{id:361248,click:!0,...c?{metadata:c}:{}}})}):null,t[33]=k,",
+  "new_chunk": false
+ },
+ {
+  "text": ",minWidth:0,shrink:m?0:void 0,wrap:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/useImmersiveProductBrowse.js",
+  "ctx": "|t[67]!==j||t[68]!==P||t[69]!==F||t[70]!==I?(V=D?(0,$.jsxs)(h,{align:`center`,gap:{column:`xs`},maxWidth:`full`,minWidth:0,shrink:m?0:void 0,wrap:`nowrap`,children:[C?(0,$.jsx)(g,{visuallyHidden:!0,children:C}):null,(0,$",
+  "new_chunk": false
+ },
+ {
+  "text": ",muted:!0,sx:m?pt.shrinkOne:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/useImmersiveProductBrowse.js",
+  "ctx": "]=m,t[67]=j,t[68]=P,t[69]=F,t[70]=I,t[71]=V):V=t[71];let H=V,U;t[72]!==m||t[73]!==R?(U=R?(0,$.jsx)(g,{as:`span`,muted:!0,sx:m?pt.shrinkOne:void 0,variant:`body-small`,wrap:m?`truncate`:void 0,children:R}):null,t[72]=m,t[",
+  "new_chunk": false
+ },
+ {
+  "text": "What's needed",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/StatefulContentCard.js",
+  "ctx": "`),b.add(`meet`),b.add(`google meet`)),y=R(c,e.facts,b,[r,h,a])}let b=s?B(t,[`whatIsNeeded`,`what_is_needed`],`What's needed`):c?.whatIsNeeded??`What's needed`;return{icon:`gmail`,title:r,subtitle:h,common:{...e,facts:y,",
+  "new_chunk": false
+ },
+ {
+  "text": ",location:t,icon:_r(void 0,r),conditions:r,high:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/StatefulContentCard.js",
+  "ctx": "on:t,icon:_r(void 0,e),conditions:e,high:i[0]??``,low:``,precipitation:``}}return{heading:`Seasonal conditions`,location:t,icon:_r(void 0,r),conditions:r,high:``,low:``,precipitation:``}}function yr(e){let t=K(G(e,`subte",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,frameless:u,padding:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/DenseListWidget.js",
+  "ctx": "===z?B=t[10]:(B=[$.body,z],t[9]=z,t[10]=B),(0,A.jsx)(g,{ariaLabel:se(m),borderRadius:`xl-max`,dir:m.isRtl?`rtl`:void 0,frameless:u,padding:`none`,surface:u?`transparent`:`filled`,children:(0,A.jsxs)(s,{direction:`column`",
+  "new_chunk": false
+ },
+ {
+  "text": ",sx:q?void 0:F.wellButton,variant:q?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/ChecklistWidget.js",
+  "ctx": "riant:`body-medium`,children:n._({id:`q24I8g`})}),G>0?(0,w.jsx)(d,{onClick:ve,padding:{horizontal:`l`},size:`s`,sx:q?void 0:F.wellButton,variant:q?`bright`:`tonal`,children:n._({id:`lZw9AX`})}):null]}):(0,w.jsx)(l,{muted",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,\"data-status\":e.status,sx:[A&&t>0&&Z.rowDivider,(E||o)&&Z.paddedRecipeRow],width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/ComponentLibraryWidget.js",
+  "ctx": "nSendPrompt?.(e.actionPrompt)},size:`s`,type:`button`}):null]});return(0,J.jsx)(s,{\"data-divider\":A&&t>0?`true`:void 0,\"data-status\":e.status,sx:[A&&t>0&&Z.rowDivider,(E||o)&&Z.paddedRecipeRow],width:`full`,children:S?(0",
+  "new_chunk": false
+ },
+ {
+  "text": "?void 0:r.align,l=r.align,u=r.tone,d=r.highlight?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/ComponentLibraryWidget.js",
+  "ctx": "[22],_}function Oi(e){let t=(0,k.c)(28),{allowMath:n,cell:r,isLastRow:i,preserveLines:a}=e,c=a&&r.align===`end`?void 0:r.align,l=r.align,u=r.tone,d=r.highlight?`true`:void 0,f;t[0]!==c||t[1]!==i||t[2]!==a?(f=o($.cell,Ci(",
+  "new_chunk": false
+ },
+ {
+  "text": ",id:u,muted:s,sx:s?Ii.checkedText:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/ComponentLibraryWidget.js",
+  "ctx": "s)(d,{as:`label`,direction:`column`,gap:`xs`,grow:1,htmlFor:l,sx:Ii.labelBlock,children:[(0,J.jsx)(p,{as:`span`,id:u,muted:s,sx:s?Ii.checkedText:void 0,variant:`body-medium`,children:h}),t.description?(0,J.jsx)(p,{as:`sp",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,lang:g.locale||void 0,ref:v,sx:Te.root,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/JobBoardWidget.js",
+  "ctx": "19]=L,t[20]=g.enableShortlisting,t[21]=je):je=t[21],(0,w.jsx)(o,{\"aria-label\":Ae,as:`section`,dir:g.isRtl?`rtl`:void 0,lang:g.locale||void 0,ref:v,sx:Te.root,width:`full`,children:(0,w.jsxs)(s,{direction:`column`,gap:`l`",
+  "new_chunk": false
+ },
+ {
+  "text": ",ref:s?o:void 0,sx:[je.thumbnail,s&&je.selectedThumbnail],type:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/MapsSidePanelContent.js",
+  "ctx": ":u}}),as:`button`,background:`surface-container`,borderRadius:`s`,height:c,onClick:()=>{i(t)},overflow:`hidden`,ref:s?o:void 0,sx:[je.thumbnail,s&&je.selectedThumbnail],type:`button`,ve:297575,width:c,children:(0,Q.jsx)(",
+  "new_chunk": false
+ },
+ {
+  "text": ",sx:l&&De.compactChoiceTrigger,trailingIcon:l?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/RemyConfirmationActionCard.js",
+  "ctx": "est-id\":`confirmation-choice-trigger`,disabled:V,icon:ue,padding:l?{start:ue?`s`:`m`,end:`3xl`}:void 0,size:`s`,sx:l&&De.compactChoiceTrigger,trailingIcon:l?void 0:`arrowDropDown`,variant:`bright`,width:l?`full`:void 0,c",
+  "new_chunk": false
+ },
+ {
+  "text": "?ve.inlineContainerBorder:void 0,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/useWebviewAuthTurnGate.js",
+  "ctx": "id\":j,height:W,maxHeight:c===`modal`?he:void 0,minHeight:c===`modal`?0:void 0,overflow:`hidden`,sx:c===`inline`?ve.inlineContainerBorder:void 0,width:`full`,children:(0,U.jsx)(l,{as:`child`,borderRadius:`none`,display:`b",
+  "new_chunk": false
+ },
+ {
+  "text": ",travel_mode:e.travelMode===void 0?d:D(e.travelMode)??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/mapsHelpers.js",
+  "ctx": "endLocation,t),instructions:e.htmlInstructions??``,encoded_lat_lngs:n,path:r,lat_lngs:r,maneuver:e.maneuver??``,travel_mode:e.travelMode===void 0?d:D(e.travelMode)??`DRIVING`}})}))}})}}var A=/^place_id:(?:\\/\\/)?\\s*([A-Za",
+  "new_chunk": false
+ },
+ {
+  "text": ",ref:m,sx:l?void 0:Kn.clamped,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/GmailActionCard.js",
+  "ctx": "==n.bodyText||t[79]!==n.htmlBody||t[80]!==O?(ve=O?n.htmlBody?(0,Q.jsx)(y,{as:`div`,id:_,overflowWrap:`anywhere`,ref:m,sx:l?void 0:Kn.clamped,variant:`body-medium`,children:(0,Q.jsx)(Rn,{html:n.htmlBody})}):n.bodyText?(0,",
+  "new_chunk": false
+ },
+ {
+  "text": ",Te=A?300:void 0,Ee=A?F.carouselCardContainer:void 0,De=B?void 0:ve,Oe=A?300:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/ReviewCardNodeView.js",
+  "ctx": "bol.for(`react.memo_cache_sentinel`)?(Se={column:`l`},t[23]=Se):Se=t[23];let Ce=A?`none`:void 0,we=A?300:`100%`,Te=A?300:void 0,Ee=A?F.carouselCardContainer:void 0,De=B?void 0:ve,Oe=A?300:`100%`,Q;t[24]!==B||t[25]!==ye||",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,\"aria-controls\":w,\"aria-description\":t.ariaDescription,\"aria-label\":t.ariaLabel,\"aria-selected\":t.isActive,as:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/MapsNodeView.js",
+  "ctx": "ktop:`s`,mobile:`xs`},inline:!0,justify:`center`,shrink:0,children:(0,X.jsxs)(g,{\"aria-busy\":t.isLoading?`true`:void 0,\"aria-controls\":w,\"aria-description\":t.ariaDescription,\"aria-label\":t.ariaLabel,\"aria-selected\":t.isA",
+  "new_chunk": false
+ },
+ {
+  "text": ",sx:c?F.disabledButton:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/RichListCardNodeView.js",
+  "ctx": "M.jsx)(te,{\"aria-label\":r,\"data-test-id\":`product-actions-overflow-button`,disabled:c,icon:`moreHoriz`,size:`m`,sx:c?F.disabledButton:void 0,variant:`on-surface`,ve:d})})});break bb0}let a=c?`s`:`m`;D=f,ue=`flex-start`,d",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,\"aria-label\":U,as:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/RichListCardNodeView.js",
+  "ctx": "r`,target:`_blank`,ve:Cn,zIndex:1}):Y?(0,M.jsx)(u,{\"aria-haspopup\":Y.shoppingRecontextualizationAction?`dialog`:void 0,\"aria-label\":U,as:`button`,borderRadius:se?`l-max`:`l`,cursor:Z?`default`:`pointer`,\"data-test-id\":`r",
+  "new_chunk": false
+ },
+ {
+  "text": ",disabled:R===void 0||R<=rt,icon:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/RenderableFileNodeView.js",
+  "ctx": "hildren:[(0,H.jsx)(ee,{content:je,children:(0,H.jsx)(T,{\"aria-label\":je,\"data-test-id\":`generated-pdf-zoom-out`,disabled:R===void 0||R<=rt,icon:`checkIndeterminateSmall`,onClick:()=>{Ce(-.1)},size:`s`,variant:`on-surface",
+  "new_chunk": false
+ },
+ {
+  "text": ",disabled:R===void 0||R>=it,icon:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/RenderableFileNodeView.js",
+  "ctx": ":`%`})]}),(0,H.jsx)(ee,{content:Ne,children:(0,H.jsx)(T,{\"aria-label\":Ne,\"data-test-id\":`generated-pdf-zoom-in`,disabled:R===void 0||R>=it,icon:`add`,onClick:()=>{Ce(nt)},size:`s`,variant:`on-surface`})})]}),I?null:(0,H.",
+  "new_chunk": false
+ },
+ {
+  "text": ",inset:it?0:void 0,position:it?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/RenderableFileNodeView.js",
+  "ctx": "ria-label\":n._({id:`--T3kB`}),background:`surface`,\"data-test-id\":`generated-file-viewer-loading`,height:`full`,inset:it?0:void 0,position:it?`absolute`:void 0,role:`status`,width:`full`,zIndex:it?`base`:void 0,children:",
+  "new_chunk": false
+ },
+ {
+  "text": "?b.currencyCode:void 0,se=L,R=oe,z=L?R?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AnswerCardNodeView.js",
+  "ctx": ".value),Fe(b,F.value)):``,L=Ne(b.asOfIso,b.timezone,l),oe=b.kind===`currency`?b.targetCurrency:b.kind===`stock`?b.currencyCode:void 0,se=L,R=oe,z=L?R?`${s({id:`BMR9zT`,values:{datetime:se,currencyCode:R}})} `:`${L} · `:n",
+  "new_chunk": false
+ },
+ {
+  "text": ",n).toString(),i=new URL(u.history.createHref(h),W).toString(),a=new URL(y(m?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "sWith(`${K}/`)?u.history.createHref(`${K}/signin`):u.history.createHref(`/signin`),n=new URL(e,W),r=new URL(`.`,n).toString(),i=new URL(u.history.createHref(h),W).toString(),a=new URL(y(m?`/`:p,i,r,w?{signInSource:b.TOP_",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,target:a?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/exportStructuredContentRenderer.js",
+  "ctx": "(t.url):r(t.url);return o?(0,A.jsx)(`a`,{className:a?void 0:`traceable-link`,href:o,rel:a?`noopener noreferrer`:void 0,target:a?`_blank`:void 0,children:e},i):e}case`ruby`:return(0,A.jsxs)(`ruby`,{children:[e,t.pronuncia",
+  "new_chunk": false
+ },
+ {
+  "text": ")&&!r.isExpanded,ve=r.isContainer?r.isExpanded:void 0,ye=i+1,be=u?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/JsonYamlTreeView.js",
+  "ctx": "4]=ge):ge=t[14];let T=ge,_e=!a&&h.kind===`object`,E=!a&&h.kind===`array`,D=(h.kind===`object`||h.kind===`array`)&&!r.isExpanded,ve=r.isContainer?r.isExpanded:void 0,ye=i+1,be=u?`true`:void 0,O=h.path,k;t[15]!==h.path||t[",
+  "new_chunk": false
+ },
+ {
+  "text": "?w.thumbsUpSelected:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/SvgCodeBlock.js",
+  "ctx": ":`thumbUp`,onClick:e=>{e.stopPropagation(),d(`thumbs_up`)},selected:f===`thumbs_up`,size:`s`,sx:f===`thumbs_up`?w.thumbsUpSelected:void 0,variant:`on-surface`})}),(0,S.jsx)(u,{content:ae,children:(0,S.jsx)(te,{\"aria-labe",
+  "new_chunk": false
+ },
+ {
+  "text": "?w.thumbsDownSelected:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/SvgCodeBlock.js",
+  "ctx": "own`,onClick:e=>{e.stopPropagation(),d(`thumbs_down`)},selected:f===`thumbs_down`,size:`s`,sx:f===`thumbs_down`?w.thumbsDownSelected:void 0,variant:`on-surface`})}),(0,S.jsx)(s,{\"aria-hidden\":`true`,\"data-testid\":`svg-to",
+  "new_chunk": false
+ },
+ {
+  "text": "&&e.defaultOpenArtifactFeatureMode!==void 0&&!i&&(!!n?.isStorageOverQuota&&a(e.defaultOpenArtifactFeatureMode)||t.isServerDrivenQuotaEnabled&&t.disabledFeatureModes.has(e.defaultOpenArtifactFeatureMode)),openArtifactPrewarmTag:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "&e.isStreaming;return S(e,{effectiveFeatureMode:b(r,t,i,n),isDefaultOpenArtifactModeDisabled:e.status===`ready`&&e.defaultOpenArtifactFeatureMode!==void 0&&!i&&(!!n?.isStorageOverQuota&&a(e.defaultOpenArtifactFeatureMode",
+  "new_chunk": false
+ },
+ {
+  "text": ",badge:a?En:void 0,badgeTone:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "sh({type:`action`,id:`add-from-drive`,label:On?n._({id:`Q2ObDC`}):e,ariaLabel:a?n._({id:`mwSxRB`}):`${e}. ${i}`,badge:a?En:void 0,badgeTone:`accent`,disabled:F,icon:`drive`,onClick:s,tooltip:o,ve:{id:214149,click:!0,meta",
+  "new_chunk": false
+ },
+ {
+  "text": ",badge:r&&M&&$t?t:void 0,description:r&&!M&&$t?t:void 0,disabled:i,icon:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "e,i=D||ce();return{type:`toggle`,id:`personal-intelligence`,checked:mt.checked,closeOnClick:!1,control:`switch`,badge:r&&M&&$t?t:void 0,description:r&&!M&&$t?t:void 0,disabled:i,icon:`personalIntelligence`,label:mt.title",
+  "new_chunk": false
+ },
+ {
+  "text": ",sx:de?Lf.turnEnter:void 0,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "sxs)(L,{alignSelf:`stretch`,\"aria-label\":Ao,as:`section`,\"data-test-id\":`user-query`,direction:`column`,gap:`s`,sx:de?Lf.turnEnter:void 0,width:`100%`,children:[Y?(0,Q.jsx)(Fi,{turnRef:Y,veMetadata:ba}):null,(0,Q.jsx)($.",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,\"data-turn-status\":Xt,direction:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "`stretch`,\"aria-label\":Mo,as:`section`,\"data-test-id\":`model-response`,\"data-turn-content-visibility\":sa?`auto`:void 0,\"data-turn-status\":Xt,direction:`column`,gap:`s`,margin:{horizontal:`-l`,vertical:`-s`},minWidth:0,on",
+  "new_chunk": false
+ },
+ {
+  "text": "?t.parsedPendingInput??ui(t.pendingInput):void 0,m=Fi(t,l,p),h=p?.actionChipLabel??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": ";if(!e)continue;let l=Ai(t.state),u=Mi(t.source),d=Tn(t.activity?.kind),f=Tn(t.primaryKind),p=l===`NEEDS_INPUT`?t.parsedPendingInput??ui(t.pendingInput):void 0,m=Fi(t,l,p),h=p?.actionChipLabel??``,g=_i(l)?Li(t.persistedS",
+  "new_chunk": false
+ },
+ {
+  "text": ",g=_i(l)?Li(t.persistedScreenshotUrl):void 0,_=Vi(t),y=(t.title??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "yKind),p=l===`NEEDS_INPUT`?t.parsedPendingInput??ui(t.pendingInput):void 0,m=Fi(t,l,p),h=p?.actionChipLabel??``,g=_i(l)?Li(t.persistedScreenshotUrl):void 0,_=Vi(t),y=(t.title??``).trim()||(c?i.get(c):void 0)||``,b=(t.ste",
+  "new_chunk": false
+ },
+ {
+  "text": "SetMessageReaction failed",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "_REACTION_ACTION_ADD`,...n===null?{}:{emoji:n}}},onCompleted:(e,t)=>{if(t&&t.length>0){i(Error(t[0]?.message??`SetMessageReaction failed`));return}if(!e.setMessageReaction){i(Error(`SetMessageReaction returned an empty r",
+  "new_chunk": false
+ },
+ {
+  "text": "SetMessageReaction returned an empty response",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "(t&&t.length>0){i(Error(t[0]?.message??`SetMessageReaction failed`));return}if(!e.setMessageReaction){i(Error(`SetMessageReaction returned an empty response`));return}r({updatedAt:e.setMessageReaction.activeReaction?.upd",
+  "new_chunk": false
+ },
+ {
+  "text": "?-1:void 0,shrink:0,sx:[!c&&Tc.actionSlot,r&&!c&&Tc.actionVisible,c&&Tc.actionSpotlightHidden],transition:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "(d=l?(0,$.jsx)(E,{\"data-hide-from-message-actions\":``,\"data-testid\":`vega-bubble-action-slot`,order:n===`start`?-1:void 0,shrink:0,sx:[!c&&Tc.actionSlot,r&&!c&&Tc.actionVisible,c&&Tc.actionSpotlightHidden],transition:`fa",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,\"data-vega-request-id\":Ct,\"data-vega-scrubber-anchor\":e.bubbleId,\"data-vega-turn-key\":rt,maxWidth:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": ":void 0,\"data-vega-card-bubble-id\":e.bubbleId,\"data-vega-card-slot\":e.kind,\"data-vega-quote-highlight\":t?`true`:void 0,\"data-vega-request-id\":Ct,\"data-vega-scrubber-anchor\":e.bubbleId,\"data-vega-turn-key\":rt,maxWidth:`mi",
+  "new_chunk": false
+ },
+ {
+  "text": ",minWidth:0,sx:t?On.quoteHighlight:void 0,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "a-vega-request-id\":Ct,\"data-vega-scrubber-anchor\":e.bubbleId,\"data-vega-turn-key\":rt,maxWidth:`min(85%, 604px)`,minWidth:0,sx:t?On.quoteHighlight:void 0,width:`full`,children:(0,$.jsx)(Bl,{conversationId:he,isRootSuperse",
+  "new_chunk": false
+ },
+ {
+  "text": ",bubbleRef:M,footer:ye,items:pe,onOpenChange:C,onReply:fe?xe:void 0,onSpotlightActiveChange:D,open:S,spotlightSurface:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "ull,(0,$.jsx)(wc,{action:Ce||me?(0,$.jsxs)(j,{align:`center`,gap:`xs`,children:[Ce,me?(0,$.jsx)(Ts,{align:`end`,bubbleRef:M,footer:ye,items:pe,onOpenChange:C,onReply:fe?xe:void 0,onSpotlightActiveChange:D,open:S,spotligh",
+  "new_chunk": false
+ },
+ {
+  "text": ",bubbleRef:k,footer:ye,items:pe,onOpenChange:C,onReply:fe?xe:void 0,onSpotlightActiveChange:D,open:S,spotlightSurface:B?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "Le=c.length>0?(0,$.jsx)(wc,{action:(0,$.jsxs)(j,{align:`center`,gap:`xs`,children:[Ce,(0,$.jsx)(Ts,{align:`end`,bubbleRef:k,footer:ye,items:pe,onOpenChange:C,onReply:fe?xe:void 0,onSpotlightActiveChange:D,open:S,spotligh",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,muted:!0,sx:X.buildStamp,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/SpaceDeveloperOverlay.js",
+  "ctx": ")return null;let u;t[1]!==n||t[2]!==o?(u=n?(0,K.jsx)(m,{as:`span`,\"data-testid\":o?`space-developer-build-stamp`:void 0,muted:!0,sx:X.buildStamp,variant:`caption`,wrap:`truncate`,children:n}):null,t[1]=n,t[2]=o,t[3]=u):u=",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,icon:l?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/SpaceDeveloperOverlay.js",
+  "ctx": "|t[35]!==r||t[36]!==S||t[37]!==_?(x=r?null:(0,K.jsx)(g,{border:!0,\"data-testid\":S?`space-developer-copy-button`:void 0,icon:l?`check`:`copy`,onClick:_,size:`s`,variant:`bright`,children:l?d:h}),t[32]=d,t[33]=h,t[34]=l,t[",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,onClick:u,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/SpaceDeveloperOverlay.js",
+  "ctx": "}),t[27]=r):r=t[27];let a;t[28]!==d||t[29]!==u?(a=u?(0,K.jsx)(g,{\"data-testid\":d?`space-developer-retry-button`:void 0,onClick:u,variant:`tonal`,children:(0,K.jsx)(i,{id:`6gRgw8`})}):null,t[28]=d,t[29]=u,t[30]=a):a=t[30]",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,icon:ue?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/SpaceDeveloperOverlay.js",
+  "ctx": "e?we:be,side:`bottom`,children:(0,K.jsx)(b,{\"aria-label\":ue?we:Se,\"data-testid\":z?`space-developer-copy-button`:void 0,icon:ue?`check`:`copy`,onClick:ke,size:`s`,variant:`on-surface`})})]}),(0,K.jsx)(f,{as:`child`,grow:1",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,background:t?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/SpaceDeveloperOverlay.js",
+  "ctx": "xs`,width:`full`,children:e.documents.map(e=>{let t=Z?.path===e.path;return(0,K.jsx)(h,{\"aria-current\":t?`page`:void 0,background:t?`surface-container-high`:`none`,borderRadius:`m`,\"data-testid\":z?`space-developer-doc-it",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:t?$.railItemSelected:void 0,textAlign:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/SpaceDeveloperOverlay.js",
+  "ctx": "rderRadius:`m`,\"data-testid\":z?`space-developer-doc-item-${e.path}`:void 0,onClick:()=>{Oe(e.path)},padding:`s`,sx:t?$.railItemSelected:void 0,textAlign:`start`,type:`button`,width:`full`,children:(0,K.jsxs)(p,{direction",
+  "new_chunk": true
+ },
+ {
+  "text": "Space developer view",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/SpaceDeveloperOverlay.js",
+  "ctx": "=H,t[55]=U):U=t[55];let W;t[56]!==I||t[57]!==R||t[58]!==U?(W=(0,K.jsx)(E,{cuj:`spaces`,fallback:I,featureName:`Space developer view`,onError:L,resetKeys:R,showDiagnostics:!1,children:U}),t[56]=I,t[57]=R,t[58]=U,t[59]=W):",
+  "new_chunk": true
+ },
+ {
+  "text": ")),this.reconnectAttempts=0,(f.length>0&&j(i.phase)||!f&&_)&&!l.has(h)&&(h.pendingTerminal=!0,l.set(h,void 0))):l.has(h)||(h.pendingTerminal=!0,l.set(h,Error(oi(n)??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/oxygenChatTransport.js",
+  "ctx": "stByteReceived?.()),h.reconnectStatus!==`IDLE`&&(h.reconnectStatus=`IDLE`,h.onReconnectStatusChange?.(`SUCCESS`)),this.reconnectAttempts=0,(f.length>0&&j(i.phase)||!f&&_)&&!l.has(h)&&(h.pendingTerminal=!0,l.set(h,void 0)",
+  "new_chunk": false
+ },
+ {
+  "text": "?i.error.message:void 0)??oi(n)??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/oxygenChatTransport.js",
+  "ctx": "edNonAmbientInput(r),b=!1;if(this.subagentWaiters.size>0){let e=(ti(i?.error)&&typeof i.error.message==`string`?i.error.message:void 0)??oi(n)??`Oxygen subagent elicitation reply failed.`;for(let t of[...this.subagentWai",
+  "new_chunk": false
+ },
+ {
+  "text": "No dated world history is available in this snapshot yet.",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/WorldTrackerSessionShell.js",
+  "ctx": "{series:n,showCoverageMetric:r,undatedCount:i,emptyMessage:a}=e,o=r===void 0||r,s=i===void 0?0:i,c=a===void 0?`No dated world history is available in this snapshot yet.`:a,[l,d]=(0,G.useState)(`daily`),[p,g]=(0,G.useStat",
+  "new_chunk": false
+ },
+ {
+  "text": ",i.cumCoveredReqPerDay===void 0?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/WorldTrackerSessionShell.js",
+  "ctx": "0):V(i.cumExtAb)})]})]}),(0,q.jsxs)(m,{as:`span`,muted:!0,variant:`caption`,children:[`+`,V(i.newWorlds),` new`,i.cumCoveredReqPerDay===void 0?``:` · ${Vt(i.cumCoveredReqPerDay)} req/day covered`]})]}):null}),(0,q.jsxs)(",
+  "new_chunk": false
+ },
+ {
+  "text": "Active worlds",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/WorldTrackerSessionShell.js",
+  "ctx": "===`all`&&$.kpiCardActive,ee;t[27]===T?ee=t[28]:(ee=[$.kpiCard,T],t[27]=T,t[28]=ee);let D=g?`Worlds in scope`:`Active worlds`,O;t[29]===D?O=t[30]:(O=(0,q.jsx)(m,{as:`span`,muted:!0,variant:`caption`,children:D}),t[29]=D,",
+  "new_chunk": false
+ },
+ {
+  "text": "Hold & pending",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/WorldTrackerSessionShell.js",
+  "ctx": "t[131]===Pe?W=t[132]:(W=[$.kpiCard,Pe],t[131]=Pe,t[132]=W);let Fe=i.rated===0&&i.total>0?`Pending evaluation`:`Hold & pending`,Ie;t[133]===Fe?Ie=t[134]:(Ie=(0,q.jsx)(m,{as:`span`,muted:!0,variant:`caption`,children:Fe}),",
+  "new_chunk": false
+ },
+ {
+  "text": "Show the cumulative ABC/AB growth trend and rating grade breakdown",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/WorldTrackerSessionShell.js",
+  "ctx": "F(new Map)}}),In>0?(0,q.jsx)(m,{as:`span`,muted:!0,variant:`code`,children:V(In)}):null]}),(0,q.jsx)(u,{title:`Show the cumulative ABC/AB growth trend and rating grade breakdown`,children:(0,q.jsx)(T,{checked:le,label:`T",
+  "new_chunk": false
+ },
+ {
+  "text": ",\"aria-hidden\":!W||void 0,\"aria-label\":He,as:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "pen?(Lt=G?(0,R.jsx)(u,{align:`center`,\"aria-expanded\":W&&V.open&&V.anchorKind===`header`,\"aria-haspopup\":`menu`,\"aria-hidden\":!W||void 0,\"aria-label\":He,as:`button`,\"data-lightbox-focus\":`fallback`,\"data-test-id\":`media-",
+  "new_chunk": false
+ },
+ {
+  "text": ",onClick:bt,onFocus:W?Ze:void 0,onMouseEnter:W?Ze:void 0,ref:A,sx:[Q.headerAddButton,W&&Q.headerAddButtonEnabled,!W&&Q.headerAddButtonHidden],tabIndex:W?0:-1,type:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "s\":`fallback`,\"data-test-id\":`media-section-header-add-btn`,disabled:!W,focusRing:!0,inline:!0,justify:`center`,onClick:bt,onFocus:W?Ze:void 0,onMouseEnter:W?Ze:void 0,ref:A,sx:[Q.headerAddButton,W&&Q.headerAddButtonEnab",
+  "new_chunk": false
+ },
+ {
+  "text": ",onClick:G?wt:void 0,onMouseEnter:G?Ze:void 0,ref:de,sx:[G&&E,Q.dropzone,Fe&&Q.dropzoneDragOver],textAlign:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/shared.js",
+  "ctx": "spotlight\":q?`true`:`false`,\"data-test-id\":`media-section-dropzone`,direction:`column`,gap:`s`,justify:`center`,onClick:G?wt:void 0,onMouseEnter:G?Ze:void 0,ref:de,sx:[G&&E,Q.dropzone,Fe&&Q.dropzoneDragOver],textAlign:`c",
+  "new_chunk": false
+ },
+ {
+  "text": ",I=a.length,L=P.index,R=b?a[L]:void 0,z=L>0,B=L<I-1,V=R?R.filename.trim()||R.fallbackLabel:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/StyleMediaLightbox.js",
+  "ctx": "(null),b&&N!==null&&N.key!==P.key&&($e(null),tt(Ee));let F=b&&k!==null&&k.key===P.key,at=F?k.lockedExtension:``,I=a.length,L=P.index,R=b?a[L]:void 0,z=L>0,B=L<I-1,V=R?R.filename.trim()||R.fallbackLabel:``,ot=ge(V,28),H=!",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,onClick:A,ref:b,rel:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/UsagePageSurface.js",
+  "ctx": ".jsxs)(W,{action:U?(0,$.jsx)(E,{as:`a`,\"data-out-of-credits\":z||void 0,href:U.url,icon:U.leadingPlusIcon?`plus`:void 0,onClick:A,ref:b,rel:`noopener noreferrer`,size:`s`,target:`_blank`,variant:z?`accent`:`tonal`,childre",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,minWidth:48,onClick:re,ref:z,rel:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/UsagePageSurface.js",
+  "ctx": "]}):null]}),fe&&(0,$.jsx)(E,{as:`a`,\"data-out-of-credits\":ge||void 0,href:fe.url,icon:fe.leadingPlusIcon?`plus`:void 0,minWidth:48,onClick:re,ref:z,rel:`noopener noreferrer`,size:`s`,target:`_blank`,variant:ge?`accent`:`",
+  "new_chunk": false
+ },
+ {
+  "text": "All domains",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/worldTrackerInspectorModel.js",
+  "ctx": "ip:e.ship,meanWq:e.wqCount>0?e.wqSum/e.wqCount:null,meanVf:e.vfCount>0?e.vfSum/e.vfCount:null}),o=new Map,s=t(`All domains`);for(let n of e){let e=n.domain.trim()||`Unclassified`,r=o.get(e)??t(e);o.has(e)||o.set(e,r),i(r",
+  "new_chunk": false
+ },
+ {
+  "text": ",id:r,ref:a,sx:a?v.heading:void 0,tabIndex:a?-1:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/CustomMcpConsentModal.js",
+  "ctx": "row`,gap:`m`,justify:`space-between`,shrink:0,sx:[v.header,h&&v.headerBottomXxl],children:[(0,_.jsx)(l,{as:`h2`,id:r,ref:a,sx:a?v.heading:void 0,tabIndex:a?-1:void 0,variant:`headline-small`,children:i}),!me&&o&&(0,_.jsx",
+  "new_chunk": false
+ },
+ {
+  "text": ",\"data-test-id\":y?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/SpacesSection.js",
+  "ctx": ":[]]}]:[],ut=(0,R.jsx)(ie,{content:Ie,disabled:b||y,side:`bottom`,children:(0,R.jsx)(re,{\"aria-label\":Ie,as:`a`,\"data-test-id\":y?void 0:`new-space-button`,\"data-testid\":y?void 0:`new-space-button`,focusRing:`inset`,href:",
+  "new_chunk": false
+ },
+ {
+  "text": ",\"data-testid\":y?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/SpacesSection.js",
+  "ctx": "led:b||y,side:`bottom`,children:(0,R.jsx)(re,{\"aria-label\":Ie,as:`a`,\"data-test-id\":y?void 0:`new-space-button`,\"data-testid\":y?void 0:`new-space-button`,focusRing:`inset`,href:rt,icon:`add`,muted:!0,onClick:e=>{v(e)&&(e",
+  "new_chunk": false
+ },
+ {
+  "text": ",actionsVe:y?void 0:388471,active:e.selected,\"data-test-id\":y?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/SpacesSection.js",
+  "ctx": "ldren:[Ze.map((e,t)=>(0,R.jsx)(j,{actions:y?void 0:et(e),actionsDataTestId:y?void 0:`space-actions-menu-button`,actionsVe:y?void 0:388471,active:e.selected,\"data-test-id\":y?void 0:`space-item`,\"data-testid\":y?void 0:`spa",
+  "new_chunk": false
+ },
+ {
+  "text": "Failed to refresh user tier status.",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/EnigmaDebugSurface.js",
+  "ctx": "}).subscribe({complete:()=>{e||(r(),O(!1))},error:t=>{e||(r(),O(!1),T(t instanceof Error&&t.message?t.message:`Failed to refresh user tier status.`))}});n=()=>{r(),i.unsubscribe()},e||(S.current=n,t=m({dispose:n}))},t[0]",
+  "new_chunk": false
+ },
+ {
+  "text": "Mode Policy Simulator",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/EnigmaDebugSurface.js",
+  "ctx": "]!==I||t[17]!==o||t[18]!==j||t[19]!==C||t[20]!==m){let e=[];b&&i.viewer&&e.push({value:`mode_simulator`,label:`Mode Policy Simulator`,content:(0,M.jsx)(N,{children:(0,M.jsx)(ce,{viewer:i.viewer})})}),e.push({value:`tier_",
+  "new_chunk": false
+ },
+ {
+  "text": "Tier Override",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/EnigmaDebugSurface.js",
+  "ctx": "ulator`,content:(0,M.jsx)(N,{children:(0,M.jsx)(ce,{viewer:i.viewer})})}),e.push({value:`tier_override`,label:`Tier Override`,content:(0,M.jsx)(N,{children:(0,M.jsx)(pe,{isRefreshing:D,onClearRefreshError:()=>{T(null)},o",
+  "new_chunk": false
+ },
+ {
+  "text": "Legacy Gemini Quota",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/EnigmaDebugSurface.js",
+  "ctx": "},onRefreshStatus:A,refreshError:C,trackMutation:m,viewer:i.viewer??null})})}),a&&e.push({value:`quota`,label:`Legacy Gemini Quota`,content:(0,M.jsx)(N,{children:(0,M.jsx)(fe,{onRefresh:R,queryRef:I})})},{value:`aureus_q",
+  "new_chunk": false
+ },
+ {
+  "text": "Aureus Quota",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/EnigmaDebugSurface.js",
+  "ctx": "ni Quota`,content:(0,M.jsx)(N,{children:(0,M.jsx)(fe,{onRefresh:R,queryRef:I})})},{value:`aureus_quota`,label:`Aureus Quota`,content:P?(0,M.jsx)(ie,{boundaryFeature:`enigma-aureus-quota`,onReset:()=>{L()},pendingFallback",
+  "new_chunk": false
+ },
+ {
+  "text": "?225:112,onOpenChange:se,open:!ue&&void 0,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/CustomizeSurface.js",
+  "ctx": "ia-label\":i._({id:`TO1Viy`,values:{itemTitle:Ie}}),items:Fe,maxHeight:`available`,minWidth:n.itemType===`SKILL`?225:112,onOpenChange:se,open:!ue&&void 0,width:`max-content`,children:(0,Y.jsx)(L,{\"aria-label\":i._({id:`5dq",
+  "new_chunk": false
+ },
+ {
+  "text": ",\"data-customize-host-mobile-header\":j?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/CustomizeSurface.js",
+  "ctx": "28]!==j||t[29]!==C||t[30]!==ye||t[31]!==v||t[32]!==_||t[33]!==B||t[34]!==re?(Te=oe?(0,Y.jsxs)(D,{align:`center`,\"data-customize-host-mobile-header\":j?void 0:``,\"data-testid\":`customize-mobile-search-container`,gap:`s`,he",
+  "new_chunk": false
+ },
+ {
+  "text": ",sx:e.prompt?void 0:z.insightRowDisabled,textAlign:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/BusinessNotebookSection.js",
+  "ctx": "lick:()=>{e.prompt&&o?.submitNotebookInsightPrompt({promptText:e.prompt,notebookId:r,projectId:i})},padding:`m`,sx:e.prompt?void 0:z.insightRowDisabled,textAlign:`start`,type:`button`,ve:{id:360562,click:!0,impression:!0",
+  "new_chunk": true
+ },
+ {
+  "text": ",background:r?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/PluginConnectAppsModal.js",
+  "ctx": "n:[(0,p.jsxs)(c,{align:`center`,direction:`row`,gap:`m`,grow:1,minWidth:0,children:[(0,p.jsx)(c,{align:`center`,background:r?void 0:`surface-dim`,borderRadius:`m`,height:40,justify:`center`,overflow:`hidden`,shrink:0,sx:",
+  "new_chunk": true
+ },
+ {
+  "text": ",maxLines:_?void 0:g||m?2:1,overflowWrap:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/LiveTaskDrawerContent.js",
+  "ctx": "`button`,display:`block`,onClick:C,textAlign:`start`,type:`button`,width:`full`,children:(0,V.jsx)(x,{as:`span`,maxLines:_?void 0:g||m?2:1,overflowWrap:`anywhere`,tone:m?`error`:`default`,variant:m?`body-medium-emphasize",
+  "new_chunk": false
+ },
+ {
+  "text": ",id:N?me:void 0,muted:!at,shimmer:at,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/LiveTaskDrawerContent.js",
+  "ctx": "t J;t[84]!==N||t[85]!==at||t[86]!==U||t[87]!==me?(J=U&&(0,V.jsx)(x,{as:`div`,\"data-testid\":`live-task-subtitle`,id:N?me:void 0,muted:!at,shimmer:at,variant:`body-small`,wrap:`truncate`,children:U}),t[84]=N,t[85]=at,t[86]",
+  "new_chunk": false
+ },
+ {
+  "text": ",id:N?he:void 0,overflowWrap:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/LiveTaskDrawerContent.js",
+  "ctx": "]!==Je||t[90]!==he||t[91]!==N||t[92]!==ke?(Vt=Je&&(0,V.jsx)(u,{margin:{top:`xs`},children:(0,V.jsx)(x,{as:`div`,id:N?he:void 0,overflowWrap:`anywhere`,tone:ke?`error`:`default`,variant:`body-small`,children:Je})}),t[89]=",
+  "new_chunk": false
+ },
+ {
+  "text": "Forced via Mendel Flag",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/TierOverrideTab.js",
+  "ctx": "eData)(P,e),r=t.isDasherAccount,i=t.isSubscriptionTierForced?`mendel_flag`:`subscription`,a=i===`mendel_flag`?`Forced via Mendel Flag`:`Default / Real Subscription`,o=z(t,n),s=[[t.isSubscriptionTierForced,`IS_SUBSCRIPTIO",
+  "new_chunk": false
+ },
+ {
+  "text": "Confirm Tier Override Decision",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/TierOverrideTab.js",
+  "ctx": "=`surface-container-low`,T=!0,O=`m`,k=`column`,A=`m`,j=`l`,M=`region`;let b=h?`Confirm Reset to Default Tier`:`Confirm Tier Override Decision`,E;t[31]!==p||t[32]!==b?(E=(0,B.jsx)(u,{as:`h4`,id:p,variant:`body-large-empha",
+  "new_chunk": false
+ },
+ {
+  "text": "Failed to update user tier override.",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/TierOverrideTab.js",
+  "ctx": "]!==$||t[18]!==m?(At=e=>{if(at)return;let t=e===`STATE_UNSPECIFIED`,n=t?`Failed to reset user tier override.`:`Failed to update user tier override.`,i=e=>{Ue(e),$(e,{isError:!0})};Ue(null),r?.(),t?Ve(!0):ze(!0);let a=()=",
+  "new_chunk": false
+ },
+ {
+  "text": "Tier override cleared. Reverted to default tier.",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/TierOverrideTab.js",
+  "ctx": "n}if(r.setUserTierOverride.hasError){i(r.setUserTierOverride.errorReason||n);return}Fe(null),T?.refresh(),$(t?`Tier override cleared. Reverted to default tier.`:`Tier override set to ${F(e)}. Gemini session refreshed.`,{",
+  "new_chunk": false
+ },
+ {
+  "text": "Refresh Status",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/TierOverrideTab.js",
+  "ctx": "{as:`h2`,variant:`headline-small`,children:`User Tier Override`}),t[54]=Jt):Jt=t[54];let Yt=S?`Refreshing...`:`Refresh Status`,Xt;t[55]!==kt||t[56]!==ot||t[57]!==Yt?(Xt=(0,B.jsxs)(l,{align:`center`,gap:`l`,justify:`space",
+  "new_chunk": false
+ },
+ {
+  "text": "User status is unavailable (signed out or status query returned null).",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/TierOverrideTab.js",
+  "ctx": ":U.sourceLabel})})]}):(0,B.jsx)(u,{muted:!0,variant:`body-medium`,children:S?`Loading current tier status...`:`User status is unavailable (signed out or status query returned null).`}),en;t[64]!==Qt||t[65]!==$t?(en=(0,B.",
+  "new_chunk": false
+ },
+ {
+  "text": "Apply Tier Override",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/TierOverrideTab.js",
+  "ctx": ",gap:`xs`,sx:V.fieldGroup,children:[xn,Tn]}),t[108]=xn,t[109]=Tn,t[110]=En):En=t[110];let Dn=Re?`Applying...`:`Apply Tier Override`,On;t[111]!==Mt||t[112]!==Q||t[113]!==Y||t[114]!==Dn?(On=(0,B.jsx)(f,{\"aria-describedby\":",
+  "new_chunk": false
+ },
+ {
+  "text": "Resolve & Review",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/TierOverrideTab.js",
+  "ctx": "`wrap`,children:[(0,B.jsx)(f,{disabled:X,onClick:Rt,variant:`accent`,children:ue&&Je===`apply`?`Resolving...`:`Resolve & Review`}),(0,B.jsx)(f,{disabled:X,onClick:Bt,variant:`tonal`,children:ue&&Je===`reset`?`Resolving..",
+  "new_chunk": false
+ },
+ {
+  "text": "enigma-tier-override-resolve",
+  "kind": "key",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/TierOverrideTab.js",
+  "ctx": "`tonal`,children:ue&&Je===`reset`?`Resolving...`:`Reset to Default Tier`})]})]}),(0,B.jsx)(v,{boundaryFeature:`enigma-tier-override-resolve`,fallback:null,onError:e=>{z();let t=e instanceof Error&&e.message?e.message:`Fa",
+  "new_chunk": false
+ },
+ {
+  "text": "Picker renders",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/ModePolicySimulatorTab.js",
+  "ctx": "`?`gemini_mode_policy`:`bard_mode_configs`,le;t[46]===ce?le=t[47]:(le=(0,q.jsxs)(X,{sx:J.pillSource,children:[`Picker renders`,` `,(0,q.jsx)(Y,{children:ce})]}),t[46]=ce,t[47]=le);let ue=ne?(0,q.jsxs)(X,{sx:J.pillWarn,ch",
+  "new_chunk": false
+ },
+ {
+  "text": "No (Regular GXU Pool)",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AureusQuotaTab.js",
+  "ctx": "small-emphasized`,children:`Overage Used:`}),(0,H.jsx)(u,{variant:`body-small`,children:n.isOverageUsed?`Yes`:`No (Regular GXU Pool)`})]}),t[25]=n.isOverageUsed,t[26]=b);let x;t[27]!==g||t[28]!==y||t[29]!==b?(x=(0,H.jsxs",
+  "new_chunk": false
+ },
+ {
+  "text": "Unknown status",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AureusQuotaTab.js",
+  "ctx": "Q,...a,statusText:o.status??`Unknown Status`,isSuccess:!1,...St(o)}),z(`Quota consumption failed: ${o.status??`Unknown status`}.`,4e3);return}X({actionName:e,gxuAmount:Q,...a,statusText:`Consumed`,isSuccess:!0,...St(o)})",
+  "new_chunk": false
+ },
+ {
+  "text": "Stopped Early",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AureusQuotaTab.js",
+  "ctx": "=s.callCount===1?`1 call`:`${s.callCount} calls`;X({actionName:j(`CHAT`),gxuAmount:a,statusText:l?`Exhausted`:`Stopped Early`,isSuccess:l,...St(c)}),z(l?`Exhausted ${t} GXU in ${u}.`:`Stopped exhausting ${t} GXU after ${",
+  "new_chunk": false
+ },
+ {
+  "text": "Opt-In: Off",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AureusQuotaTab.js",
+  "ctx": "mphasized`,children:`AI Credits`}),t[61]=en):en=t[61];let tn=Y?v.statusBadgePositive:void 0,nn=Y?`Opt-In: On`:`Opt-In: Off`,rn;t[62]!==tn||t[63]!==nn?(rn=(0,H.jsx)(m,{sx:tn,children:nn}),t[62]=tn,t[63]=nn,t[64]=rn):rn=t[",
+  "new_chunk": false
+ },
+ {
+  "text": "Enable Overage",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AureusQuotaTab.js",
+  "ctx": "[79];let hn;t[80]===Ot?hn=t[81]:(hn=()=>{Ot()},t[80]=Ot,t[81]=hn);let gn=Ze?`Updating...`:Y?`Disable Overage`:`Enable Overage`,_n;t[82]!==Z||t[83]!==hn||t[84]!==gn?(_n=(0,H.jsx)(f,{disabled:Z,onClick:hn,size:`xs`,variant",
+  "new_chunk": false
+ },
+ {
+  "text": "Action to Consume",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AureusQuotaTab.js",
+  "ctx": "tion)},Cn=A.map(Ce),t[90]=Sn,t[91]=Cn):(Sn=t[90],Cn=t[91]);let wn;t[92]===le?wn=t[93]:(wn=(0,H.jsx)(de,{label:`Action to Consume`,onChange:Sn,options:Cn,value:le}),t[92]=le,t[93]=wn);let Tn;t[94]===Symbol.for(`react.memo",
+  "new_chunk": false
+ },
+ {
+  "text": "Mode Category",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AureusQuotaTab.js",
+  "ctx": "=O.find(t=>t.value===e);t&&be(t.value)},t[94]=Tn):Tn=t[94];let En;t[95]===pe?En=t[96]:(En=(0,H.jsx)(de,{label:`Mode Category`,onChange:Tn,options:O,value:pe}),t[95]=pe,t[96]=En);let Dn;t[97]===Symbol.for(`react.memo_cach",
+  "new_chunk": false
+ },
+ {
+  "text": "Thinking Level",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AureusQuotaTab.js",
+  "ctx": "re.find(t=>t.value===e);t&&Ie(t.value)},t[97]=Dn):Dn=t[97];let On;t[98]===Ae?On=t[99]:(On=(0,H.jsx)(de,{label:`Thinking Level`,onChange:Dn,options:re,value:Ae}),t[98]=Ae,t[99]=On);let kn;t[100]===Pt?kn=t[101]:(kn=(0,H.js",
+  "new_chunk": false
+ },
+ {
+  "text": "Fill remaining GXU",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AureusQuotaTab.js",
+  "ctx": "Change:Dn,options:re,value:Ae}),t[98]=Ae,t[99]=On);let kn;t[100]===Pt?kn=t[101]:(kn=(0,H.jsx)(f,{\"aria-label\":`Fill remaining GXU`,onClick:Pt,size:`xs`,variant:`tonal`,children:`Fill Remaining`}),t[100]=Pt,t[101]=kn);let",
+  "new_chunk": false
+ },
+ {
+  "text": "No weekly GXU pool returned by G1",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AureusQuotaTab.js",
+  "ctx": "l:J.hourlyGxu,windowBadge:`5-Hour Window`,windowBadgeTone:`primary`}),(0,H.jsx)(me,{canExhaust:ft,emptyFooter:`No weekly GXU pool returned by G1`,exhaustLabel:`Exhaust Weekly GXU`,isLoading:a,label:`Weekly GXU Balance`,o",
+  "new_chunk": false
+ },
+ {
+  "text": "Exhaust Weekly GXU",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AureusQuotaTab.js",
+  "ctx": "adgeTone:`primary`}),(0,H.jsx)(me,{canExhaust:ft,emptyFooter:`No weekly GXU pool returned by G1`,exhaustLabel:`Exhaust Weekly GXU`,isLoading:a,label:`Weekly GXU Balance`,onExhaust:()=>{Nt(`weeklyGxu`,`weekly`)},pool:J.we",
+  "new_chunk": false
+ },
+ {
+  "text": "Weekly GXU Balance",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AureusQuotaTab.js",
+  "ctx": "xhaust:ft,emptyFooter:`No weekly GXU pool returned by G1`,exhaustLabel:`Exhaust Weekly GXU`,isLoading:a,label:`Weekly GXU Balance`,onExhaust:()=>{Nt(`weeklyGxu`,`weekly`)},pool:J.weeklyGxu,windowBadge:`Weekly Window`,win",
+  "new_chunk": false
+ },
+ {
+  "text": "Weekly Window",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/AureusQuotaTab.js",
+  "ctx": ",isLoading:a,label:`Weekly GXU Balance`,onExhaust:()=>{Nt(`weeklyGxu`,`weekly`)},pool:J.weeklyGxu,windowBadge:`Weekly Window`,windowBadgeTone:`accent`}),(0,H.jsxs)(l,{borderRadius:`m`,direction:`column`,gap:`s`,sx:v.subC",
+  "new_chunk": false
+ },
+ {
+  "text": "Delete Selected",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/LegacyQuotaTab.js",
+  "ctx": "Scroll down to the bottom, and click`,` `,(0,w.jsx)(c,{as:`strong`,variant:`body-medium-emphasized`,children:`\"Delete Selected\"`}),`.`]})})]}),t[5]=m):m=t[5];let _;t[6]===Symbol.for(`react.memo_cache_sentinel`)?(_={top:`",
+  "new_chunk": false
+ },
+ {
+  "text": "Image Generation (Stickers)",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/aureusQuotaModels.js",
+  "ctx": "ash Lite)`,IMAGE_GENERATION_GEMPIX_V2P5_FLASH:`Image Generation (Gempix 2.5 Flash)`,IMAGE_GENERATION_STICKERS:`Image Generation (Stickers)`,LIVE:`Gemini Live`,LIVE_TRANSLATION:`Live Translation`,MUSIC_GENERATION:`Music G",
+  "new_chunk": false
+ },
+ {
+  "text": "Chat (Default)",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/aureusQuotaModels.js",
+  "ctx": "tegory 3)`,QUOTA_BUCKET_REAL_TIME_AMBIENT_TRANSLATION:`Real-Time Ambient Translation`},s=[{action:`CHAT`,name:`Chat (Default)`},{action:`IMAGE_GENERATION`,name:`Image Generation`},{action:`IMAGE_GENERATION_GEMPIX_V2`,nam",
+  "new_chunk": false
+ },
+ {
+  "text": "Image Generation (Gempix 2 / Pro Redo)",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/aureusQuotaModels.js",
+  "ctx": "hat (Default)`},{action:`IMAGE_GENERATION`,name:`Image Generation`},{action:`IMAGE_GENERATION_GEMPIX_V2`,name:`Image Generation (Gempix 2 / Pro Redo)`},{action:`VIDEO_GENERATION`,name:`Video Generation`},{action:`CREATE_",
+  "new_chunk": false
+ },
+ {
+  "text": "Default / Auto",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/aureusQuotaModels.js",
+  "ctx": "ICKERS`,name:`Image Generation (Stickers)`}],c=s.map(e=>e.action),l=[{value:`MODE_CATEGORY_UNSPECIFIED`,label:`Default / Auto`},{value:`MODE_CATEGORY_FAST`,label:`Flash (Fast)`},{value:`MODE_CATEGORY_PRO`,label:`Pro`},{v",
+  "new_chunk": false
+ },
+ {
+  "text": "Flash (Fast)",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/aureusQuotaModels.js",
+  "ctx": "(e=>e.action),l=[{value:`MODE_CATEGORY_UNSPECIFIED`,label:`Default / Auto`},{value:`MODE_CATEGORY_FAST`,label:`Flash (Fast)`},{value:`MODE_CATEGORY_PRO`,label:`Pro`},{value:`MODE_CATEGORY_FLASH_LITE`,label:`Flash Lite`},",
+  "new_chunk": false
+ },
+ {
+  "text": "Flash Lite",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/aureusQuotaModels.js",
+  "ctx": "Y_FAST`,label:`Flash (Fast)`},{value:`MODE_CATEGORY_PRO`,label:`Pro`},{value:`MODE_CATEGORY_FLASH_LITE`,label:`Flash Lite`},{value:`MODE_CATEGORY_FLASH_PLUS`,label:`Flash Plus`},{value:`MODE_CATEGORY_ULTRA`,label:`Ultra`",
+  "new_chunk": false
+ },
+ {
+  "text": "Flash Plus",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/aureusQuotaModels.js",
+  "ctx": "O`,label:`Pro`},{value:`MODE_CATEGORY_FLASH_LITE`,label:`Flash Lite`},{value:`MODE_CATEGORY_FLASH_PLUS`,label:`Flash Plus`},{value:`MODE_CATEGORY_ULTRA`,label:`Ultra`},{value:`MODE_CATEGORY_AUTO`,label:`Auto`}],u=[{value",
+  "new_chunk": false
+ },
+ {
+  "text": "Standard Thinking",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/aureusQuotaModels.js",
+  "ctx": "RY_ULTRA`,label:`Ultra`},{value:`MODE_CATEGORY_AUTO`,label:`Auto`}],u=[{value:`THINKING_LEVEL_STANDARD`,label:`Standard Thinking`},{value:`THINKING_LEVEL_EXTENDED`,label:`Extended Thinking`},{value:`THINKING_LEVEL_DEEP_T",
+  "new_chunk": false
+ },
+ {
+  "text": "Extended Thinking",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/aureusQuotaModels.js",
+  "ctx": "Auto`}],u=[{value:`THINKING_LEVEL_STANDARD`,label:`Standard Thinking`},{value:`THINKING_LEVEL_EXTENDED`,label:`Extended Thinking`},{value:`THINKING_LEVEL_DEEP_THINK`,label:`Deep Think`},{value:`THINKING_LEVEL_UNSPECIFIED",
+  "new_chunk": false
+ },
+ {
+  "text": "G1 returned Insufficient Budget, so another GXU pool may be empty",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/aureusQuotaModels.js",
+  "ctx": "ingGxu>0&&e.remainingGxu<e.requestedGxu&&e.callCount<20}function p(e){return e.status===`INSUFFICIENT_BUDGET`?`G1 returned Insufficient Budget, so another GXU pool may be empty`:e.status===`SUCCESS`?e.isOverageUsed?`G1 c",
+  "new_chunk": false
+ },
+ {
+  "text": "G1 charged overage AI Credits because another GXU pool is empty",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/aureusQuotaModels.js",
+  "ctx": "GET`?`G1 returned Insufficient Budget, so another GXU pool may be empty`:e.status===`SUCCESS`?e.isOverageUsed?`G1 charged overage AI Credits because another GXU pool is empty`:e.hasSnapshots?e.remainingGxu>=e.requestedGx",
+  "new_chunk": false
+ },
+ {
+  "text": "G1 did not accept the request",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/aureusQuotaModels.js",
+  "ctx": "id not go down`:`it reached the 20-call limit`:`the response had no pool snapshot to confirm the new balance`:`G1 did not accept the request`}function m(e,t=3){let n=Number(e??0);return(Number.isFinite(n)?n:0).toLocaleSt",
+  "new_chunk": false
+ },
+ {
+  "text": ",id:n.descriptionId,maxLines:1,muted:!s,sx:s?F.disabledText:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/MemoryBrowseSections.js",
+  "ctx": "t[16];let x;t[17]!==s||t[18]!==n.description||t[19]!==n.descriptionId?(x=n.descriptionId?(0,N.jsx)(h,{as:`span`,id:n.descriptionId,maxLines:1,muted:!s,sx:s?F.disabledText:void 0,variant:`body-small`,children:n.descriptio",
+  "new_chunk": false
+ },
+ {
+  "text": "?g:void 0,role:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/boq-bard-web/islands/assets/createProjectDialogBodies.js",
+  "ctx": ":()=>{c(e.type)},onFocus:()=>{v.current=e.type},padding:{start:`m`,end:`l`},ref:e.type===`PROJECT_TYPE_GENERAL`?g:void 0,role:`radio`,sx:t&&je.selectedChip,type:`button`,ve:333942,children:[t?(0,q.jsx)(p,{align:`center`,",
+  "new_chunk": false
+ }
+]
