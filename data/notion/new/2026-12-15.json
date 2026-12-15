@@ -1,0 +1,163 @@
+[
+ {
+  "text": "In-app message pause timed out",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/app.js",
+  "ctx": "==e||null==(n=e.onTimeout)||n.call(e)}finally{i(),a(335776).A.isInitialized()&&a(335776).A.sdk.captureMessage(\"In-app message pause timed out\",{level:\"warning\",extra:{maxDurationMs:t}})}},t);return i}function i(){return ",
+  "new_chunk": false
+ },
+ {
+  "text": "Without dashes",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/app.js",
+  "ctx": "=15&e[n],i=e[n]>>4&15;t[a]=i+(i<10?48:87),t[a+=1]=r+(r<10?48:87),a+=1}return String.fromCharCode(...t)}Symbol(\"Without dashes\"),a.d(t,{$h:()=>a(774758).$h,Ct:()=>o,G2:()=>d,Iq:()=>a(774758).Iq,OB:()=>a(774758).OB,S2:()=>",
+  "new_chunk": false
+ },
+ {
+  "text": ",hasValue:!!t.getPropertyValue(e.property),name:(null==(i=o[e.property])?void 0:i.name)??",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "oid 0:i.name)??\"\",...t,...p.find(e=>e.property===t.property)}}):u?u.map(e=>{var i;return{...e,visibility:\"show\",hasValue:!!t.getPropertyValue(e.property),name:(null==(i=o[e.property])?void 0:i.name)??\"\"}}):[]}function a(",
+  "new_chunk": false
+ },
+ {
+  "text": "notion:file-preview:mcp-call",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "=>{d.abort(),a.close()};let u=!1;a.onmessage=e=>{let t=e.data;if((s(t)||l(t))&&d.abort(),!(0,i(48697).u4)(t)||\"notion:file-preview:mcp-call\"!==t.type)return void v(e);let{requestId:r,server:o,tool:p,arguments:g}=t;if(!n|",
+  "new_chunk": false
+ },
+ {
+  "text": "notion:file-preview:mcp-result",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "orted||\"number\"!=typeof r||!Number.isSafeInteger(r))return;u=!0;let f=e=>{u=!1,c.aborted||a.postMessage({type:\"notion:file-preview:mcp-result\",requestId:r,result:e})};\"string\"==typeof o&&o.trim()&&!(o.length>256)&&\"strin",
+  "new_chunk": false
+ },
+ {
+  "text": "notion:file-preview:mcp-connecting",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "n({server:o,tool:p,arguments:g},{signal:c,onConnecting:!0===t.supportsConnectionSetup?()=>a.postMessage({type:\"notion:file-preview:mcp-connecting\",requestId:r}):void 0}).then(f,()=>f({error:\"query_failed\"})):f({error:\"in",
+  "new_chunk": false
+ },
+ {
+  "text": "Another update to this auto-connect setup is in progress. Try again in a moment.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "new one.\"},ema_binding_update_in_progress:{id:\"organizationErrors.emaBindingUpdateInProgress\",defaultMessage:\"Another update to this auto-connect setup is in progress. Try again in a moment.\"},ema_workspace_managed_by_an",
+  "new_chunk": false
+ },
+ {
+  "text": "Another identity provider’s auto-connect setup already manages this workspace. Choose a different workspace or remove that setup first.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "managed_by_another_connection:{id:\"organizationErrors.emaWorkspaceManagedByAnotherConnection\",defaultMessage:\"Another identity provider’s auto-connect setup already manages this workspace. Choose a different workspace or",
+  "new_chunk": false
+ },
+ {
+  "text": "{count, plural, one {# more property} other {# more properties}}",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/75906.js",
+  "ctx": "nt}).pressed}},b=(0,o(752010).YK)({moreAriaLabel:{id:\"pinnedPropertiesMorePill.moreAriaLabel\",defaultMessage:\"{count, plural, one {# more property} other {# more properties}}\"}}),S=(0,o(752010).YK)({scrollToPreviousAriaL",
+  "new_chunk": true
+ },
+ {
+  "text": "{count, plural, one {# more} other {# more}}",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/75906.js",
+  "ctx": "e,t,o){let r=(0,o(752010).YK)({moreCount:{id:\"collectionSettings.propertySelection.moreCount\",defaultMessage:\"{count, plural, one {# more} other {# more}}\"},detailsToggle:{id:\"Layouts.PageHeader.InfoPanelToggleButton.ari",
+  "new_chunk": true
+ },
+ {
+  "text": "View/hide details",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/75906.js",
+  "ctx": "ore} other {# more}}\"},detailsToggle:{id:\"Layouts.PageHeader.InfoPanelToggleButton.ariaLabel\",defaultMessage:\"View/hide details\"}});o.d(t,{},{I:r})},411478(e,t,o){o.d(t,{},{I:{\"notion://meeting_note_page/event\":{defaultI",
+  "new_chunk": true
+ },
+ {
+  "text": "Continue without signing in",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/45010.js",
+  "ctx": "k:d,children:(0,a.jsx)(i(752010).sA,{id:\"loginForm.mcpSignedOut.continueWithoutSigningInLink\",defaultMessage:\"Continue without signing in\"})})})})}function ec(e){let{buttonsStore:t,loginHint:n}=e,r=(0,i(533992).v3)(),s=(",
+  "new_chunk": false
+ },
+ {
+  "text": "===eh||eD||eI),eU=ek.apple&&!eI,eG=ek.passkey&&!eI,ez=ek.sso&&eb&&!eI,eH=ek.email&&eF,eq=eI?void 0:ek.widthVariant,eZ=L||eE||ej||eL||eU||eG||ez||eH,eY=ev?",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/45010.js",
+  "ctx": "me,eV=f||eW===i(25408).GJ.startupsApplication||eW===i(25408).GJ.smbApplication,eD=!em,eK=!L&&(ev&&\"email_above\"===eh||eD||eI),eU=ek.apple&&!eI,eG=ek.passkey&&!eI,ez=ek.sso&&eb&&!eI,eH=ek.email&&eF,eq=eI?void 0:ek.widthVa",
+  "new_chunk": false
+ },
+ {
+  "text": ",isLoaded:!0,syncProgressPercentage:(null==i?void 0:i.progress)??0,connectionStatus:(null==i?void 0:i.status)??",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/54715.js",
+  "ctx": "is.store.state,isConnected:(null==i?void 0:i.status)===\"completed\"||(null==i?void 0:i.status)===\"disconnecting\",isLoaded:!0,syncProgressPercentage:(null==i?void 0:i.progress)??0,connectionStatus:(null==i?void 0:i.status)",
+  "new_chunk": false
+ },
+ {
+  "text": ",isLoaded:!0,ingestionProgress:(null==i?void 0:i.progress)??0,status:(null==i?void 0:i.status)??",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/54715.js",
+  "ctx": "is.store.state,isConnected:(null==i?void 0:i.status)===\"completed\"||(null==i?void 0:i.status)===\"disconnecting\",isLoaded:!0,ingestionProgress:(null==i?void 0:i.progress)??0,status:(null==i?void 0:i.status)??\"not_started\"",
+  "new_chunk": false
+ },
+ {
+  "text": ",jiraSyncProgress:(null==r?void 0:r.progress)??0,jiraSiteUrl:(null==r?void 0:r.external_source_name)??",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/54715.js",
+  "ctx": ".details.connectionDetails;return i.setState({...i.state,jiraSyncState:(null==r?void 0:r.status)??\"not_started\",jiraSyncProgress:(null==r?void 0:r.progress)??0,jiraSiteUrl:(null==r?void 0:r.external_source_name)??\"\",isDi",
+  "new_chunk": false
+ },
+ {
+  "text": ",isLoaded:!0,ingestionProgress:null==i?void 0:i.progress,status:null==i?void 0:i.status,userAuthStatus:(null==o?void 0:o.userAuthStatus)??",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/54715.js",
+  "ctx": "leted\"||(null==i?void 0:i.status)===\"disconnecting\",isDisconnecting:(null==i?void 0:i.status)===\"disconnecting\",isLoaded:!0,ingestionProgress:null==i?void 0:i.progress,status:null==i?void 0:i.status,userAuthStatus:(null=",
+  "new_chunk": false
+ },
+ {
+  "text": "OpenAI GPT-6.3 Astra",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/53465.js",
+  "ctx": "\"xhigh\",\"max\"],defaultReasoningEffort:\"medium\"},pricing:s,displayName:\"GPT-6.3 Astra\",displayNameWithProvider:\"OpenAI GPT-6.3 Astra\"},{notionName:\"opera-cake\",lifecycle:\"active\",modelFamily:\"openai\",creditBand:\"ultra\",ma",
+  "new_chunk": false
+ },
+ {
+  "text": "Orange Shortbread",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/53465.js",
+  "ctx": "lProcessingMultiplier:1.1,displayGroup:\"intelligent\",baseModelForAvailability:\"orange-shortbread\",displayName:\"Orange Shortbread\",supportsUpdatePageContentPatch:!0,displayNameWithProvider:\"OpenAI Orange Shortbread\"},{not",
+  "new_chunk": false
+ },
+ {
+  "text": "OpenAI Orange Shortbread",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/53465.js",
+  "ctx": "\"orange-shortbread\",displayName:\"Orange Shortbread\",supportsUpdatePageContentPatch:!0,displayNameWithProvider:\"OpenAI Orange Shortbread\"},{notionName:\"openai-gpt-4o\",lifecycle:\"active\",modelFamily:\"openai\",maxOutputToken",
+  "new_chunk": false
+ },
+ {
+  "text": "Track and organize any kind of work",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/40835.js",
+  "ctx": "314661),n(910556),n(20323),n(971272),n(721770),n(877155),n(209110),n(51945);let a={track_organize_work:{label:\"Track and organize any kind of work\",message:\"Track and organize any kind of work\"},meeting_context:{label:\"M",
+  "new_chunk": false
+ },
+ {
+  "text": "Meeting context stays with the work",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/40835.js",
+  "ctx": "l:\"Track and organize any kind of work\",message:\"Track and organize any kind of work\"},meeting_context:{label:\"Meeting context stays with the work\",message:\"Meeting context stays with the work\"},automate_agents:{label:\"A",
+  "new_chunk": false
+ },
+ {
+  "text": "Automate your work with agents",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/40835.js",
+  "ctx": "l:\"Meeting context stays with the work\",message:\"Meeting context stays with the work\"},automate_agents:{label:\"Automate your work with agents\",message:\"Automate your work with agents\"}},o=[\"track_organize_work\",\"meeting_",
+  "new_chunk": false
+ }
+]
