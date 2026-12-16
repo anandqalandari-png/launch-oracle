@@ -1,0 +1,44 @@
+[
+ {
+  "text": "notion:file-preview:local-annotation-state",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "null),x=(0,n.useRef)(S);(0,n.useLayoutEffect)(()=>{var e;x.current=S,null==(e=k.current)||e.postMessage({type:\"notion:file-preview:local-annotation-state\",...o(S)})},[S]);let I=(0,n.useCallback)(e=>{if(s(e.data)){null==v",
+  "new_chunk": false
+ },
+ {
+  "text": "notion:file-preview:local-annotation-init",
+  "kind": "key",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "nmessage=e=>{var t;return null==(t=x.current)?void 0:t.onMessage(e.data)},r.port1.start(),e.postMessage({type:\"notion:file-preview:local-annotation-init\",...o(n)},t,[r.port2])},[]),A=(0,n.useRef)(null),M=(0,n.useCallback",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,children:",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/75906.js",
+  "ctx": "jsx)(\"div\",{style:Y.row,\"data-pinned-row\":\"\",\"data-pinned-layout-mode\":G,\"data-pinned-scroller\":\"scroll\"===G?\"\":void 0,children:\"scroll\"===G?(0,i.jsx)(w,{isInPeekRenderer:H,children:et}):et})})})}function W(e){var t,o;le",
+  "new_chunk": false
+ },
+ {
+  "text": "This template isn’t available to this account, so it can’t be duplicated here",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/mainApp.js",
+  "ctx": " w=(0,n(752010).YK)({unavailableToast:{id:\"templateDuplicationRoute.unavailableToast.message\",defaultMessage:\"This template isn’t available to this account, so it can’t be duplicated here\"}});async function y(e,t){let r=",
+  "new_chunk": false
+ },
+ {
+  "text": "SharePoint & OneDrive",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/26764.js",
+  "ctx": "e SharePoint files.\"}),getName:e=>e.formatMessage({id:\"workflow.module.sharepointOauth.title\",defaultMessage:\"SharePoint & OneDrive\"}),getModuleConfigSection:()=>\"connections\",getIcon:()=>a(72168).microsoftSharePointIcon",
+  "new_chunk": false
+ },
+ {
+  "text": ",cancelButtonText:(null==s||null==(n=s.cancel_button)?void 0:n.text)??",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/46215.js",
+  "ctx": "tProperties())?void 0:o.icon,text:u,continueButtonText:(null==s||null==(r=s.continue_button)?void 0:r.text)??\"\",cancelButtonText:(null==s||null==(n=s.cancel_button)?void 0:n.text)??\"\"}});return i().Q.isFail(c)?c:\"cancel\"",
+  "new_chunk": false
+ }
+]
