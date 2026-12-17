@@ -1,0 +1,86 @@
+[
+ {
+  "text": ",pageType:g,slug:h,kind:k.query.kind||void 0,duplicateFromId:",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/app.js",
+  "ctx": ",slug:h,peekViewBlockId:o,peekMode:s},a(168962).JZ.nboPageTypeSlug];case\"outreach-templates\":return[{name:\"nbo\",pageType:g,slug:h,kind:k.query.kind||void 0,duplicateFromId:\"new\"===h&&k.query.duplicateFrom||void 0,peekVie",
+  "new_chunk": false
+ },
+ {
+  "text": ":d,contentEditable:!1,tabIndex:b?void 0:0,target:b?void 0:",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "n:(0,i(712084).p)(x)})}):void 0]})]}),j=(0,_.jsxs)(b?\"span\":\"a\",{href:b?void 0:M,className:B,\"data-token-index\":d,contentEditable:!1,tabIndex:b?void 0:0,target:b?void 0:\"_blank\",style:{...P,cursor:\"pointer\",pointerEvents",
+  "new_chunk": false
+ },
+ {
+  "text": "A group can’t be added to itself or to one of its subgroups.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": " same name.\"},permission_group_nesting_cycle:{id:\"permissionGroupErrors.nestingCycle.message\",defaultMessage:\"A group can’t be added to itself or to one of its subgroups.\"},permission_group_nesting_group_unavailable:{id:",
+  "new_chunk": false
+ },
+ {
+  "text": "One of these groups may have been deleted. Refresh the page and try again.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "n_group_nesting_group_unavailable:{id:\"permissionGroupErrors.nestingGroupUnavailable.message\",defaultMessage:\"One of these groups may have been deleted. Refresh the page and try again.\"},permission_group_nesting_scim_par",
+  "new_chunk": false
+ },
+ {
+  "text": "Subgroups can’t be added to a group synced from your identity provider.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "\"},permission_group_nesting_scim_parent:{id:\"permissionGroupErrors.nestingScimParent.message\",defaultMessage:\"Subgroups can’t be added to a group synced from your identity provider.\"}}):null,M=71889==t.j?(0,t(752010).YK)",
+  "new_chunk": false
+ },
+ {
+  "text": "We couldn’t find a workspace with this ID.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "rviceRequestError.clientNotWorkspaceMember\"},marketplace_service_request_workspace_not_found:{defaultMessage:\"We couldn’t find a workspace with this ID.\",id:\"marketplaceServiceRequestError.workspaceNotFound\"},marketplace",
+  "new_chunk": false
+ },
+ {
+  "text": "Adding clients isn’t available right now.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "placeServiceRequestError.workspaceNotFound\"},marketplace_service_request_add_client_disabled:{defaultMessage:\"Adding clients isn’t available right now.\",id:\"marketplaceServiceRequestError.addClientDisabled\"},marketplace_",
+  "new_chunk": false
+ },
+ {
+  "text": "Button tags only support a single paragraph label.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/66378.js",
+  "ctx": "color,text:function(e,t){let n=(0,s().Gy)(e);if(/\\n\\s*\\n/.test(n))throw new(c()).fM(\"invalid_block_structure\",\"Button tags only support a single paragraph label.\");let r=t(n),o=r.filter(e=>\"string\"==typeof e);if(o.length",
+  "new_chunk": false
+ },
+ {
+  "text": "Button labels only support plain text. Remove formatting, links, and mentions.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/66378.js",
+  "ctx": "t r=t(n),o=r.filter(e=>\"string\"==typeof e);if(o.length!==r.length)throw new(c()).fM(\"invalid_block_structure\",\"Button labels only support plain text. Remove formatting, links, and mentions.\");return o.length>0?o:void 0}(",
+  "new_chunk": false
+ },
+ {
+  "text": "Classic client telemetry delivery failed",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/classicClientLogger.js",
+  "ctx": "==e.keepalive;return n=h(r,c.splice(0,i?1:20).map(e=>(a-=e.bytes,e.json)),i).then(e=>(!e||i||d||console.error(\"Classic client telemetry delivery failed\",e),!0)).finally(()=>{n=void 0,u()})}return{push(e){if(d||!r||c.leng",
+  "new_chunk": true
+ },
+ {
+  "text": "enable_aria_hidden_in_button_iframe",
+  "kind": "key",
+  "file": "accounts.google.com/gsi/client",
+  "ctx": "ame\");f.setAttribute(\"src\", b);f.classList.add(\"L5Fo6c-PQbLGe\");f.allow=\"identity-credentials-get\";f.id=c;_.I(\"enable_aria_hidden_in_button_iframe\")&&d&&f.setAttribute(\"aria-hidden\",\"true\");f.title=\"Sign in with Google B",
+  "new_chunk": false
+ },
+ {
+  "text": "Sign in with Google. Opens in new tab",
+  "kind": "copy",
+  "file": "accounts.google.com/gsi/client",
+  "ctx": "h===void 0?!1:h;c=(c|| _.pm).Vd;c='<div class=\"'+_.W(\"L5Fo6c-bF1uUb\")+'\" id=\"'+_.W(c)+'\" aria-label=\"';d=_.Qm(\"Sign in with Google. Opens in new tab\");d=(0,_.U)(c+d+'\" role=\"button\" tabindex=\"0\"></div>');a:{e=h;e=e===voi",
+  "new_chunk": false
+ }
+]
