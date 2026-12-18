@@ -1,0 +1,1759 @@
+[
+ {
+  "text": "in e?nae:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "s(e=>`path`in e?Xie:`ref`in e?Zie:`lit`in e?Qie:`now`in e?$ie:`currentUser`in e?eae:`relativeDate`in e?tae:`fn`in e?nae:`case`in e?iae:qie)),Xie=_({path:Za}),Zie=_({ref:Ya}),Qie=_({lit:Jie}),$ie=_({now:x(!0)}),eae=_({cur",
+  "new_chunk": false
+ },
+ {
+  "text": "in n?t.push(n.null?bd:Sd):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "e)return`in`in e.id?e.id.in:e.id.nin;if(`or`in e){let t=[];for(let n of e.or)`id`in n?t.push(...n.id.in):`null`in n?t.push(n.null?bd:Sd):`isMe`in n?t.push(Cd):`active`in n||`and`in n&&n.and.some(e=>`active`in e)?t.push(k",
+  "new_chunk": false
+ },
+ {
+  "text": "in n?t.push(Cd):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": ".nin;if(`or`in e){let t=[];for(let n of e.or)`id`in n?t.push(...n.id.in):`null`in n?t.push(n.null?bd:Sd):`isMe`in n?t.push(Cd):`active`in n||`and`in n&&n.and.some(e=>`active`in e)?t.push(kd):`app`in n?t.push(Ad):`isInvit",
+  "new_chunk": false
+ },
+ {
+  "text": "in n?t.push(Ad):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": ".push(n.null?bd:Sd):`isMe`in n?t.push(Cd):`active`in n||`and`in n&&n.and.some(e=>`active`in e)?t.push(kd):`app`in n?t.push(Ad):`isInvited`in n&&t.push(Od);return t}if(`and`in e){let t=[];for(let n of e.and)if(`id`in n)t.",
+  "new_chunk": false
+ },
+ {
+  "text": "in e?t.push(Cd):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "h(kd);else if(`app`in n)t.push(Ad);else if(`isInvited`in n)t.push(Od);else if(`or`in n)for(let e of n.or)`isMe`in e?t.push(Cd):`active`in e||`or`in e&&e.or.some(e=>`active`in e)?t.push(kd):`app`in e?t.push(Ad):`isInvited",
+  "new_chunk": false
+ },
+ {
+  "text": "in e?t.push(Ad):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "n n)for(let e of n.or)`isMe`in e?t.push(Cd):`active`in e||`or`in e&&e.or.some(e=>`active`in e)?t.push(kd):`app`in e?t.push(Ad):`isInvited`in e&&t.push(Od);return t}return[]}static createUserListFilterBlock(e){let{values:",
+  "new_chunk": false
+ },
+ {
+  "text": "in e.estimate?[...e.estimate.or[0].in,bd]:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "`estimate`in e,getCompareOption:e=>`or`in e.estimate||`in`in e.estimate?`is`:`not`,selectedValues(e){return`or`in e.estimate?[...e.estimate.or[0].in,bd]:`and`in e.estimate?[...e.estimate.and[0].nin,bd]:`in`in e.estimate?",
+  "new_chunk": false
+ },
+ {
+  "text": "in e.estimate?[...e.estimate.and[0].nin,bd]:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "imate||`in`in e.estimate?`is`:`not`,selectedValues(e){return`or`in e.estimate?[...e.estimate.or[0].in,bd]:`and`in e.estimate?[...e.estimate.and[0].nin,bd]:`in`in e.estimate?e.estimate.in:e.estimate.nin}},e.labels=yf({key",
+  "new_chunk": false
+ },
+ {
+  "text": "in e.project?e.project.or[0].id.in.concat(bd):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": ".project||`id`in e.project&&`in`in e.project.id?`is`:`not`,selectedValues(e){return`null`in e.project?[bd]:`or`in e.project?e.project.or[0].id.in.concat(bd):`and`in e.project?e.project.and[0].id.nin.concat(bd):`in`in e.p",
+  "new_chunk": false
+ },
+ {
+  "text": "in e.project?e.project.and[0].id.nin.concat(bd):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "`:`not`,selectedValues(e){return`null`in e.project?[bd]:`or`in e.project?e.project.or[0].id.in.concat(bd):`and`in e.project?e.project.and[0].id.nin.concat(bd):`in`in e.project.id?e.project.id.in:e.project.id.nin}};let d=",
+  "new_chunk": false
+ },
+ {
+  "text": "in e?e.and.length===2?[...e.and[0].projectMilestone.id.nin,bd]:e.and[0].projectMilestone.id.nin:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "urn`projectMilestone`in e?`in`in e.projectMilestone.id?e.projectMilestone.id.in:e.projectMilestone.id.nin:`and`in e?e.and.length===2?[...e.and[0].projectMilestone.id.nin,bd]:e.and[0].projectMilestone.id.nin:`or`in e?`in`",
+  "new_chunk": false
+ },
+ {
+  "text": "in e?e.and.length===2?[...e.and[0].sourceMetadata.subType.nin,bd]:e.and[0].sourceMetadata.subType.nin:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "rceMetadata`in e?`in`in e.sourceMetadata.subType?e.sourceMetadata.subType.in:e.sourceMetadata.subType.nin:`and`in e?e.and.length===2?[...e.and[0].sourceMetadata.subType.nin,bd]:e.and[0].sourceMetadata.subType.nin:`or`in ",
+  "new_chunk": false
+ },
+ {
+  "text": "in t?t.or[0].id.in.concat(bd):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "turn`or`in t||`id`in t&&`in`in t.id?`is`:`not`},selectedValues(e){let t=e.or[0].issue.and[0].project;return`or`in t?t.or[0].id.in.concat(bd):`and`in t?t.and[0].id.nin.concat(bd):`in`in t.id?t.id.in:t.id.nin}};function n(",
+  "new_chunk": false
+ },
+ {
+  "text": "in t?t.and[0].id.nin.concat(bd):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "?`is`:`not`},selectedValues(e){let t=e.or[0].issue.and[0].project;return`or`in t?t.or[0].id.in.concat(bd):`and`in t?t.and[0].id.nin.concat(bd):`in`in t.id?t.id.in:t.id.nin}};function n(e){return r(e)}e.withPullRequestPro",
+  "new_chunk": false
+ },
+ {
+  "text": ":n!==void 0&&!Number.isFinite(n)||r!==void 0&&!Number.isFinite(r)?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "mber from 1 to ${e.maxTextLength}`:t!==Tv.number&&t!==Tv.percent?`This label type doesn’t support these limits`:n!==void 0&&!Number.isFinite(n)||r!==void 0&&!Number.isFinite(r)?`Enter a number`:n!==void 0&&r!==void 0&&n>",
+  "new_chunk": false
+ },
+ {
+  "text": "Enter the rest of the URL",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "rtsWith(n)?i.value.slice(n.length):t}static parsePrefixedUrl(t,n){let r=t.trim();if(!r)return{valid:!1,reason:`Enter the rest of the URL`};let i=/^(?:[a-z][a-z\\d+.-]*:|[\\\\/]{2})/i.test(r)||e.urlSuffix(r,n)!==r,a=e.parseU",
+  "new_chunk": false
+ },
+ {
+  "text": "Enter a URL with the specified prefix",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "rn a.valid?a.value.startsWith(n)?a.value===n?{valid:!1,reason:`Enter the rest of the URL`}:a:{valid:!1,reason:`Enter a URL with the specified prefix`}:a}static parse(t,n){let r=n.trim();if(!r)return{valid:!1,reason:e.emp",
+  "new_chunk": false
+ },
+ {
+  "text": ",userError:!1,userPresentableMessage:(Eb(e)?e.userPresentableMessage:void 0)??",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "seVersion:n.backendDatabaseVersion,...Mb(e)}),new Nb({type:`bootstrap error`,message:`could not load bootstrap`,userError:!1,userPresentableMessage:(Eb(e)?e.userPresentableMessage:void 0)??`Could not reach Linear servers",
+  "new_chunk": false
+ },
+ {
+  "text": "Always trust",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": ",sourceDefaultMode:OI.stopUnsafe,otherSourcesModes:[OI.stopAll],otherSourcesDefaultMode:OI.stopAll,labelTrust:`Always trust`,labelStopUnsafe:`AI check`,labelStopSuspicious:`Strict AI check`,labelStopAll:`Manual review`,d",
+  "new_chunk": false
+ },
+ {
+  "text": "Strict AI check",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "],otherSourcesDefaultMode:OI.stopAll,labelTrust:`Always trust`,labelStopUnsafe:`AI check`,labelStopSuspicious:`Strict AI check`,labelStopAll:`Manual review`,descriptionTrust:`Automation always runs. Triggering content is",
+  "new_chunk": false
+ },
+ {
+  "text": "AI checks for risky content. If found, the run pauses for approval.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "ew`,descriptionTrust:`Automation always runs. Triggering content is not checked by AI.`,descriptionStopUnsafe:`AI checks for risky content. If found, the run pauses for approval.`,descriptionStopSuspicious:`Like AI check",
+  "new_chunk": false
+ },
+ {
+  "text": "Like AI check, but catches more and asks for approval more often.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "ionStopUnsafe:`AI checks for risky content. If found, the run pauses for approval.`,descriptionStopSuspicious:`Like AI check, but catches more and asks for approval more often.`,descriptionStopAll:`Every run pauses until",
+  "new_chunk": false
+ },
+ {
+  "text": "Every run pauses until someone approves it manually.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "criptionStopSuspicious:`Like AI check, but catches more and asks for approval more often.`,descriptionStopAll:`Every run pauses until someone approves it manually.`},this)},hH()),cEe={[OI.trust]:`labelTrust`,[OI.stopUnsa",
+  "new_chunk": false
+ },
+ {
+  "text": "),e=hd.findNearestZoneName(new Date().getTimezoneOffset())??",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": " CH(){let e=``;try{e=We.now().timezone().name}catch(t){M.info(`Unable to guess tz with spacetime: ${t.message}`),e=hd.findNearestZoneName(new Date().getTimezoneOffset())??``}return hd.validateTimezone(e)}function wH(e,t,",
+  "new_chunk": false
+ },
+ {
+  "text": ":e.slaStatus===Sf.Status.Breached?t?.compact?Gc(new Date,e.slaBreachesAt,n):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "iled?`Failed by ${Gc(e.completedAt,e.slaBreachesAt,n)}`:`Achieved ${Gc(e.slaBreachesAt,e.completedAt,n)} early`:e.slaStatus===Sf.Status.Breached?t?.compact?Gc(new Date,e.slaBreachesAt,n):`Breached by ${Gc(new Date,e.slaB",
+  "new_chunk": false
+ },
+ {
+  "text": ":t?.compact?Gc(e.slaBreachesAt,new Date,n):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "===Sf.Status.Breached?t?.compact?Gc(new Date,e.slaBreachesAt,n):`Breached by ${Gc(new Date,e.slaBreachesAt,n)}`:t?.compact?Gc(e.slaBreachesAt,new Date,n):`${Gc(e.slaBreachesAt,new Date,n)} remaining`}static getTooltipTex",
+  "new_chunk": false
+ },
+ {
+  "text": "Could not back up an immediate sync edit before pagehide",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "refix+e.transactionId,JSON.stringify({time:Date.now(),order:this.order++,edit:e}))}catch{this.log?.(`warning`,`Could not back up an immediate sync edit before pagehide`)}}load(){let e=[];try{for(let t of Object.keys(loca",
+  "new_chunk": false
+ },
+ {
+  "text": "Could not read a saved sync edit",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "nId===t.slice(this.prefix.length)&&e.push({time:n.time,order:n.order,edit:n.edit})}catch{this.log?.(`warning`,`Could not read a saved sync edit`)}}catch{this.log?.(`warning`,`Could not read sync edits saved by a closed t",
+  "new_chunk": false
+ },
+ {
+  "text": "Could not read sync edits saved by a closed tab",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "rder,edit:n.edit})}catch{this.log?.(`warning`,`Could not read a saved sync edit`)}}catch{this.log?.(`warning`,`Could not read sync edits saved by a closed tab`)}return e.sort((e,t)=>e.time-t.time||e.order-t.order).map(e=",
+  "new_chunk": false
+ },
+ {
+  "text": "Could not remove a confirmed sync edit from the backup",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "order-t.order).map(e=>e.edit)}remove(e){try{localStorage.removeItem(this.prefix+e)}catch{this.log?.(`warning`,`Could not remove a confirmed sync edit from the backup`)}}static prefix(e,t){let n=e===void 0?``:JSON.stringi",
+  "new_chunk": false
+ },
+ {
+  "text": "Automatically open new sessions",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "ult:!1,value:i6.boolean()}),openOnStart:i6.field({feature:s.buildComposerBackgroundSubmit,conditional:!0,name:`Automatically open new sessions`,description:`Switch to new chats and coding sessions instead of starting the",
+  "new_chunk": false
+ },
+ {
+  "text": "Switch to new chats and coding sessions instead of starting them in the background",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "ld({feature:s.buildComposerBackgroundSubmit,conditional:!0,name:`Automatically open new sessions`,description:`Switch to new chats and coding sessions instead of starting them in the background`,keywords:[`composer`,`bac",
+  "new_chunk": false
+ },
+ {
+  "text": "Dictate into the global composer from any app",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "globalComposerDictation:i6.entry({feature:s.desktopGlobalComposer,conditional:!0,name:`Dictation`,description:`Dictate into the global composer from any app`,keywords:[`global`,`shortcut`,`keyboard`,`composer`,`dictation",
+  "new_chunk": false
+ },
+ {
+  "text": "Always show navigation tabs",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "ng`],default:!0,value:i6.boolean()}),alwaysShowTabBar:i6.field({feature:s.workbenchNoTabs,conditional:!0,name:`Always show navigation tabs`,description:`Keep the tab bar visible with a single tab`,keywords:[`tabs`,`tab b",
+  "new_chunk": false
+ },
+ {
+  "text": "Keep the tab bar visible with a single tab",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "sShowTabBar:i6.field({feature:s.workbenchNoTabs,conditional:!0,name:`Always show navigation tabs`,description:`Keep the tab bar visible with a single tab`,keywords:[`tabs`,`tab bar`,`hide tabs`],default:!0,value:i6.boole",
+  "new_chunk": false
+ },
+ {
+  "text": "Auto-archive sessions",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "`,`started`,`status`],default:!1,value:i6.boolean()}),workbenchAutoArchive:i6.field({feature:s.workbench,name:`Auto-archive sessions`,description:`Choose when to archive inactive chats and coding sessions`,keywords:[`wor",
+  "new_chunk": false
+ },
+ {
+  "text": "Choose when to archive inactive chats and coding sessions",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-entry.js",
+  "ctx": "ue:i6.boolean()}),workbenchAutoArchive:i6.field({feature:s.workbench,name:`Auto-archive sessions`,description:`Choose when to archive inactive chats and coding sessions`,keywords:[`workbench`,`archive`,`idle`,`cleanup`,`",
+  "new_chunk": false
+ },
+ {
+  "text": "):void 0,transformOrigin:u,pointerEvents:t===Jv.open?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "(v.current=!0)}}),S=no([h],m,p),C=(0,J.jsx)(d,{style:{opacity:x.opacity,transform:u?x.scale.to(e=>`scale(${e})`):void 0,transformOrigin:u,pointerEvents:t===Jv.open?void 0:`none`,maxHeight:`var(${Gv})`,overflow:`var(${Kv}",
+  "new_chunk": false
+ },
+ {
+  "text": ",rootRef:C?void 0:re,className:OKe.videoPlayerOutline,store:T,tabIndex:g?0:-1,controlTabIndex:De,controlsProps:Oe,src:S?h.store.resolveFileUrl(S):void 0,type:l??void 0,poster:me,width:O,height:k,crossOrigin:h.store.isMobilePlatform?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "e.videoNodeContainer,className:OKe.videoNodeContainer,ref:C?ie:void 0,children:(0,J.jsxs)(vKe,{persistKey:w??``,rootRef:C?void 0:re,className:OKe.videoPlayerOutline,store:T,tabIndex:g?0:-1,controlTabIndex:De,controlsProp",
+  "new_chunk": false
+ },
+ {
+  "text": ",...NNe,\"aria-label\":i,\"aria-describedby\":ee?k:void 0,value:d??",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "placeholder:ee?void 0:i,faded:!S,afterLeadingContent:ee,spellCheck:`false`,autoComplete:`off`,autoCorrect:`off`,...NNe,\"aria-label\":i,\"aria-describedby\":ee?k:void 0,value:d??``,onChange:t,onKeyDown:ne,onKeyUp:u,onClick:A",
+  "new_chunk": false
+ },
+ {
+  "text": "Link commits to Linear issues",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "n:`Workspace settings for the GitHub integration`,children:{pullRequests:lu.group({name:`Commits`,description:`Link commits to Linear issues`,children:{commitLinking:lu.field({name:`Link commits to issues`,description:`U",
+  "new_chunk": false
+ },
+ {
+  "text": "Review guides",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "iews`,description:`How your workspace reviews and merges pull requests`,children:{reviewGuides:lu.group({name:`Review guides`,children:{pullRequestGuides:lu.field({name:`Generate review guides`,description:`Guided review",
+  "new_chunk": false
+ },
+ {
+  "text": "No microphone available",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "),r.length&&!e()&&!this.preferred(t,r))throw Error(this.restoreMessage)}while(!e());throw n??new DOMException(`No microphone available`,`NotFoundError`)}static candidates(e){return this.usesSystemDefault(e)?[this.systemD",
+  "new_chunk": false
+ },
+ {
+  "text": "Restore a microphone or use the system default to dictate",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "return t.filter(e=>!r.has(e.id))}static#e=bdt=()=>(this.key=`dictationMicrophonePriority`,this.restoreMessage=`Restore a microphone or use the system default to dictate`,this.systemDefault={id:`default`,label:`System def",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,className:s,style:c,sx:[obt.panel,!n&&!!i&&nc[t??",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "tBorder:a,skipElevation:o,className:s,style:c,sx:l,...u}=e,d=(0,J.jsx)(Y,{...u,\"data-highlight-border\":a?`true`:void 0,className:s,style:c,sx:[obt.panel,!n&&!!i&&nc[t??`bgBorderFaint`],!!i&&!r&&sbt[i],a!==void 0&&obt.hig",
+  "new_chunk": false
+ },
+ {
+  "text": "Selected folder",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "urn t.locationPath===void 0?e.newWorktreeLabel:e.offeredFolders(t,n).find(e=>e.path===t.locationPath)?.label??`Selected folder`}static folderOf(e){return e.locationPath===void 0?{}:{locationPath:e.locationPath,...e.locat",
+  "new_chunk": false
+ },
+ {
+  "text": "in e?Mr.status(e.issue):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "9858 13.8002C9.61198 13.8002 9.29858 13.4868 9.29858 13.1002Z`})]})})}var fz=N(function(e){let t=Wr(),n=`issue`in e?Mr.status(e.issue):`status`in e?e.status:void 0,r={style:e.style};switch(n){case hc.Status.Breached:retu",
+  "new_chunk": false
+ },
+ {
+  "text": ":e instanceof es?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "ll]}),(0,J.jsxs)(sk,{align:`center`,sx:qz.propertiesSection,children:[a,o]})]})},jNt=e=>e instanceof vo?`issue`:e instanceof es?`initiative`:`project`,MNt=e=>e instanceof vo?(0,J.jsx)(dj,{size:12}):e instanceof es?(0,J.j",
+  "new_chunk": false
+ },
+ {
+  "text": "Run the command in a terminal on that device to review the request",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "1,`requestApproval`)){let t=e.command(a,r,s,i.supportedFeatures?.cliMode);new F(I.info,`Approve ${o} on ${u}`,`Run the command in a terminal on that device to review the request`,{timeout:0,buttons:[{label:`Copy command`",
+  "new_chunk": false
+ },
+ {
+  "text": "Allow or decline the request on that device",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "return}let g=new NHt(h).requestApproval({organizationId:a,target:r});m&&(f=new F(I.info,`Review ${o} on ${u}`,`Allow or decline the request on that device`,{timeout:0,dismissible:!1,buttons:[{label:`Cancel`,onClick:()=>g",
+  "new_chunk": false
+ },
+ {
+  "text": "You can request approval again",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "lick:()=>void Ak.copyText(t)}]}),f.show()}})()]);_?e.waitForModels(t,l,c):new F(I.info,`${o} wasn't approved`,`You can request approval again`).show()}catch(e){if(e instanceof dc&&e.code===Lc.cancelled)return;new F(I.err",
+  "new_chunk": false
+ },
+ {
+  "text": "Approve the connection on that device first",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "c waitForPairing(e,t){let n=Promise.withResolvers(),{pairCommand:r}=e.status,i=new F(I.info,`Connect to ${t}`,`Approve the connection on that device first`,{timeout:0,dismissible:!1,buttons:[{label:`Cancel`,onClick:()=>n",
+  "new_chunk": false
+ },
+ {
+  "text": "Pairing canceled",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "hat device first`,{timeout:0,dismissible:!1,buttons:[{label:`Cancel`,onClick:()=>n.reject(new dc(Lc.cancelled,`Pairing canceled`))},...r?[{label:`Copy pairing command`,onClick:()=>void Ak.copyText(r)}]:[]]}).show(),a=e.o",
+  "new_chunk": false
+ },
+ {
+  "text": "Copy pairing command",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "sible:!1,buttons:[{label:`Cancel`,onClick:()=>n.reject(new dc(Lc.cancelled,`Pairing canceled`))},...r?[{label:`Copy pairing command`,onClick:()=>void Ak.copyText(r)}]:[]]}).show(),a=e.onStatusChange(e=>{e.state!==`awaiti",
+  "new_chunk": false
+ },
+ {
+  "text": "Push and move",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "ript will be sent without a summary from ${l}.`,confirmButtonTitle:a.uncommittedFileCount>0?`Commit and push`:`Push and move`}).show()===Lu.confirm&&await e.request(t,n,s,{mode:`transcript`,commitWip:!0})}static async re",
+  "new_chunk": false
+ },
+ {
+  "text": "Restore original session?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": ".request(t,n,s,{mode:`transcript`,commitWip:!0})}static async restore(t,n){if(n.hasTurns&&await new Jm({title:`Restore original session?`,description:`This archives the moved session and brings back the original session ",
+  "new_chunk": false
+ },
+ {
+  "text": "This archives the moved session and brings back the original session in Workbench",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "Wip:!0})}static async restore(t,n){if(n.hasTurns&&await new Jm({title:`Restore original session?`,description:`This archives the moved session and brings back the original session in Workbench`,confirmButtonTitle:`Restor",
+  "new_chunk": false
+ },
+ {
+  "text": "Original session restored",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "o?{state:o}:void 0)}else if(i){let e=va(a,i);G.instance.navigate(e,o?{state:o}:void 0)}return new F(I.success,`Original session restored`).show(),!0}catch(e){return mu.error(`Failed to restore original session from hando",
+  "new_chunk": false
+ },
+ {
+  "text": "Failed to restore original session from handoff",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "(e,o?{state:o}:void 0)}return new F(I.success,`Original session restored`).show(),!0}catch(e){return mu.error(`Failed to restore original session from handoff`,e,{agentSessionId:n.agentSession?.id,conversationId:n.conver",
+  "new_chunk": false
+ },
+ {
+  "text": "Unable to restore original session",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": " session from handoff`,e,{agentSessionId:n.agentSession?.id,conversationId:n.conversation?.id}),new F(I.error,`Unable to restore original session`,Jr(e)).show(),!1}}static clearWatchers(){for(let t of e.watchers.values()",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,group:dD,image:null,skipFilterScoring:!0,actionVerb:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "sHoisting:{hoist:!0},subActions:()=>[{name:`Create channel `,detail:e=>e.searchInput?`#${e.searchInput.trim()}`:void 0,group:dD,image:null,skipFilterScoring:!0,actionVerb:`Create`,hideInMenuRoot:!0,applicable:e=>!!e.sear",
+  "new_chunk": false
+ },
+ {
+  "text": ":t.organization.canAccessAppAutomations?e.getAvailabilityDisabledReason(t,n.isLoop&&hu.getAutomationExecutionMode(n)===ym.agent?n.team:void 0):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": ".type===Du.triage?t.organization.canAccess(Wu.triageRules)?void 0:`Triage rules are not available on your plan`:t.organization.canAccessAppAutomations?e.getAvailabilityDisabledReason(t,n.isLoop&&hu.getAutomationExecution",
+  "new_chunk": false
+ },
+ {
+  "text": ",c=Y_.isEmojiCode(s)?Y_.toEmojiName(s):void 0,l=c!==void 0&&Cf.isKey(c),u=o&&l?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "}),e.onHide()},a=e=>{i(Y_.toEmojiCode(e))},o=Mm(P.customIcons)&&e.allowCustomIcons===!0,s=e.value?.iconType||``,c=Y_.isEmojiCode(s)?Y_.toEmojiName(s):void 0,l=c!==void 0&&Cf.isKey(c),u=o&&l?`custom`:c===void 0?`icon`:`em",
+  "new_chunk": false
+ },
+ {
+  "text": "Create an interactive widget",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "ourceLabel(t));if(!o)return await a.prefill({type:`doc`,content:[{type:`paragraph`,content:[{type:`text`,text:`Create an interactive widget`}]}]},{inline:!0})===`inserted`;let s=e.describe(i)??`the content the user is ed",
+  "new_chunk": false
+ },
+ {
+  "text": ",detail:(e instanceof rd?e.userPresentableMessage:e.message)??e.message,asyncId:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "})}let s=r.length===0&&o?[o]:r;c&&YY.cache.set(c,s),yield[...s]}catch(e){return yield[{name:`An error occurred`,detail:(e instanceof rd?e.userPresentableMessage:e.message)??e.message,asyncId:`error`,skipFilterScoring:!0,",
+  "new_chunk": false
+ },
+ {
+  "text": ",o=await xX.describe(e,t,e.length===1?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "ge(e,t,e[0].store.user),n,e[0].store.user.settings),a=`Everyone with access to ${n} will be able to open ${r}.`,o=await xX.describe(e,t,e.length===1?`it`:`they`),s=yX.moveWarning(e,t);return await new Jm({title:`Move to ",
+  "new_chunk": false
+ },
+ {
+  "text": ",Pd(e)?e.userPresentableMessage:e instanceof Error?e.message:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "ess,`Admin job started`,`${t.name} has been started`).show()}catch(e){new F(I.error,`Failed to start admin job`,Pd(e)?e.userPresentableMessage:e instanceof Error?e.message:`Something went wrong`).show()}}}),a=t.filter(e=",
+  "new_chunk": false
+ },
+ {
+  "text": ",n=Pd(e)&&/already exists/i.test(e.userPresentableMessage??",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "GitHub integration`,{error:e});let t=Pd(e)?e.userPresentableMessage:`Could not create stub GitHub integration.`,n=Pd(e)&&/already exists/i.test(e.userPresentableMessage??``)?`${t} Refresh local database if you still can'",
+  "new_chunk": false
+ },
+ {
+  "text": "BackgroundReviewProcessor: empty diff response for PR with expected changes, retrying",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "d(n,t)});if(Sf.increment(`review.changes.empty_diff`,{outcome:s?`retrying`:`failed`,visibility:a}),s){mu.info(`BackgroundReviewProcessor: empty diff response for PR with expected changes, retrying`,o);return}mu.warning(`",
+  "new_chunk": false
+ },
+ {
+  "text": "Pause title, summary, and grouping updates. New customer requests will still be added.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/startup-root.js",
+  "ctx": "_,{}),tooltipItem:e=>$Or(e)?`Resume title, summary, and grouping updates. Manual corrections stay protected.`:`Pause title, summary, and grouping updates. New customer requests will still be added.`,applicable:e=>QOr(e).",
+  "new_chunk": false
+ },
+ {
+  "text": "Jira observability",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/RouteInfoResolvers.js",
+  "ctx": "gsPageMapping.Workspace.settings.Integrations.icon}),\"/:orgKey/settings/integrations/jira/health\":()=>({title:`Jira observability`,image:b.defaultSettingsPageMapping.Workspace.settings.Integrations.icon}),\"/:orgKey/setti",
+  "new_chunk": false
+ },
+ {
+  "text": "?t:await et.status(n,e.id??v(e.identifier))?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CodeWidget.js",
+  "ctx": "ill:`Skill`};function zt(e,t){let n=B();return G.useMemo(()=>t?H.load(n,e).then(async t=>t||e.type!==`Document`?t:await et.status(n,e.id??v(e.identifier))?`noAccess`:void 0):Promise.resolve(void 0),[n,e,t])}function Bt()",
+  "new_chunk": false
+ },
+ {
+  "text": "Thread replies",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-yvUiW1_J.js",
+  "ctx": "js\";var M=class{static watchHint(e,t){let n=e.config;if(n?.type!==`schedule`)return n?.type===`chat`?n.thread?`Thread replies`:n.includeReplies?`Messages and replies`:`New messages`:n?.type===`notification`?B(n.categorie",
+  "new_chunk": true
+ },
+ {
+  "text": "Messages and replies",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-yvUiW1_J.js",
+  "ctx": ",t){let n=e.config;if(n?.type!==`schedule`)return n?.type===`chat`?n.thread?`Thread replies`:n.includeReplies?`Messages and replies`:`New messages`:n?.type===`notification`?B(n.categories,n.actorId,t?.resolveUserName):n?",
+  "new_chunk": true
+ },
+ {
+  "text": "):g.hasPermissionToManageWorkflowDefinition(n,e,l.type)?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/McpConnectorConnection.js",
+  "ctx": "ditDisabledReason(n,t)??(g.canEditWorkflow(n,t)?void 0:`You do not have permission to reconnect this connector`):g.hasPermissionToManageWorkflowDefinition(n,e,l.type)?void 0:`You do not have permission to reconnect this ",
+  "new_chunk": false
+ },
+ {
+  "text": ":e.durationMs!==void 0&&e.durationMs>=jf?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-ObEzulpi.js",
+  "ctx": ":e.deCapitalize()).join(`, `)}static workLabel(e){return e.toolCallCount>0?`Used ${er(`tool`,e.toolCallCount)}`:e.durationMs!==void 0&&e.durationMs>=jf?`Thought for ${P(e.durationMs,{fullNames:!0})}`:`Thought for a while",
+  "new_chunk": false
+ },
+ {
+  "text": "?fu.destination(r.model,t):void 0,o=fu.hasTooltip(n),s=[a?.path??i,n.header??",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-ObEzulpi.js",
+  "ctx": "C=(class e{static actions(t,n){return n.map(n=>{let{description:r}=n,i=fu.groupPlainText(n),a=r.kind===`entity`?fu.destination(r.model,t):void 0,o=fu.hasTooltip(n),s=[a?.path??i,n.header??``,...n.items.map(e=>`${e.id}:${",
+  "new_chunk": false
+ },
+ {
+  "text": ",e),new Ae(Re.error,t.length===1?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-ObEzulpi.js",
+  "ctx": "graphQLClient,{conversationId:e.id,subscriptionIds:t})}catch(e){Ut.error(`Failed to cancel agent subscriptions`,e),new Ae(Re.error,t.length===1?`Couldn’t cancel subscription`:`Couldn’t cancel subscriptions`,ge(e)).show()",
+  "new_chunk": false
+ },
+ {
+  "text": "Microphone selection",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-9g3YBb_L.js",
+  "ctx": ")(k,{children:(0,K.jsxs)(F,{children:[(0,K.jsx)(D,{children:(0,K.jsx)(b,{id:`dictation-microphone-mode`,title:`Microphone selection`,description:n?`Use the microphone selected in your system settings`:o?`Dictation is usi",
+  "new_chunk": false
+ },
+ {
+  "text": "Use the microphone selected in your system settings",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-9g3YBb_L.js",
+  "ctx": "[(0,K.jsx)(D,{children:(0,K.jsx)(b,{id:`dictation-microphone-mode`,title:`Microphone selection`,description:n?`Use the microphone selected in your system settings`:o?`Dictation is using the system default until a higher-",
+  "new_chunk": false
+ },
+ {
+  "text": "Dictation is using the system default until a higher-priority microphone connects",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-9g3YBb_L.js",
+  "ctx": "hone-mode`,title:`Microphone selection`,description:n?`Use the microphone selected in your system settings`:o?`Dictation is using the system default until a higher-priority microphone connects`:`Dictation uses the first ",
+  "new_chunk": false
+ },
+ {
+  "text": "Dictation uses the first available microphone in the list",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-9g3YBb_L.js",
+  "ctx": "n your system settings`:o?`Dictation is using the system default until a higher-priority microphone connects`:`Dictation uses the first available microphone in the list`,value:n?`system`:`priority`,onValueChange:e=>r(e==",
+  "new_chunk": false
+ },
+ {
+  "text": "Priority list",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-9g3YBb_L.js",
+  "ctx": "ty`,onValueChange:e=>r(e===`system`),options:[{value:`system`,label:`System default`},{value:`priority`,label:`Priority list`}]})}),!n&&(0,K.jsx)(Ae,{microphones:t}),a&&(0,K.jsx)(f,{role:`alert`,variant:`small`,children:",
+  "new_chunk": false
+ },
+ {
+  "text": "Exclude microphone",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-9g3YBb_L.js",
+  "ctx": "rophone-mode-control`))?.focus()},0)},groups:[{groupName:null,actions:[{label:n.excluded?`Restore microphone`:`Exclude microphone`,execute:r},{label:`Forget microphone`,applicable:!!i,execute:i}]}],children:({toggle:e,is",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,group:O,skipFilterScoring:!0,actionVerb:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-zZceT6SZ.js",
+  "ctx": "?t:void 0}function Lt(e){return{name:`Start thread`,detail:e=>e.searchInput?.trim()?`\"${e.searchInput.trim()}\"`:void 0,group:O,skipFilterScoring:!0,actionVerb:`Start`,hideInMenuRoot:!0,disabledReason:e=>e.searchInput?.tr",
+  "new_chunk": false
+ },
+ {
+  "text": "Turn on the global composer to dictate from any app",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-M7gUk9OZ.js",
+  "ctx": "efaultAccelerator:a?.accelerator??c,unset:s===`darwin`?`hold`:`none`,shortcut:Tn,disabledReason:a&&!a.enabled?`Turn on the global composer to dictate from any app`:void 0})]})}),wn={getSettings:async()=>window.ElectronBr",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,tooltipContentFactory:o.interactiveLabelTooltipContent,tooltipInteractive:!!o.interactiveLabelTooltipContent,targets:u.metaKey?[n,t]:e.parent?[t,e.parent]:[t],menuPosition:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-PdEqL7XG.js",
+  "ctx": "lue`:C.full(c.config.type,c.value,n.store)}`:e.parent?`${e.parent.name}: ${e.labels.map(e=>e.name).join(`, `)}`:void 0,tooltipContentFactory:o.interactiveLabelTooltipContent,tooltipInteractive:!!o.interactiveLabelTooltip",
+  "new_chunk": false
+ },
+ {
+  "text": "Add skill",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-xSFPwemy.js",
+  "ctx": "ction:a,noAriaLabel:!0,children:(0,A.jsx)(h,{variant:`borderless`,size:`normal`,icon:(0,A.jsx)(x,{}),children:`Add skill`})})});return(0,A.jsx)(_,{header:c,children:t.map(e=>(0,A.jsx)(M,{skill:e},e.id))})}),M=i(function(",
+  "new_chunk": false
+ },
+ {
+  "text": "):g.hasPermissionToManageWorkflowDefinition(t,n,r.type)?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/useAddMcpConnectorAction.js",
+  "ctx": "(g.canEditWorkflow(t,e)?void 0:`You do not have permission to add MCP connectors for this ${h.singularLower()}`):g.hasPermissionToManageWorkflowDefinition(t,n,r.type)?void 0:`You do not have permission to add MCP connect",
+  "new_chunk": false
+ },
+ {
+  "text": ",onReopen:p.hasPage?de:void 0,children:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-X6XdFtai.js",
+  "ctx": "lse if(ne===e)N=(0,K.jsx)(C,{tone:`progress`,children:`Signing out…`});else if(p)N=(0,K.jsx)(C,{tone:`progress`,onReopen:p.hasPage?de:void 0,children:`Finish in your browser`}),F={children:`Cancel`,\"aria-label\":`Cancel s",
+  "new_chunk": false
+ },
+ {
+  "text": "Set up the coding agents you want to use on this device",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-X6XdFtai.js",
+  "ctx": "es?.cliMode})]}):null,Ue=j===`connected`;return je&&Ce===`agents`?(0,K.jsxs)($,{intro:A.some(S.needsApproval)?`Set up the coding agents you want to use on this device`:`Sign in to the coding agents you want to use on thi",
+  "new_chunk": false
+ },
+ {
+  "text": "Review each workspace agent on the device where it will run",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-X6XdFtai.js",
+  "ctx": "edIn===!0)?s:void 0,d=!u&&n!==`connected`?t.filter(S.needsApproval):[];if(d.length>0)return(0,K.jsx)($,{intro:`Review each workspace agent on the device where it will run`,back:c,children:d.map((e,t)=>(0,K.jsx)(Ge,{runne",
+  "new_chunk": false
+ },
+ {
+  "text": ":p===void 0?a?i||!U.localCodingWorkerPlatform?f?.label?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-X6XdFtai.js",
+  "ctx": "0?void 0:P.targetLabel(u),m;m=u&&ae.isWorkspaceName(u)?`Sign in to ${p} on ${f?.label??`the connected device`}`:p===void 0?a?i||!U.localCodingWorkerPlatform?f?.label?`Run one of these commands in a terminal on ${f.label}",
+  "new_chunk": false
+ },
+ {
+  "text": "Press V to cycle through marks, arrow keys to move the selected mark, Escape to deselect it, and Delete to remove it.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-EsV_XJ3O.js",
+  "ctx": "o pan when zoomed. `:``}Use arrow keys to position a mark and ${S?`Enter`:`Space`} to start or finish it. ${C?`Press V to cycle through marks, arrow keys to move the selected mark, Escape to deselect it, and Delete to re",
+  "new_chunk": false
+ },
+ {
+  "text": "Press V to cycle through marks, arrow keys to move the selected mark, and Delete to remove it. Press Enter to save and close, or Escape to cancel.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-EsV_XJ3O.js",
+  "ctx": "o cycle through marks, arrow keys to move the selected mark, Escape to deselect it, and Delete to remove it.`:`Press V to cycle through marks, arrow keys to move the selected mark, and Delete to remove it. Press Enter to",
+  "new_chunk": false
+ },
+ {
+  "text": "&&t?.slackSyncMetadata?.commentSource===Pe.Slack,r=e instanceof A?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-5EYXgnlj.js",
+  "ctx": ":`purpleText`,children:`linked`})}var Nn=x(function({comment:e,sourceMetadata:t}){let n=t?.type===`integration`&&t?.slackSyncMetadata?.commentSource===Pe.Slack,r=e instanceof A?`labelFaint`:`labelMuted`,i=Pn(e,t),a=t?.sl",
+  "new_chunk": false
+ },
+ {
+  "text": "Reaction not available",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-5EYXgnlj.js",
+  "ctx": "et t=await w.organization.getEmojiByName(e),n=!(!t||t.isArchived);if(!p(e,{isCustomEmoji:n})){new T(E.warning,`Reaction not available`,m).show();return}}ae(e,!0)},se=ie.lifecycle!==Lt.closed,ce=(0,J.jsx)(V,{title:`Add re",
+  "new_chunk": false
+ },
+ {
+  "text": "This pull request is read-only in Linear, so reactions GitHub supports can't change here",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-xoIDNcFr.js",
+  "ctx": "integrationService===B.github?e.isHostReadOnly?{canChangeEmoji:(t,n)=>e.canReactWith(t,n),blockedEmojiMessage:`This pull request is read-only in Linear, so reactions GitHub supports can't change here`}:{suggested:_,sugge",
+  "new_chunk": false
+ },
+ {
+  "text": "Couldn't load GitHub repositories. Try again",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AutomationHistoryDialog.js",
+  "ctx": "===t.integrationId&&t.repositories.includes(e.repository)};return[...n?[{key:`retry-github-repositories`,name:`Couldn't load GitHub repositories. Try again`,group:x,image:(0,Z.jsx)(oe,{}),skipFilterScoring:!0,execute:(e,",
+  "new_chunk": false
+ },
+ {
+  "text": ",initialContent:R??void 0,onChange:he,onSubmit:ge,onEmptySubmit:q.onEmptySubmit,onStop:U?void 0:I,submitLabel:q.submitLabel,submitDisabled:G||q.submitDisabled,placeholder:s.isEnabled()?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/LoopDraftAgentSidebar.js",
+  "ctx": "hildren:(0,E.jsx)(te,{ref:l,editor:Se,isGenerating:Z,canQueueMessage:!0,contextTypeLabel:`${d.singularLower()}`,initialContent:R??void 0,onChange:he,onSubmit:ge,onEmptySubmit:q.onEmptySubmit,onStop:U?void 0:I,submitLabel",
+  "new_chunk": false
+ },
+ {
+  "text": "?t.actionApplicable(k,i)?void 0:D.isSnoozed(n.item)?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-cLo7-kkr.js",
+  "ctx": "replace(/\\s+/g,` `)),!0}static unavailableReason(t,n,r){let i=[n.target,n.item],a=e.noun(n);return r===`snooze`?t.actionApplicable(k,i)?void 0:D.isSnoozed(n.item)?`This ${a} is already snoozed`:`This ${a} can't be snooze",
+  "new_chunk": false
+ },
+ {
+  "text": ",shortcut:B?void 0:Le,isSelected:B,hasIndicator:Ue.indicatorIndex===0,isDetailOpen:Ue.indicatorIndex===0&&Ue.isDetailOpen,menuAction:Te,menuLabel:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-GXZA9v3G.js",
+  "ctx": "Z.jsx)(ae,{className:`sx-smyaan sx-1kpxq89`}),tooltip:B?`Linear Agent · ${ie}`:`Switch to Linear Agent · ${ie}`,shortcut:B?void 0:Le,isSelected:B,hasIndicator:Ue.indicatorIndex===0,isDetailOpen:Ue.indicatorIndex===0&&Ue.",
+  "new_chunk": true
+ },
+ {
+  "text": ":ze,shortcut:B?Le:void 0,badge:Re,isSelected:!B,hasIndicator:Ue.indicatorIndex===1,isDetailOpen:Ue.indicatorIndex===1&&Ue.isDetailOpen,menuAction:O&&y.length===0?void 0:ke,menuLabel:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-GXZA9v3G.js",
+  "ctx": "bMenuAlignment:p,onSelect:De}),(0,Z.jsx)(Tt,{label:`Other agents`,edge:`end`,icon:K,tooltip:B?`Switch to ${Pe}`:ze,shortcut:B?Le:void 0,badge:Re,isSelected:!B,hasIndicator:Ue.indicatorIndex===1,isDetailOpen:Ue.indicatorI",
+  "new_chunk": true
+ },
+ {
+  "text": ",hasWideMenu:!0,label:U.shortenLabel(z),accessibleLabel:z,detail:de,effortSlider:fe,speed:pe,followsDefault:!_?.model&&te?.defaultModelId!==void 0,defaultDescription:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-GXZA9v3G.js",
+  "ctx": "tedCaret:!0,isIconOnly:We,menuPosition:f,subMenuAlignment:p}):null,ue&&he?(0,Z.jsx)(ht,{action:he,title:`Model`,hasWideMenu:!0,label:U.shortenLabel(z),accessibleLabel:z,detail:de,effortSlider:fe,speed:pe,followsDefault:!",
+  "new_chunk": true
+ },
+ {
+  "text": "The label was archived or retired",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-J0QBFRjx.js",
+  "ctx": "targetId);default:return}}static async apply(t,n,r,i,a){if(r instanceof S&&!e.isAvailableLabel(r))throw Error(`The label was archived or retired`);await t.suggestions.hydrate();let o=e.matching(t,n,r),s={team:t.team,stat",
+  "new_chunk": false
+ },
+ {
+  "text": "Couldn’t add label",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-J0QBFRjx.js",
+  "ctx": "l,onClick:()=>{s(!0),(c?J.undo(t,n,r,i):J.apply(t,n,r,a,i)).catch(e=>{new g(y.error,c?`Couldn’t remove label`:`Couldn’t add label`,e instanceof Error?h(e,`Please try again`):`Please try again`).show()}).finally(()=>s(!1)",
+  "new_chunk": false
+ },
+ {
+  "text": "All activity",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-B4PQd4eH.js",
+  "ctx": "={oldestFirst:`Oldest first`,newestFirst:`Newest first`},qe=[`all`,`compact`,`comments`,`unresolved`],Je={all:`All activity`,compact:`Reduced activity`,comments:`Comments only`,unresolved:`Unresolved first`};function Ye(",
+  "new_chunk": false
+ },
+ {
+  "text": "Reduced activity",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-B4PQd4eH.js",
+  "ctx": "irst`,newestFirst:`Newest first`},qe=[`all`,`compact`,`comments`,`unresolved`],Je={all:`All activity`,compact:`Reduced activity`,comments:`Comments only`,unresolved:`Unresolved first`};function Ye(e){return qe.find(t=>t=",
+  "new_chunk": false
+ },
+ {
+  "text": "Unresolved first",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-B4PQd4eH.js",
+  "ctx": "comments`,`unresolved`],Je={all:`All activity`,compact:`Reduced activity`,comments:`Comments only`,unresolved:`Unresolved first`};function Ye(e){return qe.find(t=>t===e)??`all`}var Xe=8;function Ze(e,t){let[n,r]=q.useSta",
+  "new_chunk": false
+ },
+ {
+  "text": "Linear opened PR",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AgentPage.js",
+  "ctx": "ength>0,d=(0,Q.jsxs)(`div`,{...o([c?yr.fixActivity:yr.fixRow,kn]),children:[c&&(0,Q.jsx)(Rt,{icon:gt,children:`Linear opened PR`}),(0,Q.jsx)(at,{position:`top`,contentFactory:()=>(0,Q.jsx)(qe,{pullRequest:r}),interactive",
+  "new_chunk": false
+ },
+ {
+  "text": ":S,\"aria-haspopup\":i?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-nfClx1p2.js",
+  "ctx": "p.hasRelevantProjects(f,v,r))return null;let A=(0,z.jsx)(h,{variant:`borderless`,\"aria-label\":y?`Project: ${S}`:S,\"aria-haspopup\":i?void 0:`menu`,size:`small`,showCaret:!i,monotoneIcon:!1,icon:T,sx:[q.button,y&&q.buttonW",
+  "new_chunk": false
+ },
+ {
+  "text": ",title:i,keywords:[r.id],detail:o,suffix:a?ke.checkmark:void 0,disabledReason:a?void 0:U.busyReason(t),actionType:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-HwPGGZ9a.js",
+  "ctx": "e.currentModel(t,n),o=k.distinctProviders(n).find(e=>e.id===r.providerId)?.name;return{id:`${Xe}-model-${r.id}`,title:i,keywords:[r.id],detail:o,suffix:a?ke.checkmark:void 0,disabledReason:a?void 0:U.busyReason(t),action",
+  "new_chunk": false
+ },
+ {
+  "text": "?Number(r.slice.value):void 0,u=c===void 0||Number.isNaN(c)?void 0:new Date(c),d=S.getLegendValues(t,n,u),f=u!=null,p=l(f),m=f||p?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-orlhZ80N.js",
+  "ctx": "=u(function(e){let{series:t,current:n,hover:r,config:i,valueIcon:a,dataKey:s=``}=e,c=r.slice?.variant===`slice`?Number(r.slice.value):void 0,u=c===void 0||Number.isNaN(c)?void 0:new Date(c),d=S.getLegendValues(t,n,u),f=u",
+  "new_chunk": false
+ },
+ {
+  "text": "Next in stack",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-NwzOx6fi.js",
+  "ctx": "l;let i=cs.ending(r),a=r.next??r.nextBranch,o=(a??r.current).index+1;return(0,G.jsxs)(`section`,{\"aria-label\":`Next in stack`,className:`sx-78zum5 sx-dt5ytf sx-167g77z sx-9f619 sx-h8yej3 sx-1ap80js sx-g87l8a sx-vueqy4 sx",
+  "new_chunk": false
+ },
+ {
+  "text": "Up next in this stack",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-NwzOx6fi.js",
+  "ctx": "ass{static ending(e){let{parts:t,current:n,next:r,nextBranch:i,dependentCount:a}=e,o=t.length;return r?{title:`Up next in this stack`,description:`Part ${r.index+1} of ${o} builds on the code you just read`}:a>0?{title:`",
+  "new_chunk": false
+ },
+ {
+  "text": ",onChange:p,onBlur:m,onReadyStateChange:u.setReady,readonly:!l,additionalExtensions:n?[n]:void 0,disableReadonlyTodos:!0,readonlyTooltip:!c&&t.integrationService===We.github?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-NwzOx6fi.js",
+  "ctx": "tadata:Di(t),\"aria-label\":`${t.kindName.capitalize()} description`,parent:`page`,placeholder:`Add description…`,onChange:p,onBlur:m,onReadyStateChange:u.setReady,readonly:!l,additionalExtensions:n?[n]:void 0,disableReado",
+  "new_chunk": false
+ },
+ {
+  "text": ")&&e.actorId===i.id&&(e.source===void 0?e.decision===c:e.source.subType===We.gitlab?o.get(e.source.externalId??",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-NwzOx6fi.js",
+  "ctx": "});if(!(l.subtitle?[...l.commentIds].every(e=>a.has(e)):t.some(e=>(e.type===`review`||e.type===`reviewDecision`)&&e.actorId===i.id&&(e.source===void 0?e.decision===c:e.source.subType===We.gitlab?o.get(e.source.externalId",
+  "new_chunk": false
+ },
+ {
+  "text": "Claude left optional suggestions",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-NwzOx6fi.js",
+  "ctx": "abelMuted`,size:14}):(0,G.jsx)(An,{color:`greenBase`,size:14}),text:o.length>0?(0,G.jsx)(G.Fragment,{children:`Claude left optional suggestions`}):(0,G.jsx)(G.Fragment,{children:`Claude completed code review`}),timestamp",
+  "new_chunk": false
+ },
+ {
+  "text": "Claude completed code review",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-NwzOx6fi.js",
+  "ctx": "o.length>0?(0,G.jsx)(G.Fragment,{children:`Claude left optional suggestions`}):(0,G.jsx)(G.Fragment,{children:`Claude completed code review`}),timestamp:t.sortTimestamp,reviewState:`completed`}}function Bd(e,t){let{comme",
+  "new_chunk": false
+ },
+ {
+  "text": ",id:m?void 0:o,variant:m?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-NwzOx6fi.js",
+  "ctx": "],children:[(0,G.jsx)(Zn,{agent:t.agent,label:v,focusable:!n,disableTooltip:!0}),(0,G.jsxs)(F,{as:m?`span`:`h2`,id:m?void 0:o,variant:m?`small`:`mini`,color:`labelMuted`,sx:[Zd.heading,Zd.inlineLabel],children:[(0,G.jsx)",
+  "new_chunk": false
+ },
+ {
+  "text": "Hide reviews for me",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/GithubConnectionEmptyState.js",
+  "ctx": ",size:`small`,noInvisiblePadding:!u,onClick:o,sx:[$.hideReviewsButton,!u&&$.hideReviewsFooterButton],children:`Hide reviews for me`});return(0,U.jsxs)(T,{column:!0,sx:$.page,children:[(0,U.jsx)(N,{}),(0,U.jsx)(P,{isSplit",
+  "new_chunk": false
+ },
+ {
+  "text": "Review changes against your team’s plans and decisions, not just the code",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/GithubConnectionEmptyState.js",
+  "ctx": "elType:`pullRequest`}),(0,U.jsx)(K,{footer:u?null:p})]})});function G(){return g.isLinearReviewAgentEnabled()?`Review changes against your team’s plans and decisions, not just the code`:`Review changes with the context o",
+  "new_chunk": false
+ },
+ {
+  "text": "Review changes with the context of the issues and projects behind them",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/GithubConnectionEmptyState.js",
+  "ctx": "rn g.isLinearReviewAgentEnabled()?`Review changes against your team’s plans and decisions, not just the code`:`Review changes with the context of the issues and projects behind them`}var K=a(function(e){let t=y(),n=g.get",
+  "new_chunk": false
+ },
+ {
+  "text": "Ask admin to connect",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/GithubConnectionEmptyState.js",
+  "ctx": "anSend&&!v?.organizationName&&v?.permissionActionDescription?v.permissionActionDescription===`connect GitHub`?`Ask admin to connect`:`Ask admin to enable`:void 0,X=c?(0,U.jsx)(b,{variant:`primary`,size:`normal`,icon:D,di",
+  "new_chunk": false
+ },
+ {
+  "text": "Ask admin to enable",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/GithubConnectionEmptyState.js",
+  "ctx": "nName&&v?.permissionActionDescription?v.permissionActionDescription===`connect GitHub`?`Ask admin to connect`:`Ask admin to enable`:void 0,X=c?(0,U.jsx)(b,{variant:`primary`,size:`normal`,icon:D,disabled:!0,sx:$.pillButt",
+  "new_chunk": false
+ },
+ {
+  "text": "\"+o:i?\"Head commit:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-_zFvyUWw.js",
+  "ctx": "0,a=t.targetBranch||`master`,o=i?\" (head `\"+i+\"`)\":``,s=t.sourceBranch?\"Branch: `\"+t.sourceBranch+\"` -> `\"+a+\"`\"+o:i?\"Head commit: `\"+i+\"`\":void 0;return[`Run an independent QA pass against pull request #`+t.number+` (`+",
+  "new_chunk": false
+ },
+ {
+  "text": "Pull request URL:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-_zFvyUWw.js",
+  "ctx": "commit: `\"+i+\"`\":void 0;return[`Run an independent QA pass against pull request #`+t.number+` (`+t.title+`).`,`Pull request URL: `+t.url,...s?[s]:[],``,`This is a fresh QA run separate from the PR author's chat. Follow t",
+  "new_chunk": false
+ },
+ {
+  "text": "This is a fresh QA run separate from the PR author's chat. Follow these shared QA runner instructions:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-_zFvyUWw.js",
+  "ctx": "ependent QA pass against pull request #`+t.number+` (`+t.title+`).`,`Pull request URL: `+t.url,...s?[s]:[],``,`This is a fresh QA run separate from the PR author's chat. Follow these shared QA runner instructions:`,\"1. R",
+  "new_chunk": false
+ },
+ {
+  "text": "Custom QA instructions:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-_zFvyUWw.js",
+  "ctx": "logs, and honest pass/fail results) without modifying existing author Evidence.\",``,n?`Focus preset (`+n+`):`:`Custom QA instructions:`,r].join(` `)}var ys,bs=`pullRequestQaRunsByPullRequestId`,xs=50,Ss=(class e{static c",
+  "new_chunk": false
+ },
+ {
+  "text": "Starting QA run",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-_zFvyUWw.js",
+  "ctx": "ctive QA run`:A?`Couldn't check active QA run — click to retry`:O?`Open QA question`:D?T?`Open active QA run`:`Starting QA run`:`Run QA (${u.name})`,ge=k?`Checking active QA run`:A?`Retry checking active QA run`:O?`Open ",
+  "new_chunk": false
+ },
+ {
+  "text": "QA run starting",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-_zFvyUWw.js",
+  "ctx": ",ge=k?`Checking active QA run`:A?`Retry checking active QA run`:O?`Open QA question`:D?T?`Open active QA run`:`QA run starting`:`Run QA (${u.name})`,_e=n?null:A?`Retry QA check`:O?`QA needs input`:D?`QA running`:`QA`,ve=",
+  "new_chunk": false
+ },
+ {
+  "text": "QA presets and instructions",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-_zFvyUWw.js",
+  "ctx": "Popover`,disableActionMenu:!0,disableClosingPopovers:!0,children:(0,J.jsxs)(`div`,{role:`dialog`,\"aria-label\":`QA presets and instructions`,onKeyDown:fe,className:`sx-78zum5 sx-dt5ytf sx-167g77z sx-889kno sx-1a8lsjc sx-1",
+  "new_chunk": false
+ },
+ {
+  "text": "Couldn't check active QA run",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-_zFvyUWw.js",
+  "ctx": "ols6we sx-16rqkct sx-125vk31 sx-2lah0s`}),(0,J.jsx)(L,{variant:`mini`,color:`orangeText`,truncate:!0,children:`Couldn't check active QA run`})]}),(0,J.jsx)(V,{variant:`borderless`,size:`small`,onClick:re,children:`Retry`",
+  "new_chunk": false
+ },
+ {
+  "text": "Built-in presets",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-_zFvyUWw.js",
+  "ctx": "-dt5ytf sx-1jnr06f`,children:[(0,J.jsx)(L,{variant:`miniPlus`,color:`labelMuted`,sx:Ns.sectionHeader,children:`Built-in presets`}),(0,J.jsx)(`div`,{className:`sx-78zum5 sx-dt5ytf sx-195vfkc`,children:rs.map(e=>{let t=e.i",
+  "new_chunk": false
+ },
+ {
+  "text": "Saved presets",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-_zFvyUWw.js",
+  "ctx": "-1jnr06f sx-r9ek0c`,children:[(0,J.jsx)(L,{variant:`miniPlus`,color:`labelMuted`,sx:Ns.sectionHeader,children:`Saved presets`}),(0,J.jsx)(`div`,{className:`sx-78zum5 sx-dt5ytf sx-195vfkc`,children:a.map(e=>{let t=e.id===",
+  "new_chunk": false
+ },
+ {
+  "text": "Update preset",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-_zFvyUWw.js",
+  "ctx": "oe&&ae&&p.mode===`closed`?(0,J.jsx)(V,{variant:`secondary`,size:`small`,disabled:!d.trim(),onClick:I,children:`Update preset`}):null,p.mode===`closed`?(0,J.jsx)(V,{variant:`borderless`,size:`small`,icon:(0,J.jsx)(vo,{}),",
+  "new_chunk": false
+ },
+ {
+  "text": "Save preset",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-_zFvyUWw.js",
+  "ctx": "`?(0,J.jsx)(V,{variant:`borderless`,size:`small`,icon:(0,J.jsx)(vo,{}),disabled:!d.trim(),onClick:le,children:`Save preset`}):null]}),(0,J.jsxs)(V,{variant:`primary`,size:`small`,disabled:j||!d.trim(),onClick:se,children",
+  "new_chunk": false
+ },
+ {
+  "text": "Retry check",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-_zFvyUWw.js",
+  "ctx": "abled:j||!d.trim(),onClick:se,children:[(0,J.jsx)(`span`,{children:D?`Running`:O?`Needs input`:k?`Checking`:A?`Retry check`:`Run QA`}),j?null:(0,J.jsx)(`span`,{className:`sx-16vho4v sx-f9vgkq sx-167xe44`,children:As})]})",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,group:R,image:null,skipFilterScoring:!0,actionVerb:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/ProjectDetailComponents.js",
+  "ctx": "ting:{hoist:!0},subActions:()=>[{name:`Set channel name to `,detail:e=>e.searchInput?`#${e.searchInput.trim()}`:void 0,group:R,image:null,skipFilterScoring:!0,actionVerb:`Set`,hideInMenuRoot:!0,applicable:e=>!!e.searchIn",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,E,j?ka.resolutionText[j]:void 0,r?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestHeader.js",
+  "ctx": "ldren.count(e=>!e.isClone),A=a||t.isResolved||r?``:Vd.bodyExcerpt(t.bodyData),j=ka.resolution(t),M=[T,w?`${w}/`:void 0,E,j?ka.resolutionText[j]:void 0,r?`Outdated`:void 0,k>0?Un(`reply`,k):void 0].concrete().join(`, `),N",
+  "new_chunk": false
+ },
+ {
+  "text": "):void 0,disableDrag:!0,tooltipOverride:D?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestSecondaryHeader.js",
+  "ctx": "ationProps:Gs,keyboardShortcut:`2`,copiedLabel:`Guide`,state:ue,tooltipLabel:`guide`,onClick:m?e=>_e(e,`review`):void 0,disableDrag:!0,tooltipOverride:D?`Generating guided review…`:void 0,labelContent:O}),(0,q.jsx)(Hr,{p",
+  "new_chunk": false
+ },
+ {
+  "text": "Show sync error",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/IssueCommentsAndHistory.js",
+  "ctx": ".syncWarningTrigger,children:(0,L.jsx)(Yr,{size:`small`,variant:`muted`,\"aria-label\":p?`Show ${p} sync error`:`Show sync error`,sx:Oo.syncWarning,onClick:e=>{e.stopPropagation(),u?.reveal(d)},children:(0,L.jsx)(vi,{size:",
+  "new_chunk": false
+ },
+ {
+  "text": ",actorIdOrApplicationName:Ge.triageAutopilotActorKey,history:void 0,type:s?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/IssueCommentsAndHistory.js",
+  "ctx": "]}):(0,L.jsx)(nc,{issue:e});return{id:o,date:i?new Date(i):t.updatedAt,url:`${Ct(e)}#${kt({historyEntryId:o})}`,actorIdOrApplicationName:Ge.triageAutopilotActorKey,history:void 0,type:s?`triage-autopilot-failed`:`triage-",
+  "new_chunk": false
+ },
+ {
+  "text": ",id:_,date:e.createdAt,history:void 0,actorIdOrApplicationName:(h?n?.id:m?.id)||n?.id||(e.sourceMetadata?Ce(e.sourceMetadata):void 0),url:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/IssueCommentsAndHistory.js",
+  "ctx": "=v!=null&&dt(v)&&v.agentAutomationRunMetadata==null?(0,L.jsx)(Ea,{metadata:v}):null;return{type:`issue-created`,id:_,date:e.createdAt,history:void 0,actorIdOrApplicationName:(h?n?.id:m?.id)||n?.id||(e.sourceMetadata?Ce(e",
+  "new_chunk": false
+ },
+ {
+  "text": "&&f!=null?s.current?.getBoundingClientRect().right:void 0,E=T==null?J.mainPageMargin:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/DiffChatSidebar.js",
+  "ctx": "eRef(null),b=Z.useRef(null),x=Z.useRef(null),S=Z.useRef(null),C=Z.useRef(``),{visibility:w}=h,T=a&&w!==`closed`&&f!=null?s.current?.getBoundingClientRect().right:void 0,E=T==null?J.mainPageMargin:`calc(100vw - ${T}px)`,D",
+  "new_chunk": false
+ },
+ {
+  "text": "Could not keep a rejected update as a draft",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-SLSxLaJD.js",
+  "ctx": "|J(),_.setLastUsedUpdateParentModel(H),l?.(i)}).catch(()=>{se.upsertDraftForModel(H,n,o,w).catch(e=>{ie.error(`Could not keep a rejected update as a draft`,e)}),W.current?.key===U&&(W.current={key:U,confirm:!0}),fe.curre",
+  "new_chunk": false
+ },
+ {
+  "text": ":e.kind===f.mcpServerConnection||e.kind===f.integrationConnection?e.connectedIntegrationId?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/IssueDetailsPaneSidebar.js",
+  "ctx": "rkdown:t}]:[]}function aa(e){return e.kind===f.localAgentSetup?e.completed?void 0:`Set up a local coding agent`:e.kind===f.mcpServerConnection||e.kind===f.integrationConnection?e.connectedIntegrationId?void 0:`Needs a co",
+  "new_chunk": false
+ },
+ {
+  "text": "Show dismissed signals",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-MHqb32q-.js",
+  "ctx": "{align:`center`,justify:`space-between`,children:[(0,Q.jsx)(zi.Label,{htmlFor:`showDismissedSignals`,children:`Show dismissed signals`}),(0,Q.jsx)(ci,{id:`showDismissedSignals`,checked:t.showDismissed,onChange:()=>t.togg",
+  "new_chunk": false
+ },
+ {
+  "text": "Could not load dismissed signals",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-MHqb32q-.js",
+  "ctx": "ariant:`secondary`,onClick:()=>{t.store.invalidateRejectedHydrations(),u(e=>e+1)},children:`Retry`}),children:`Could not load dismissed signals`})}):p===`loading`?(0,Q.jsx)(U,{variant:`small`,color:`labelMuted`,children:",
+  "new_chunk": false
+ },
+ {
+  "text": "Loading dismissed signals…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-MHqb32q-.js",
+  "ctx": "`Could not load dismissed signals`})}):p===`loading`?(0,Q.jsx)(U,{variant:`small`,color:`labelMuted`,children:`Loading dismissed signals…`}):void 0,h=vn.build(t,{includeDismissed:p===`loaded`}),g=Wt.hasThemes(h,t);return",
+  "new_chunk": false
+ },
+ {
+  "text": "Could not load signals",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-MHqb32q-.js",
+  "ctx": "=`loading`})},{fallback:e=>(0,Q.jsx)(Rs,{project:e.project}),hydrationErrorFallback:{action:`showError`,title:`Could not load signals`,actions:[`retry`]}}),Rs=L(function(e){let t=ri(),n=un(),r=Z.useMemo(()=>new Ps(t,{use",
+  "new_chunk": false
+ },
+ {
+  "text": ",onChange:i,onBlur:a,onEscapeExit:s,onPaste:oe,onSubmit:j?M:void 0,size:u,readonly:f,autoFocus:E,maxLength:_.maxTitleLength,propertyName:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-et_JYY8p.js",
+  "ctx": "})})}),(0,J.jsx)(He,{ref:n,nextInputRef:r,value:P.title,placeholder:A??`Issue title`,\"aria-label\":`Issue title`,onChange:i,onBlur:a,onEscapeExit:s,onPaste:oe,onSubmit:j?M:void 0,size:u,readonly:f,autoFocus:E,maxLength:_.",
+  "new_chunk": false
+ },
+ {
+  "text": ",onSidebarClosed:i?void 0:xe,sidebarResizerGap:z?bi:0,sidebarLabel:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-Be6yBsVj.js",
+  "ctx": "o:1,mainContentMinWidth:_i,onSidebarResize:P||i?void 0:E,sidebarAutoSnap:te,sidebarResizeDoubleClickWidth:`max`,onSidebarClosed:i?void 0:xe,sidebarResizerGap:z?bi:0,sidebarLabel:`${n} item`,sidebarCloseFocusRef:i?void 0:",
+  "new_chunk": false
+ },
+ {
+  "text": "Reconnecting to the worker…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AgentsChannelTerminal.js",
+  "ctx": ";if(e instanceof s||e instanceof d||e instanceof p||e instanceof _){this.onStateChange({kind:`sizing`,message:`Reconnecting to the worker…`}),this.scheduleReconnect(n);return}this.onStateChange({kind:`error`,errorKind:`e",
+  "new_chunk": false
+ },
+ {
+  "text": ",children:k.exitCode===void 0||k.exitCode===0?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/AgentsChannelTerminal.js",
+  "ctx": "iant:`regularPlus`,color:`labelTitle`,children:`Shell exited`}),(0,Q.jsx)(m,{variant:`small`,color:`labelMuted`,children:k.exitCode===void 0||k.exitCode===0?`The shell closed`:`The shell exited with code ${k.exitCode}`})",
+  "new_chunk": false
+ },
+ {
+  "text": ",children:u===void 0?i:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-s_EDiNdG.js",
+  "ctx": "n}=e,{label:i,scope:u}=t;if(u===void 0||typeof u==`string`)return(0,f.jsx)(r,{variant:`mini`,color:`labelMuted`,children:u===void 0?i:`${i} for ${u}`});let d=`${u.length} ${u.length===1?`repo`:`repos`}`;return(0,f.jsxs)(",
+  "new_chunk": false
+ },
+ {
+  "text": "The Recently triaged lookup builds its own request and has no view preferences",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TriagePage.js",
+  "ctx": "tate;e&&!e.isTriage&&!t.has(n.id)&&(this.addModelToResults(n),t.add(n.id))}}get viewPreferences(){throw Error(`The Recently triaged lookup builds its own request and has no view preferences`)}computeFilters(){return{base",
+  "new_chunk": false
+ },
+ {
+  "text": "Marked as duplicate of",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TriagePage.js",
+  "ctx": "t}=e,{issue:n,decision:r,isReversed:i,isReadOnly:a,unmark:o,dismiss:s}=t,c=r===`accepted`,l=c?i?`Original of`:`Marked as duplicate of`:`Mark as duplicate of`;return(0,Z.jsx)(Br,{step:{label:l,subject:(0,Z.jsx)(Ir,{model:",
+  "new_chunk": false
+ },
+ {
+  "text": "Mark as duplicate of",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TriagePage.js",
+  "ctx": "isReversed:i,isReadOnly:a,unmark:o,dismiss:s}=t,c=r===`accepted`,l=c?i?`Original of`:`Marked as duplicate of`:`Mark as duplicate of`;return(0,Z.jsx)(Br,{step:{label:l,subject:(0,Z.jsx)(Ir,{model:n}),subjectIsControl:!0,r",
+  "new_chunk": false
+ },
+ {
+  "text": "Answer in chat…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TriagePage.js",
+  "ctx": ",e,{issueDisplayModes:!0});if(i===void 0)return{preview:_.map((e,t)=>(0,Z.jsx)(Br,{step:{...t<h.length?{label:`Answer in chat…`,detail:v(e.text)}:{label:`Ask on issue…`,detail:`“${v(e.text)}”`,tooltip:`You can edit this ",
+  "new_chunk": false
+ },
+ {
+  "text": "Ask on issue…",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TriagePage.js",
+  "ctx": "turn{preview:_.map((e,t)=>(0,Z.jsx)(Br,{step:{...t<h.length?{label:`Answer in chat…`,detail:v(e.text)}:{label:`Ask on issue…`,detail:`“${v(e.text)}”`,tooltip:`You can edit this before posting`},wrapsDetail:!0,run:()=>a(t",
+  "new_chunk": false
+ },
+ {
+  "text": "Ask on issue",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TriagePage.js",
+  "ctx": "Justify:`flex-end`,children:[D(u),(0,Z.jsx)(yn,{minNumRows:2,maxNumRows:6,children:(0,Z.jsx)(Xr,{\"aria-label\":`Ask on issue`,autoFocusAtEnd:!0,content:O,onChange:s,metadata:Tt(e),onReadyStateChange:l,readonly:u||!!e.isRe",
+  "new_chunk": false
+ },
+ {
+  "text": "Failed to load triage investigation session",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TriagePage.js",
+  "ctx": "e())Ke.openInBackground(se,$(e))}},[se,n,u,d]);let ce=X.useCallback(e=>{a.hydrateModel(R,e).catch(t=>{V.error(`Failed to load triage investigation session`,t,{agentSessionId:e})})},[a]),le=X.useMemo(()=>m?{runId:m,showSe",
+  "new_chunk": false
+ },
+ {
+  "text": "Could not load the investigation",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TriagePage.js",
+  "ctx": ",agent:v?(0,Z.jsxs)(gt,{auto:!0,column:!0,center:!0,gap:12,children:[(0,Z.jsx)(B,{color:`labelMuted`,children:`Could not load the investigation`}),(0,Z.jsxs)(gt,{center:!0,gap:8,children:[(0,Z.jsx)(J,{variant:`secondary`",
+  "new_chunk": false
+ },
+ {
+  "text": "Start a new chat",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/TriagePage.js",
+  "ctx": "children:`Retry`}),be&&(0,Z.jsx)(J,{variant:`secondary`,size:`small`,onClick:()=>oe(it.newChat(a,n)),children:`Start a new chat`})]})]}):(0,Z.jsx)(at,{noPadding:!1})});let xe=e=>(0,Z.jsx)(Tn.Provider,{value:l!==void 0,ch",
+  "new_chunk": false
+ },
+ {
+  "text": ",disableScrollPositionRestoration:D,railSection:D||f?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-LCUr5TGg.js",
+  "ctx": "gStart:0,itemComponent:hr,stickyHeaderLevels:1,scrollRestorationId:D?`${m}-preview`:`${m}-${v.state?.tabId??0}`,disableScrollPositionRestoration:D,railSection:D||f?void 0:`reviews`,disableMinWidth:D,disableSelection:D,pe",
+  "new_chunk": false
+ },
+ {
+  "text": ",\"aria-expanded\":N,\"aria-controls\":N?s:void 0,\"aria-activedescendant\":L?je(s,L):void 0,autoComplete:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/DocumentShareContentShouldBeLazyLoaded.js",
+  "ctx": ".id)),(0,q.jsx)(`input`,{id:_e,type:`text`,role:`combobox`,\"aria-label\":`Add people`,\"aria-autocomplete\":`list`,\"aria-expanded\":N,\"aria-controls\":N?s:void 0,\"aria-activedescendant\":L?je(s,L):void 0,autoComplete:`off`,spe",
+  "new_chunk": false
+ },
+ {
+  "text": ",description:n?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/IntegrationSettingsPage.js",
+  "ctx": "Focus:`#branch-format-control`});e!==void 0&&i(e)};return(0,Z.jsx)(Dt,{id:`branch-format`,title:`Branch format`,description:n?void 0:`Example: ${r}`,footer:n?(0,Z.jsxs)(J,{column:!0,gap:2,children:[(0,Z.jsx)(L,{variant:`",
+  "new_chunk": false
+ },
+ {
+  "text": "Failed to recover an edit from a closed tab",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-IJ3ViUcU.js",
+  "ctx": ",this.handoff&&e.requestId<0))e.type===`error`&&this.currentState===`connected`&&this.options.onLog?.(`error`,`Failed to recover an edit from a closed tab`,{message:e.message});else for(let t of Array.from(this.sessionLi",
+  "new_chunk": false
+ },
+ {
+  "text": "The legacy database returned a row without an id",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/ShadowSync.js",
+  "ctx": "|!await p(n))return;let i=await r.loadModelDataPage(n,t);if(i&&!i.every(e=>typeof e.id==`string`))throw Error(`The legacy database returned a row without an id`);return i},rowsByIds:(e,t)=>u(t,t=>r.loadModelDataForDebug(",
+  "new_chunk": false
+ },
+ {
+  "text": "The shadow socket could not confirm its connection",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/ShadowSync.js",
+  "ctx": "&e.status?.connection===`connected`&&this.mirror.attach(t)},()=>{e===this.session&&!this.isStopped&&this.fail(`The shadow socket could not confirm its connection`,`connection`)})}bothConnected(){return this.legacyConnect",
+  "new_chunk": false
+ },
+ {
+  "text": "A database became unavailable during the scan",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-FPWlBJdU.js",
+  "ctx": "at(-1)?.id:void 0,!0):!1}async refill(){if(!this.hasRows&&this.after!==void 0&&!await this.read())throw Error(`A database became unavailable during the scan`)}takeThrough(e){let t=this.rows,n=e===void 0?-1:t.findIndex(t=",
+  "new_chunk": false
+ },
+ {
+  "text": "A newer build took over the sync engine",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-FPWlBJdU.js",
+  "ctx": "=t&&(c=e,s?.resolve(),this.health.didFailConnection(e))}),n?.onSuperseded?.(()=>{this.readiness===t&&(c=Error(`A newer build took over the sync engine`),s?.resolve(),this.health.didSupersede())}),n?.onReconnected?.(()=>{",
+  "new_chunk": false
+ },
+ {
+  "text": "Invalid packed row header",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-uirWuuS5.js",
+  "ctx": ")n=Math.imul(n^e[r],16777619);return n}static decode(t){if(!(t instanceof Uint8Array)||t.length<P)throw Error(`Invalid packed row header`);let r=new DataView(t.buffer,t.byteOffset,t.byteLength),i=r.getUint32(4,!0),a=r.ge",
+  "new_chunk": true
+ },
+ {
+  "text": "Invalid packed row metadata",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-uirWuuS5.js",
+  "ctx": "(t.subarray(a,o)));if(!Array.isArray(s)||s.length!==2||!Array.isArray(s[0])||!Array.isArray(s[1]))throw Error(`Invalid packed row metadata`);let[c,l]=s;if(c.length>F||c.length*i*4>a-P||c.some(e=>typeof e!=`string`||e===`",
+  "new_chunk": true
+ },
+ {
+  "text": "Invalid packed row fields",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-uirWuuS5.js",
+  "ctx": "h>F||c.length*i*4>a-P||c.some(e=>typeof e!=`string`||e===`__proto__`)||new Set(c).size!==c.length)throw Error(`Invalid packed row fields`);let u=[],d=P,f=0,p=o,m=``,h=o,g=()=>{if(d>=a)throw Error(`Missing packed row valu",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,value:o,placeholder:L?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CodingAgentSettingsPage.js",
+  "ctx": "ols\":`coding-environment-create-results`,\"aria-activedescendant\":ce>=0?`coding-environment-create-result-${ce}`:void 0,value:o,placeholder:L?`Search ${L} repositories…`:`Search repositories…`,stretched:!0,onChange:e=>{s(",
+  "new_chunk": false
+ },
+ {
+  "text": "Jira connection needs",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-LOsVs-FX.js",
+  "ctx": "eys()].filter(e=>!!e.authError);o.length>0&&r.push({kind:`workspaceAuth`,integrations:o,title:`${o.length===1?`Jira connection needs`:`Jira connections need`} to be reconnected${i(o)}`,description:`Issues in ${p(`project",
+  "new_chunk": false
+ },
+ {
+  "text": "Jira connections need",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-LOsVs-FX.js",
+  "ctx": "hError);o.length>0&&r.push({kind:`workspaceAuth`,integrations:o,title:`${o.length===1?`Jira connection needs`:`Jira connections need`} to be reconnected${i(o)}`,description:`Issues in ${p(`project`,a(o))} can’t sync with",
+  "new_chunk": false
+ },
+ {
+  "text": "Personal Jira accounts need to reconnect",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-LOsVs-FX.js",
+  "ctx": "catedNote:p}}static formatGroupTitle(e){return e.category===f.personalPermission&&e.requiresPersonalReconnect?`Personal Jira accounts need to reconnect`:e.category===f.personalPermission||e.category===f.workspacePermissi",
+  "new_chunk": false
+ },
+ {
+  "text": "Your personal Jira connection is active again and ready to retry",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-LOsVs-FX.js",
+  "ctx": "rson`,t.count);if(e.requiresPersonalReconnect)return{title:`${a} reconnected Jira`,description:t.kind===`you`?`Your personal Jira connection is active again and ready to retry`:t.kind===`person`?`Their personal Jira conn",
+  "new_chunk": false
+ },
+ {
+  "text": "Their personal Jira connections are active again and ready to retry",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-LOsVs-FX.js",
+  "ctx": "ain and ready to retry`:t.kind===`person`?`Their personal Jira connection is active again and ready to retry`:`Their personal Jira connections are active again and ready to retry`};let o=I(a,e.target,n);return e.required",
+  "new_chunk": false
+ },
+ {
+  "text": "Your Jira account needs",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-LOsVs-FX.js",
+  "ctx": "and ready to retry`};let o=I(a,e.target,n);return e.requiredPermission?{title:o,description:`${t.kind===`you`?`Your Jira account needs`:t.kind===`person`?`Their Jira account needs`:`Their Jira accounts need`} the ${e.req",
+  "new_chunk": false
+ },
+ {
+  "text": "Their Jira account needs",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-LOsVs-FX.js",
+  "ctx": "eturn e.requiredPermission?{title:o,description:`${t.kind===`you`?`Your Jira account needs`:t.kind===`person`?`Their Jira account needs`:`Their Jira accounts need`} the ${e.requiredPermission} permission${U(i)}`}:{title:",
+  "new_chunk": false
+ },
+ {
+  "text": "Their Jira accounts need",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-LOsVs-FX.js",
+  "ctx": "{title:o,description:`${t.kind===`you`?`Your Jira account needs`:t.kind===`person`?`Their Jira account needs`:`Their Jira accounts need`} the ${e.requiredPermission} permission${U(i)}`}:{title:o}}static formatPersonalRec",
+  "new_chunk": false
+ },
+ {
+  "text": "Build, preview, and test changes in the cloud from an issue or chat with Workbench",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkbenchSetupPage.js",
+  "ctx": "en:`Open Reviews`})}):(0,A.jsx)(T,{workbenchIntro:M}):t===`code`?(0,A.jsx)(D,{title:`Linear Code`,description:`Build, preview, and test changes in the cloud from an issue or chat with Workbench`,image:g,docsUrl:i,setupAc",
+  "new_chunk": false
+ },
+ {
+  "text": "Orchestrate local Claude Code and Codex sessions from your Workbench too",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkbenchSetupPage.js",
+  "ctx": "x)(C,{label:`Enabled`}):(0,A.jsx)(b,{...I}),features:N},`code`):(0,A.jsx)(D,{title:`Local agents`,description:`Orchestrate local Claude Code and Codex sessions from your Workbench too`,image:m,docsUrl:i,setupAction:L?(0,",
+  "new_chunk": false
+ },
+ {
+  "text": ":s&&t.inheritProjectStatuses&&!t.organization.canAccess(_.teamProjectStatuses)?ne.availabilityMessageForFeature(_.teamProjectStatuses):void 0,title:i>0?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/SetParentTeamForm.js",
+  "ctx": "ffectiveHierarchySettings.requireProjectStatusInheritance?`The parent team requires project status inheritance`:s&&t.inheritProjectStatuses&&!t.organization.canAccess(_.teamProjectStatuses)?ne.availabilityMessageForFeatu",
+  "new_chunk": false
+ },
+ {
+  "text": "Dedicated sandbox",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/ReviewCategorySettingsPage.js",
+  "ctx": "pportsFastMode(e,x.geographyForCellName(l)))),d=a&&!u.includes(a),p=[a&&(d?`Model unavailable`:P.label(a)),o&&`Dedicated sandbox`].filter(Boolean).join(` · `);return(0,L.jsxs)(`details`,{children:[(0,L.jsxs)(`summary`,{c",
+  "new_chunk": false
+ },
+ {
+  "text": "Advanced settings",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/ReviewCategorySettingsPage.js",
+  "ctx": "` · `);return(0,L.jsxs)(`details`,{children:[(0,L.jsxs)(`summary`,{className:`sx-1urcx1m sx-od5an3`,children:[`Advanced settings`,p&&(0,L.jsxs)(`span`,{className:`sx-1diwwjn sx-d5ldbw`,children:[` `,p]})]}),(0,L.jsxs)(O,",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,S=x??(b&&I.hasStateFilter(e.issueFilter)?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-kMSXFEmK.js",
+  "ctx": "r time`:b&&I.hasStateFilter(v)?`Change the chart’s Review filter to Any or remove it to chart issues over time`:void 0,S=x??(b&&I.hasStateFilter(e.issueFilter)?`Save the dashboard’s Review filter changes before saving th",
+  "new_chunk": false
+ },
+ {
+  "text": "Invalid row page request",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WebEngineHost.js",
+  "ctx": "ame(t))}async getRowPage(t,n){if(!this.schema.model(t)||!Number.isSafeInteger(n.limit)||n.limit<1)throw Error(`Invalid row page request`);if(!this.connection.getPage)throw Error(`Storage does not support paged reads`);re",
+  "new_chunk": false
+ },
+ {
+  "text": "Storage does not support paged reads",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WebEngineHost.js",
+  "ctx": "feInteger(n.limit)||n.limit<1)throw Error(`Invalid row page request`);if(!this.connection.getPage)throw Error(`Storage does not support paged reads`);return await this.written(),(await this.connection.getPage(e.storeName",
+  "new_chunk": false
+ },
+ {
+  "text": "When a parent document is filtered out or in another group, still show it dimmed to keep the hierarchy",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-dEHdQorT.js",
+  "ctx": ",G.jsx)(j,{id:i,children:di}),(0,G.jsx)(Xt,{id:r,\"aria-describedby\":i,onChange:o,checked:a,small:!0})]})}),di=`When a parent document is filtered out or in another group, still show it dimmed to keep the hierarchy`,fi=cl",
+  "new_chunk": false
+ },
+ {
+  "text": "The SubLinear database was closed",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/Sync2PostIndexWorker.js",
+  "ctx": "is.db.onError(e=>{t=e instanceof rs&&e.reason===`removed`}),r=this.db.onClose(()=>{this.closed||e(t?`deleted`:`The SubLinear database was closed`)});return()=>{n(),r()}}close(){this.closed||(this.closed=!0,this.writing.t",
+  "new_chunk": true
+ },
+ {
+  "text": ",children:i?xe(new Date(d)):",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PageDetailPage.js",
+  "ctx": "(I,{variant:`mini`,color:`labelFaint`,children:xe(new Date(u))}),(0,G.jsx)(I,{variant:`mini`,color:`labelFaint`,children:i?xe(new Date(d)):`Now`})]})]}),(0,G.jsx)(`figcaption`,{className:`sx-78zum5`,children:(0,G.jsxs)(I",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,P=m.hasPermission(u.workspaceSettings),F=P&&!M&&!D,R=F&&n.title.trim().length>0,z=A?A.getTime()+se:void 0,B=z===void 0?0:Math.max(0,Math.ceil((z-Date.now())/d.MINUTE)),V=B>0,W=!P||D!==void 0,G=V?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceAnnouncementComposerSettingsPage.js",
+  "ctx": "0:n.sentAt,M=!!A,N=n.recalledAt?`Revoked ${h(n.recalledAt,{omitSeconds:!0})}`:A?`Sent ${h(A,{omitSeconds:!0})}`:void 0,P=m.hasPermission(u.workspaceSettings),F=P&&!M&&!D,R=F&&n.title.trim().length>0,z=A?A.getTime()+se:vo",
+  "new_chunk": false
+ },
+ {
+  "text": "Reconnect Jira in your Connected accounts settings",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": "entenceCopy(e):void 0;return n&&!t.includes(n)?n:void 0}function ze(e,t){return e.length===1?e[0].user.id===t?`Reconnect Jira in your Connected accounts settings`:`They can reconnect Jira in their Connected accounts sett",
+  "new_chunk": true
+ },
+ {
+  "text": "They can reconnect Jira in their Connected accounts settings",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": " 0}function ze(e,t){return e.length===1?e[0].user.id===t?`Reconnect Jira in your Connected accounts settings`:`They can reconnect Jira in their Connected accounts settings`:`Each person can reconnect Jira in their Connec",
+  "new_chunk": true
+ },
+ {
+  "text": "Each person can reconnect Jira in their Connected accounts settings",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": "nect Jira in your Connected accounts settings`:`They can reconnect Jira in their Connected accounts settings`:`Each person can reconnect Jira in their Connected accounts settings`}function Be(e,t){let n=t.getTeam(e.team.",
+  "new_chunk": true
+ },
+ {
+  "text": "You aren't connected to Jira",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": "Ve(e){return e.personalConnectionStatus===S.disconnected}function He(e){switch(e.kind){case`you`:return{title:`You aren't connected to Jira`,cause:`Reconnecting Jira retries your changes, but may not fix every error`};ca",
+  "new_chunk": true
+ },
+ {
+  "text": "Reconnecting Jira retries your changes, but may not fix every error",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": "us===S.disconnected}function He(e){switch(e.kind){case`you`:return{title:`You aren't connected to Jira`,cause:`Reconnecting Jira retries your changes, but may not fix every error`};case`person`:return{title:`${e.name} is",
+  "new_chunk": true
+ },
+ {
+  "text": "Grouped by cause across Jira projects",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": "ull;let _=o===void 0?g.rows[0]?.id:o,v=e=>s(e===_?null:e);return(0,W.jsxs)(A,{title:`Sync errors`,description:`Grouped by cause across Jira projects`,children:[g.rows.length>0?(0,W.jsx)(k,{children:g.rows.map(e=>(0,W.jsx",
+  "new_chunk": true
+ },
+ {
+  "text": "Retrying failed sync updates",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": ".current?.focus())},children:`Retry`})}),o.isRetrying?(0,W.jsx)(M,{as:`span`,sx:[K.retryItem,K.spinner],title:`Retrying failed sync updates`,noAriaLabel:!0,children:(0,W.jsx)(me,{variant:`pong`,color:`labelMuted`,\"aria-h",
+  "new_chunk": true
+ },
+ {
+  "text": "Affected projects",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": "})]})}function Ye(e){let{id:t,row:n,grouping:r,onGroupingChange:i}=e,a=n.projects.length>0?(0,W.jsx)(G,{label:`Affected projects`,items:n.projects}):null,o=n.teams.length>0?(0,W.jsx)(G,{label:`Affected teams`,items:n.tea",
+  "new_chunk": true
+ },
+ {
+  "text": "Affected teams",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": "length>0?(0,W.jsx)(G,{label:`Affected projects`,items:n.projects}):null,o=n.teams.length>0?(0,W.jsx)(G,{label:`Affected teams`,items:n.teams}):null;return(0,W.jsxs)(`div`,{id:t,className:`sx-78zum5 sx-dt5ytf sx-1v2ro7d s",
+  "new_chunk": true
+ },
+ {
+  "text": "Affected people",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": "`,children:(0,W.jsx)(ue,{})}),(0,W.jsx)(`span`,{children:n.fix})]}):null,n.people.length>0?(0,W.jsx)(G,{label:`Affected people`,items:n.people}):null,a&&o?(0,W.jsx)(j,{size:`small`,value:r,onValueChange:e=>i(e===`teams`?",
+  "new_chunk": true
+ },
+ {
+  "text": "Group by",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": "-dt5ytf sx-167g77z`,children:[(0,W.jsx)(`div`,{className:`sx-78zum5`,children:(0,W.jsxs)(j.List,{\"aria-label\":`Group by`,children:[(0,W.jsx)(j.Trigger,{value:`projects`,children:`Projects`}),(0,W.jsx)(j.Trigger,{value:`t",
+  "new_chunk": true
+ },
+ {
+  "text": "No synced Jira projects",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": "SyncErrors:r.affectedProjectCount>0,reportState:o,retryState:s})]}):(0,W.jsx)(k,{children:(0,W.jsx)(ce,{title:`No synced Jira projects`})})})});Z.displayName=`JiraSyncHealthPage`;function pt(e){let{at:t}=e,[n,r]=R.useSta",
+  "new_chunk": true
+ },
+ {
+  "text": "Retry failed sync updates across all projects",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": ":[(0,W.jsx)(C,{role:`status`,children:t.isRetrying?`Retrying failed sync updates`:null}),n?(0,W.jsx)(M,{title:`Retry failed sync updates across all projects`,noAriaLabel:!0,children:t.isRetryingAll?(0,W.jsx)(O,{variant:`",
+  "new_chunk": true
+ },
+ {
+  "text": "Open Jira settings",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": "escription:!0,description:t.description,action:i?(0,W.jsx)(ve,{variant:`secondary`,size:`small`,to:n,children:`Open Jira settings`}):void 0,children:t.title})});function gt(e){let{summary:t}=e;return(0,W.jsxs)(`div`,{cla",
+  "new_chunk": true
+ },
+ {
+  "text": "Issues with sync errors",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": "W.jsxs)(`div`,{className:`sx-rvj5dj sx-1fcpwcf sx-11iji8z sx-1v2ro7d sx-1nuxya2`,children:[(0,W.jsx)(Q,{label:`Issues with sync errors`,value:t.erroredIssueCount,caption:T(`linked issue`,t.linkedIssueCount),emphasized:!0",
+  "new_chunk": true
+ },
+ {
+  "text": "Projects affected",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/JiraSyncHealthPage.js",
+  "ctx": "rs`,value:t.erroredIssueCount,caption:T(`linked issue`,t.linkedIssueCount),emphasized:!0}),(0,W.jsx)(Q,{label:`Projects affected`,value:t.affectedProjectCount,caption:`of ${d(t.syncingProjectCount)} syncing`}),(0,W.jsx)(",
+  "new_chunk": true
+ },
+ {
+  "text": ",x=t.isLinearAgentAccessible,ee=ve(M.workspaceManagedSettingsV1)&&r,S=t.agentAutomationEnabled?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkflowAgentAutomationSettingsPage.js",
+  "ctx": "geCredits(e),v=`loops-settings-usage-summary:${t.id}:${e.timezone??`UTC`}:${e.settings.firstDayOfWeekAsNumber}`,x=t.isLinearAgentAccessible,ee=ve(M.workspaceManagedSettingsV1)&&r,S=t.agentAutomationEnabled?void 0:`Requir",
+  "new_chunk": false
+ },
+ {
+  "text": "Create with agent",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/EditorComponent.js",
+  "ctx": ",subActions:(t,r)=>{let i=r.trim().length>0,a=vc(_c(t.store),r),o={id:`slash-interactive-widget-create`,title:`Create with agent`,keywords:[`create`,`new`,`agent`],image:(0,Q.jsx)(nr,{}),actionType:`execute`,score:1,sort",
+  "new_chunk": false
+ },
+ {
+  "text": "Recent widgets",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/EditorComponent.js",
+  "ctx": "{store:t},n)=>{xc(t,e,n.state)}};return i?[...a,o]:[o,...a.map((e,t)=>t===0?{...e,dividerAbove:!0,headerAbove:`Recent widgets`}:e)]}}}function gc(e){return Ce.isEnabled(Ce.codeWidgets)&&G(e.state.schema,`code_widget`)&&!",
+  "new_chunk": false
+ },
+ {
+  "text": "Couldn’t add widget",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/EditorComponent.js",
+  "ctx": "nodes.code_widget;if(!a||!s||o===void 0||!t.editable){i&&t.dispatch(uc.finishing(t.state.tr,r)),new k(j.error,`Couldn’t add widget`,`Please try again`).show();return}let c=s.create({id:_(),assetUrl:a.assetUrl,version:a.v",
+  "new_chunk": false
+ },
+ {
+  "text": "Couldn’t start widget request",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/EditorComponent.js",
+  "ctx": "focus()}async function xc(e,t,n){let r=e.findById(Ee,t);r&&await _r.prefillCreation(e,r,Sc(n))||new k(j.error,`Couldn’t start widget request`,`Make sure the chat is ready and try again`).show()}function Sc(e){let{doc:t,s",
+  "new_chunk": false
+ },
+ {
+  "text": "Make sure the chat is ready and try again",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/EditorComponent.js",
+  "ctx": "{let r=e.findById(Ee,t);r&&await _r.prefillCreation(e,r,Sc(n))||new k(j.error,`Couldn’t start widget request`,`Make sure the chat is ready and try again`).show()}function Sc(e){let{doc:t,selection:n}=e,r=A.bodyStart(t),i",
+  "new_chunk": false
+ },
+ {
+  "text": ",primaryAction:r?ce:void 0,primaryActionTargets:r?[t]:void 0,primaryActionOpenInLargeMenu:!0,secondaryAction:a?ye:void 0,secondaryActionTargets:a?[t]:void 0,secondaryLabel:a?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/ReleasePage.js",
+  "ctx": ")(gt,{}),title:t.name,paragraphs:[a?`All issues in this release are archived`:n],primaryLabel:r?`Add issues`:``,primaryAction:r?ce:void 0,primaryActionTargets:r?[t]:void 0,primaryActionOpenInLargeMenu:!0,secondaryAction:",
+  "new_chunk": false
+ },
+ {
+  "text": "Keep keyboard previews mounted after the pointer leaves the column",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestStackGuidePage.js",
+  "ctx": ",immediate:!0,position:t>2?`left`:`right`,slideAlongSide:!0,observeMutations:!0,methodsRef:l,skipOptimization:`Keep keyboard previews mounted after the pointer leaves the column`,clickToOpen:y.isPureTouchDevice,onClose:(",
+  "new_chunk": false
+ },
+ {
+  "text": "):void 0,\"aria-labelledby\":t?wt:void 0,className:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PullRequestStackGuidePage.js",
+  "ctx": "div`,{className:`sx-78zum5 sx-dt5ytf sx-1rzw5jd`,children:[(0,q.jsxs)(`section`,{id:t?U.introAnchorId(`summary`):void 0,\"aria-labelledby\":t?wt:void 0,className:`sx-78zum5 sx-dt5ytf sx-1kb72lq sx-euugli`,children:[a?(0,q.",
+  "new_chunk": false
+ },
+ {
+  "text": ",value:Fe,onValueChange:Me,options:Pe,disabledReason:U.canAccess(d.privateTeams)?void 0:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CreateTeamForm.js",
+  "ctx": ",{feature:d.privateTeams,title:`Change team access`,children:(0,R.jsx)(ue,{id:`privateTeam`,title:`Team access`,value:Fe,onValueChange:Me,options:Pe,disabledReason:U.canAccess(d.privateTeams)?void 0:`Your workspace doesn",
+  "new_chunk": false
+ },
+ {
+  "text": "Claude or ChatGPT MCP authentication disabled",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceSecuritySettingsPage.js",
+  "ctx": "raphQLClient,e),a(e),d(e??``),p(!!e),y(null),new m(_.success,e?`Claude or ChatGPT MCP authentication enabled`:`Claude or ChatGPT MCP authentication disabled`).show()}catch(e){new m(_.error,`Could not save Claude or ChatG",
+  "new_chunk": false
+ },
+ {
+  "text": "Could not save Claude or ChatGPT MCP authentication settings",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceSecuritySettingsPage.js",
+  "ctx": "PT MCP authentication enabled`:`Claude or ChatGPT MCP authentication disabled`).show()}catch(e){new m(_.error,`Could not save Claude or ChatGPT MCP authentication settings`,u(e,`Try again or contact support.`)).show()}fi",
+  "new_chunk": false
+ },
+ {
+  "text": "Claude or ChatGPT authentication for MCP",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceSecuritySettingsPage.js",
+  "ctx": "ntication`,value:S,onToggle:k,isLoading:w.isLoading,disabled:w.disabled,disabledReason:w.disabledReason,title:`Claude or ChatGPT authentication for MCP`,description:`Trust an issuer URL from your Claude or ChatGPT organi",
+  "new_chunk": false
+ },
+ {
+  "text": "Trust an issuer URL from your Claude or ChatGPT organization for MCP sign-in",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceSecuritySettingsPage.js",
+  "ctx": "abled:w.disabled,disabledReason:w.disabledReason,title:`Claude or ChatGPT authentication for MCP`,description:`Trust an issuer URL from your Claude or ChatGPT organization for MCP sign-in`}),!r&&b?(0,X.jsx)(V,{children:(",
+  "new_chunk": false
+ },
+ {
+  "text": "Claude or ChatGPT authentication is unavailable. Disable it to remove the saved issuer.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceSecuritySettingsPage.js",
+  "ctx": "n:(0,X.jsxs)(U,{column:!0,gap:4,sx:lt.form,children:[(0,X.jsx)(T,{variant:`small`,color:`labelMuted`,children:`Claude or ChatGPT authentication is unavailable. Disable it to remove the saved issuer.`}),(0,X.jsx)(T,{varia",
+  "new_chunk": false
+ },
+ {
+  "text": "Enter this Linear workspace ID in Claude or ChatGPT",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceSecuritySettingsPage.js",
+  "ctx": "nant ID copied`).show(),disableCopyOnInputClick:!0}),(0,X.jsx)(T,{variant:`small`,color:`labelMuted`,children:`Enter this Linear workspace ID in Claude or ChatGPT`})]})}):null,r&&S?(0,X.jsx)(V,{children:(0,X.jsx)(`form`,",
+  "new_chunk": false
+ },
+ {
+  "text": "Enter a valid Claude or ChatGPT issuer URL",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceSecuritySettingsPage.js",
+  "ctx": "):null,r&&S?(0,X.jsx)(V,{children:(0,X.jsx)(`form`,{onSubmit:e=>{e.preventDefault(),O||(ot.isValid(E)?ne(E):y(`Enter a valid Claude or ChatGPT issuer URL`))},\"aria-label\":`Claude or ChatGPT MCP authentication settings`,c",
+  "new_chunk": false
+ },
+ {
+  "text": "Claude or ChatGPT MCP authentication settings",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceSecuritySettingsPage.js",
+  "ctx": "e=>{e.preventDefault(),O||(ot.isValid(E)?ne(E):y(`Enter a valid Claude or ChatGPT issuer URL`))},\"aria-label\":`Claude or ChatGPT MCP authentication settings`,className:`sx-h8yej3`,children:(0,X.jsxs)(U,{column:!0,gap:12,",
+  "new_chunk": false
+ },
+ {
+  "text": "Could not load Claude or ChatGPT authentication settings. Refresh this page to try again.",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceSecuritySettingsPage.js",
+  "ctx": "a,isSaving:o,claudeIssuer:s}=e,{identityProviderIssuer:c}=e;return t?s.loadFailed?{disabled:!0,disabledReason:`Could not load Claude or ChatGPT authentication settings. Refresh this page to try again.`,isLoading:!1}:r?s.",
+  "new_chunk": false
+ },
+ {
+  "text": "Disable identity provider MCP authentication before using Claude or ChatGPT",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceSecuritySettingsPage.js",
+  "ctx": "provider MCP settings. Refresh this page to try again.`,isLoading:!1}:c.hasIssuer?{disabled:!0,disabledReason:`Disable identity provider MCP authentication before using Claude or ChatGPT`,isLoading:!1}:{disabled:!1,isLoa",
+  "new_chunk": false
+ },
+ {
+  "text": "Document sharing",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceSecuritySettingsPage.js",
+  "ctx": "t:{...et,applicable:()=>!d.isEnabled(d.workspaceManagedSettingsV1)},fileUploads:$,documentSharing:{id:b,title:`Document sharing`,applicable:nt.applicable,items:{manageDocumentSharing:{id:`security-document-sharing`,title",
+  "new_chunk": false
+ },
+ {
+  "text": "Public sharing",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceSecuritySettingsPage.js",
+  "ctx": "Document sharing`,applicable:nt.applicable,items:{manageDocumentSharing:{id:`security-document-sharing`,title:`Public sharing`,description:`Manage who can share documents publicly in Documents settings`,keywords:`share p",
+  "new_chunk": false
+ },
+ {
+  "text": "Manage who can share documents publicly in Documents settings",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceSecuritySettingsPage.js",
+  "ctx": "nt.applicable,items:{manageDocumentSharing:{id:`security-document-sharing`,title:`Public sharing`,description:`Manage who can share documents publicly in Documents settings`,keywords:`share publish public links document ",
+  "new_chunk": false
+ },
+ {
+  "text": "Running work collapsed",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-qMRIfEvx.js",
+  "ctx": "c()=>{!a&&X.isRestored(e,r)&&(X.enable(e),a=!0)},{shouldRestoreLocation:()=>!1}),nn.showUndoToast(n,E.success,`Running work collapsed`,{description:`Turn it off anytime in Display options`})},[c,t,n,i]),_=H.useCallback((",
+  "new_chunk": false
+ },
+ {
+  "text": "Turn it off anytime in Display options",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-qMRIfEvx.js",
+  "ctx": "(e),a=!0)},{shouldRestoreLocation:()=>!1}),nn.showUndoToast(n,E.success,`Running work collapsed`,{description:`Turn it off anytime in Display options`})},[c,t,n,i]),_=H.useCallback(()=>{c===void 0&&(a||l(p),X.recordDismi",
+  "new_chunk": false
+ },
+ {
+  "text": "Keep sections at bottom",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-qMRIfEvx.js",
+  "ctx": "),i&&(0,U.jsxs)(B.Row,{align:`center`,justify:`space-between`,children:[(0,U.jsx)(B.Label,{htmlFor:a,children:`Keep sections at bottom`}),(0,U.jsx)(Tn,{id:a,checked:e.workbenchPinSections,onChange:()=>{e.workbenchPinSect",
+  "new_chunk": false
+ },
+ {
+  "text": "We couldn’t load the authorization page",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/OAuthAuthorizeView.js",
+  "ctx": "loginLayout,ke.disableDraggableRegion],children:kn||Ne?(0,A.jsx)(Se,{title:`Something went wrong`,message:kn??`We couldn’t load the authorization page`,selectableMessage:!0,image:(0,A.jsx)(ye,{size:48}),action:kn?void 0:",
+  "new_chunk": false
+ },
+ {
+  "text": ",maxLength:F.maxNameLength,autoFocus:!0,onChange:g,onSubmit:s?D:void 0,displayErrorAs:",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/shared-12b0Ab5L.js",
+  "ctx": "Ref:m,propertyName:`Milestone name`,\"aria-label\":`Milestone name`,placeholder:`Milestone name`,value:l.name??``,maxLength:F.maxNameLength,autoFocus:!0,onChange:g,onSubmit:s?D:void 0,displayErrorAs:`toast`,size:`small`}),",
+  "new_chunk": false
+ },
+ {
+  "text": ",secondaryLink:t?gt:void 0,secondaryLinkLabel:t?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/PipelineReleaseNotesPage.js",
+  "ctx": "lease notes will appear here after releases are added to this pipeline.`],icon:(0,G.jsx)(_t,{}),primaryLabel:``,secondaryLink:t?gt:void 0,secondaryLinkLabel:t?`Set up integration`:void 0}):(0,G.jsx)(V,{title:t?`Create yo",
+  "new_chunk": false
+ },
+ {
+  "text": ",m?.lastPushed?new Date(m.lastPushed).toString():",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/IdentityProviderSettingsPage.js",
+  "ctx": ",` via push group`]}),description:h?(0,Q.jsxs)(b,{variant:`mini`,color:`labelMuted`,children:[`Latest push on `,m?.lastPushed?new Date(m.lastPushed).toString():`unknown`]}):(0,Q.jsxs)(b,{variant:`mini`,color:`labelMuted`",
+  "new_chunk": false
+ },
+ {
+  "text": ":void 0,to:h.displayRevenue?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CustomerMergeDialogShouldBeLazyLoaded.js",
+  "ctx": "(0,U.jsx)(Y,{label:te(i.organization.customersConfiguration),from:f.displayRevenue?`${r}${l(f.displayRevenue)}`:void 0,to:h.displayRevenue?`${r}${l(h.displayRevenue)}`:void 0,result:G?`${r}${l(G)}`:void 0}),(0,U.jsx)(Y,{",
+  "new_chunk": false
+ },
+ {
+  "text": "):void 0,t=c?E.warning:E.success,n=c?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/FastIssueCreateEditor.js",
+  "ctx": "r(a,n);else if(s===De.offlined){let e=c&&o.rateLimitDelayMs&&o.rateLimitDelayMs>0?Oe(o.rateLimitDelayMs,`short`):void 0,t=c?E.warning:E.success,n=c?`Rate limit reached`:`Recurring issue queued for creation`,r=c?`Recurrin",
+  "new_chunk": false
+ },
+ {
+  "text": ",children:w||e instanceof R?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/DraftsPage.js",
+  "ctx": "assName:`sx-b3r6kr sx-1iyjqo2 sx-1n4lwwq sx-16055dl`,children:I?(0,Y.jsx)(U,{variant:`small`,color:`labelFaint`,children:w||e instanceof R?`Add description…`:qe.getPlaceholder(oe)}):L})),(0,Y.jsx)(ae,{ref:r,tabIndex:b?vo",
+  "new_chunk": false
+ },
+ {
+  "text": "Deleted documents stay here for 30 days",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/DocumentsPage.js",
+  "ctx": "els,children:[(0,Q.jsx)(ee,{provider:i,loading:r.loading,emptyPlaceholder:r.loading?null:(0,Q.jsx)(J,{message:`Deleted documents stay here for 30 days`}),autoActivateNextOnMissingActiveItem:!1,onItemsRendered:u}),(0,Q.js",
+  "new_chunk": false
+ },
+ {
+  "text": "Desktop · Connected, near usage limits",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/SimulatorPanel.js",
+  "ctx": ":{platform:`darwin`,status:T,runners:P([`claude`,`codex`],{healthIssues:[g.highCpuUsage,g.highMemoryUsage]})},\"Desktop · Connected, near usage limits\":{platform:`darwin`,status:T,runners:P([`claude`,`codex`],{usageLimits",
+  "new_chunk": false
+ },
+ {
+  "text": ",paragraphs:l,primaryAction:s?_e:void 0,primaryActionTargets:s?[s]:void 0,primaryLabel:s?",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/CyclePage.js",
+  "ctx": "le currently, and no next cycle is scheduled.`];return(0,q.jsx)(V,{icon:(0,q.jsx)($,{}),title:`No active cycle`,paragraphs:l,primaryAction:s?_e:void 0,primaryActionTargets:s?[s]:void 0,primaryLabel:s?`Go to previous cycl",
+  "new_chunk": false
+ },
+ {
+  "text": ",maxLength:n instanceof B?V.maxNameLength:z.maxNameLength,\"aria-label\":",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceCustomersSettingsPage.js",
+  "ctx": "))}})}):null,(0,G.jsx)(h,{name:`name`,children:({field:t})=>(0,G.jsx)(ae,{autoComplete:`off`,placeholder:`Name`,maxLength:n instanceof B?V.maxNameLength:z.maxNameLength,\"aria-label\":`Name`,ref:l,...t,onChange:async n=>{a",
+  "new_chunk": false
+ },
+ {
+  "text": ",maxLength:n instanceof B?V.maxDescriptionLength:z.maxDescriptionLength,\"aria-label\":",
+  "kind": "copy",
+  "file": "static.linear.app/client/assets/WorkspaceCustomersSettingsPage.js",
+  "ctx": ",G.jsx)(h,{name:`description`,children:({field:t})=>(0,G.jsx)(ae,{autoComplete:`off`,placeholder:`Description…`,maxLength:n instanceof B?V.maxDescriptionLength:z.maxDescriptionLength,\"aria-label\":`Description`,...t,onCha",
+  "new_chunk": false
+ }
+]

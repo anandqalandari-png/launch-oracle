@@ -1,0 +1,100 @@
+[
+ {
+  "text": "Build custom UI that sits inline on this page",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "custom block component widget\"},customBlockDescription:{id:\"newBlock.customBlock.description\",defaultMessage:\"Build custom UI that sits inline on this page\"},customPageTitle:{id:\"newBlock.customPage.title\",defaultMessage",
+  "new_chunk": false
+ },
+ {
+  "text": "Build custom UI for a full screen page",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "ustom page app component widget\"},customPageDescription:{id:\"newBlock.customPage.description\",defaultMessage:\"Build custom UI for a full screen page\"},textDescription:{id:\"newBlock.text.description\",defaultMessage:\"Just ",
+  "new_chunk": false
+ },
+ {
+  "text": "AI block",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": " artifact embed website page\"},aiFreePromptBlockTitle:{id:\"newBlock.aiFreePromptBlock.title2\",defaultMessage:\"AI block\"},aiFreePromptDescription:{id:\"newBlock.aiFreePromptBlock.description\",defaultMessage:\"Generate conte",
+  "new_chunk": false
+ },
+ {
+  "text": "welcome_v2",
+  "kind": "key",
+  "file": "app.notion.com/_assets/DNUtl.js",
+  "ctx": "bs:[\"control\",\"new_dbs\",\"new_landing\",\"new_dbs_and_landing\"],onboarding_mobile_web_welcome_landing:[\"control\",\"welcome_v2\"],revamped_onboarding_private_page_v3:[\"text\",\"shimmer\",\"copy\"],mobile_onboarding_educational_refr",
+  "new_chunk": false
+ },
+ {
+  "text": "Subgroups can only be nested 5 levels deep. Try removing some levels of nesting first.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "vider.\"},permission_group_nesting_too_deep:{id:\"permissionGroupErrors.nestingTooDeep.message\",defaultMessage:\"Subgroups can only be nested 5 levels deep. Try removing some levels of nesting first.\"}}):null,M=71889==t.j?(",
+  "new_chunk": false
+ },
+ {
+  "text": "Auto-connect is only available on Business and Enterprise plans.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "y settings, then try again.\"},ema_plan_not_allowed:{id:\"organizationErrors.emaPlanNotAllowed\",defaultMessage:\"Auto-connect is only available on Business and Enterprise plans.\"}}):null,W=71889==t.j?(0,t(752010).YK)({block",
+  "new_chunk": false
+ },
+ {
+  "text": "release_navigated_page_stores_v1",
+  "kind": "key",
+  "file": "app.notion.com/_assets/78589.js",
+  "ctx": "et a=(i.get(e)??1)-1;a>0?i.set(e,a):(i.delete(e),window.setTimeout(()=>{n(211589).default.checkGate({gateName:\"release_navigated_page_stores_v1\"})&&r(e)},3e3))}}function r(e){!e||(n(211589).default.checkGate({gateName:\"r",
+  "new_chunk": false
+ },
+ {
+  "text": "meetings_centric_home",
+  "kind": "flag",
+  "file": "app.notion.com/_assets/40095.js",
+  "ctx": "id)})},today_hub:{teamOwner:\"workspace-architecture\",isSupported:e=>\"classic\"===e.surface&&n(e)&&e.checkGate(\"meetings_centric_home\"),getKey:e=>`${e.type}:${e.id}`,limit:1,mapIds:(e,t)=>({...e,id:t(e.id)})},files:{teamOw",
+  "new_chunk": false
+ },
+ {
+  "text": "Something went wrong during SAML login. Please try again.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/mainApp.js",
+  "ctx": "leCompleteSamlAuth\",type:\"missingCode\"}),n(83879).b.setState({...n(83879).b.state,alert:{type:\"error\",message:\"Something went wrong during SAML login. Please try again.\"}}),n(800198).Router.navigate({environment:t,url:H(",
+  "new_chunk": false
+ },
+ {
+  "text": "launch_pkce",
+  "kind": "key",
+  "file": "app.notion.com/_assets/45010.js",
+  "ctx": "(525644).su]:s.state},...r&&{passkeyCodeChallenge:r.codeChallenge,passkeyState:r.state}}});(0,i(883514).Hq)(s?\"launch_pkce\":\"launch_legacy\"),i(470069).P(l)}async function w(e){let t=e.device.isElectronAny?i(898735).A.sta",
+  "new_chunk": false
+ },
+ {
+  "text": "launch_legacy",
+  "kind": "key",
+  "file": "app.notion.com/_assets/45010.js",
+  "ctx": ".state},...r&&{passkeyCodeChallenge:r.codeChallenge,passkeyState:r.state}}});(0,i(883514).Hq)(s?\"launch_pkce\":\"launch_legacy\"),i(470069).P(l)}async function w(e){let t=e.device.isElectronAny?i(898735).A.state.currentTab.",
+  "new_chunk": false
+ },
+ {
+  "text": "Nougat Praline",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/53465.js",
+  "ctx": "iceCompatible:!0,pricing:{default:{inputRate:.3,outputRate:1.2,cachedRate:.03,cachedWriteRate:0}},displayName:\"Nougat Praline\",displayNameWithProvider:\"Nougat Praline\",displayGroup:\"fast\"},{notionName:\"baseten-gpt-oss-12",
+  "new_chunk": false
+ },
+ {
+  "text": "||!Z(n))throw new Error('Invalid Argument:",
+  "kind": "copy",
+  "file": "connect.facebook.net/en_US/fbevents.js",
+  "ctx": "alue:function(t,n){var e=this,r=arguments.length>2&&arguments[2]!==void 0?arguments[2]:!1;if(typeof n!=\"string\"||!Z(n))throw new Error('Invalid Argument: \"'+n+'\" is not a valid opt-in feature');return Z(n)&&(this.optIns.",
+  "new_chunk": false
+ },
+ {
+  "text": "Credential response has mismatched or missing client_id.",
+  "kind": "copy",
+  "file": "accounts.google.com/gsi/client",
+  "ctx": "ssage received: \"+JSON.stringify(a.data)),a.data.type){case \"response\":var c=a.data.response;Vw(this,c)||(_.G(\"Credential response has mismatched or missing client_id.\"),nt(new ot(\"id\",void 0,\"policy\",\"credentialResponse",
+  "new_chunk": false
+ }
+]
