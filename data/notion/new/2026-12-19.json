@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Grok Business",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/68094.js",
+  "ctx": "ex\",composio:\"Composio\",cursor:\"Cursor\",devin:\"Devin\",figma_make:\"Figma\",github:\"GitHub\",google:\"Google\",grok:\"Grok Business\",grok_bot:\"Grok Bot\",hubspot:\"HubSpot\",instinct:\"Instinct\",linear:\"Linear\",lovable:\"Lovable\",ma",
+  "new_chunk": false
+ },
+ {
+  "text": "Microsoft 365 Copilot",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/68094.js",
+  "ctx": "pot\",instinct:\"Instinct\",linear:\"Linear\",lovable:\"Lovable\",make:\"Make\",meta_muse:\"Muse\",microsoft_365_copilot:\"Microsoft 365 Copilot\",mistral:\"Mistral\",notion:\"Notion\",other:\"Other\",perplexity:\"Perplexity\",plaud:\"Plaud\",",
+  "new_chunk": false
+ },
+ {
+  "text": "agent_revision_mcp_show_change_popup_dialog_enabled",
+  "kind": "key",
+  "file": "app.notion.com/_assets/68094.js",
+  "ctx": "8939).$d,JF:()=>l,MG:()=>u,Nm:()=>d,YH:()=>o,cV:()=>s,wA:()=>a,yd:()=>c},{AF:\"personal-access-tokens\",AU:n,Zb:\"agent_revision_mcp_show_change_popup_dialog_enabled\",fK:\"unrecorded-client\"})},95476(e,t,r){var n=()=>r(48697",
+  "new_chunk": false
+ },
+ {
+  "text": ",pageType:g,slug:h,kind:C.query.kind||void 0,duplicateFromId:",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/app.js",
+  "ctx": ",slug:h,peekViewBlockId:o,peekMode:s},a(168962).JZ.nboPageTypeSlug];case\"outreach-templates\":return[{name:\"nbo\",pageType:g,slug:h,kind:C.query.kind||void 0,duplicateFromId:\"new\"===h&&C.query.duplicateFrom||void 0,peekVie",
+  "new_chunk": false
+ },
+ {
+  "text": "in e?e.view:void 0,taskId:",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "untId:void 0,workspaceName:\"workspaceName\"in e?e.workspaceName:void 0,page:\"page\"in e?e.page:void 0,view:\"view\"in e?e.view:void 0,taskId:\"taskId\"in e?e.taskId:void 0,fullPage:\"fullPage\"in e?e.fullPage:void 0,tab:\"tab\"in ",
+  "new_chunk": false
+ },
+ {
+  "text": "in e?e.taskId:void 0,fullPage:",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "aceName\"in e?e.workspaceName:void 0,page:\"page\"in e?e.page:void 0,view:\"view\"in e?e.view:void 0,taskId:\"taskId\"in e?e.taskId:void 0,fullPage:\"fullPage\"in e?e.fullPage:void 0,tab:\"tab\"in e?e.tab:void 0,kind:\"kind\"in e?e.k",
+  "new_chunk": false
+ },
+ {
+  "text": "in t?t.recommendedSegment:void 0,peekViewBlockId:i,peekMode:r,entityPageVersion:",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "kind:void 0,tableUrlParams:\"tableUrlParams\"in t?t.tableUrlParams:void 0,recommendedSegment:\"recommendedSegment\"in t?t.recommendedSegment:void 0,peekViewBlockId:i,peekMode:r,entityPageVersion:\"entityPageVersion\"in t?t.ent",
+  "new_chunk": false
+ },
+ {
+  "text": "Share this meeting note with {count, plural, one {# attendee} other {# attendees}}?",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/67535.js",
+  "ctx": "()=>i})},484662(e,t,n){let i=(0,n(752010).YK)({title:{id:\"confirmLargeMeetingAutoShare.title\",defaultMessage:\"Share this meeting note with {count, plural, one {# attendee} other {# attendees}}?\"},description:{id:\"confirm",
+  "new_chunk": false
+ },
+ {
+  "text": "You have auto-share turned on to {sharingMode, select, internal {internal attendees} other {all attendees}}. Since this is a large meeting, we’re checking before automatically sharing your notes.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/67535.js",
+  "ctx": "ther {# attendees}}?\"},description:{id:\"confirmLargeMeetingAutoShare.descriptionWithAudience\",defaultMessage:\"You have auto-share turned on to {sharingMode, select, internal {internal attendees} other {all attendees}}. S",
+  "new_chunk": false
+ },
+ {
+  "text": "Share",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/67535.js",
+  "ctx": "ing before automatically sharing your notes.\"},share:{id:\"confirmLargeMeetingAutoShare.share\",defaultMessage:\"Share\"},dontShare:{id:\"confirmLargeMeetingAutoShare.dontShare\",defaultMessage:\"Don’t share\"}});async function ",
+  "new_chunk": false
+ },
+ {
+  "text": "Don’t share",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/67535.js",
+  "ctx": "toShare.share\",defaultMessage:\"Share\"},dontShare:{id:\"confirmLargeMeetingAutoShare.dontShare\",defaultMessage:\"Don’t share\"}});async function a(e){let{inviteeCount:t,sharingMode:a}=e;if(t<=30)return!0;let{accept:r}=await ",
+  "new_chunk": false
+ },
+ {
+  "text": "===eh||eN||eE),ez=ew.apple&&!eE,eG=ew.passkey&&!eE,eU=ew.sso&&eb&&!eE,eH=ew.email&&eI,eq=eE?void 0:ew.widthVariant,eZ=L||eF||ek||eL||ez||eG||eU||eH,eY=ex?",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/21726.js",
+  "ctx": "me,eR=f||eV===i(25408).GJ.startupsApplication||eV===i(25408).GJ.smbApplication,eN=!em,eD=!L&&(ex&&\"email_above\"===eh||eN||eE),ez=ew.apple&&!eE,eG=ew.passkey&&!eE,eU=ew.sso&&eb&&!eE,eH=ew.email&&eI,eq=eE?void 0:ew.widthVa",
+  "new_chunk": true
+ }
+]
