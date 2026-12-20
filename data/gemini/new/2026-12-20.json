@@ -1,0 +1,1024 @@
+[
+ {
+  "text": "Failed to fetch dynamically imported module",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/tanstack.js",
+  "ctx": "a],n,r)))return!1;return i===0}return!1}function g(e){return typeof e?.message==`string`?e.message.startsWith(`Failed to fetch dynamically imported module`)||e.message.startsWith(`error loading dynamically imported modul",
+  "new_chunk": true
+ },
+ {
+  "text": "Importing a module script failed",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/tanstack.js",
+  "ctx": "ly imported module`)||e.message.startsWith(`error loading dynamically imported module`)||e.message.startsWith(`Importing a module script failed`):!1}var _=/[\\x00-\\x1f\\x7f\"<>`{}]/g;function v(e){return e.replace(_,e=>`%`+",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,s=a?.optimizationStrategy&&bn.has(a.optimizationStrategy)?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/chat.js",
+  "ctx": "a=t?.pageContextOptimizationMetadata,o=a?.classifierLabel&&yn.has(a.classifierLabel)?`PCO_${a.classifierLabel}`:void 0,s=a?.optimizationStrategy&&bn.has(a.optimizationStrategy)?`PCO_${a.optimizationStrategy}`:void 0,c=a?",
+  "new_chunk": true
+ },
+ {
+  "text": ",justify:K?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/luminous.js",
+  "ctx": "=_?(_e=B?(0,$.jsxs)(In,{align:`center`,alignSelf:G&&!J?void 0:q&&!J?`center`:`flex-end`,direction:`row`,gap:`s`,justify:K?void 0:`flex-end`,maxWidth:q?void 0:`100%`,shrink:0,sx:[G&&Ji.responsiveRowActions,G&&!J&&Ji.respo",
+  "new_chunk": true
+ },
+ {
+  "text": ",maxWidth:q?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/luminous.js",
+  "ctx": "n:`center`,alignSelf:G&&!J?void 0:q&&!J?`center`:`flex-end`,direction:`row`,gap:`s`,justify:K?void 0:`flex-end`,maxWidth:q?void 0:`100%`,shrink:0,sx:[G&&Ji.responsiveRowActions,G&&!J&&Ji.responsiveRowCenterActionsAlignSe",
+  "new_chunk": true
+ },
+ {
+  "text": ",shrink:0,sx:[G&&Ji.responsiveRowActions,G&&!J&&Ji.responsiveRowCenterActionsAlignSelf],wrap:q?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/luminous.js",
+  "ctx": "J?void 0:q&&!J?`center`:`flex-end`,direction:`row`,gap:`s`,justify:K?void 0:`flex-end`,maxWidth:q?void 0:`100%`,shrink:0,sx:[G&&Ji.responsiveRowActions,G&&!J&&Ji.responsiveRowCenterActionsAlignSelf],wrap:q?void 0:`wrap`,",
+  "new_chunk": true
+ },
+ {
+  "text": ",minWidth:0,sx:s?Ql.compactContent:void 0,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/luminous.js",
+  "ctx": "badge||t[20]!==n.badgeTone||t[21]!==v?(E=n.badge?(0,$.jsxs)(In,{align:`center`,direction:`row`,gap:s?void 0:`s`,minWidth:0,sx:s?Ql.compactContent:void 0,width:`full`,children:[v,(0,$.jsx)(Ei,{sx:[n.badgeTone===`accent`&&",
+  "new_chunk": true
+ },
+ {
+  "text": ",n).toString(),i=new URL(a.history.createHref(u),re).toString(),o=new URL(up(l?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/index.js",
+  "ctx": "th(`${ae}/`)?a.history.createHref(`${ae}/signin`):a.history.createHref(`/signin`),n=new URL(e,re),r=new URL(`.`,n).toString(),i=new URL(a.history.createHref(u),re).toString(),o=new URL(up(l?`/`:c,i,r,p?{signInSource:de.T",
+  "new_chunk": true
+ },
+ {
+  "text": ",target:z?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/index.js",
+  "ctx": ",href:z?V:ab,onClick:z?e=>{ne(e,Da.TOP_BAR_SIGNED_OUT_LINK)}:void 0,rel:z?void 0:`noopener noreferrer`,size:`s`,target:z?void 0:`_blank`,variant:`on-surface`,ve:{id:327290,click:!0,metadata:sb},children:(0,Z.jsx)($n,{id:",
+  "new_chunk": true
+ },
+ {
+  "text": ",target:B?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/index.js",
+  "ctx": "`download`,onClick:B?e=>{ne(e,Da.TOP_BAR_SIGNED_OUT_BUTTON)}:void 0,rel:B?void 0:`noopener noreferrer`,size:`s`,target:B?void 0:`_blank`,variant:`tonal`,ve:{id:327290,click:!0,metadata:cb},children:(0,Z.jsx)($n,{id:`tW3-",
+  "new_chunk": true
+ },
+ {
+  "text": "),o=cl(Object.fromEntries(new URLSearchParams(t??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/index.js",
+  "ctx": "{let n=Lx(e);if(!n)return;let r=n.indexOf(`?`),i=r>=0?n.slice(0,r):n,a=new URLSearchParams(r>=0?n.slice(r+1):``),o=cl(Object.fromEntries(new URLSearchParams(t??``).entries()));for(let[e,t]of Object.entries(o))if(!(a.has(",
+  "new_chunk": true
+ },
+ {
+  "text": "Space route view failed to render.",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/index.js",
+  "ctx": "s:l:r}function NS(e){let t=(0,X.c)(2),n=MS(e),r;return t[0]===n?r=t[1]:(r=Qx(n),t[0]=n,t[1]=r),r}var PS=Error(`Space route view failed to render.`);function FS(e){let t=(0,X.c)(12),{entryPoint:n}=e,r=(0,Y.useContext)(OS)",
+  "new_chunk": true
+ },
+ {
+  "text": "readVideoUploadTier_query",
+  "kind": "key",
+  "file": "www.gstatic.com/bg3/_/assets/ChatSessionComposer.js",
+  "ctx": "kind:`FragmentSpread`,name:`readRegionalScottyUploadEligibility_query`},{args:null,kind:`FragmentSpread`,name:`readVideoUploadTier_query`}],type:`Query`,abstractKey:null};Ja.hash=`71036503babb101d8331f51524e2b44d`;var Ya",
+  "new_chunk": true
+ },
+ {
+  "text": ",badge:i?or:void 0,badgeTone:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ChatAddMenu.js",
+  "ctx": "sh({type:`action`,id:`add-from-drive`,label:lr?m._({id:`Q2ObDC`}):e,ariaLabel:i?m._({id:`mwSxRB`}):`${e}. ${r}`,badge:i?or:void 0,badgeTone:`accent`,disabled:Yn,icon:`drive`,onClick:()=>{Yn||(bt?bt($n):$n())},tooltip:a,v",
+  "new_chunk": true
+ },
+ {
+  "text": ",badge:n&&i&&!Qt?t:void 0,description:n&&!i&&!Qt?t:void 0,disabled:r,icon:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ChatAddMenu.js",
+  "ctx": "D||M,i=j||R;return{type:`toggle`,id:`personal-intelligence`,checked:Nt.checked,closeOnClick:!1,control:`switch`,badge:n&&i&&!Qt?t:void 0,description:n&&!i&&!Qt?t:void 0,disabled:r,icon:`personalIntelligence`,label:Nt.tit",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,j=s.loading?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/WorkspaceDocChip.js",
+  "ctx": "title?(D=s.title??B(s.productType),t[1]=s.productType,t[2]=s.title,t[3]=D):D=t[3];let O=D,k=d?T:void 0,A=o?`xs`:void 0,j=s.loading?`true`:void 0,M=o?`true`:void 0,N;t[4]===Symbol.for(`react.memo_cache_sentinel`)?(N=e=>{e",
+  "new_chunk": true
+ },
+ {
+  "text": "Missing Terms of Service version",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/full.js",
+  "ctx": "||t[9]!==o||t[10]!==s||t[11]!==r?(x=e=>{if(p.current)return;if(!e||e===`TOS_VERSION_UNSPECIFIED`){let e=Error(`Missing Terms of Service version`);f(e),s?.(e);return}p.current=!0,u(!0),f(null);let t=jP(r),n=i??Fe(),l=fn()",
+  "new_chunk": true
+ },
+ {
+  "text": "AcceptTermsOfService returned empty",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/full.js",
+  "ctx": "enderDataToken:l}:{}}},onCompleted:(e,t)=>{t&&t.length>0||!e.acceptTermsOfService?._isPresent?d(t?.[0]??Error(`AcceptTermsOfService returned empty`)):(p.current=!1,m.current=null,u(!1),o?.())},onError:d})},t[6]=c,t[7]=a,",
+  "new_chunk": true
+ },
+ {
+  "text": "if_monothread_notifications_enabled",
+  "kind": "key",
+  "file": "www.gstatic.com/bg3/_/assets/full.js",
+  "ctx": "[],kind:`Fragment`,metadata:null,name:`ShellSidebarSections_monothreadNotificationOptOuts`,selections:[{alias:`if_monothread_notifications_enabled`,args:[{kind:`Literal`,name:`anyOn`,value:[`g_5f1138cb04ea`,`g_42ad9075b9",
+  "new_chunk": true
+ },
+ {
+  "text": "if_monothread_notifications_enabled.status.isSpacesEnabled",
+  "kind": "key",
+  "file": "www.gstatic.com/bg3/_/assets/full.js",
+  "ctx": "ad`,name:`spacesEligibility_viewerStatus`},kind:`RelayResolver`,name:`isSpacesEnabled`,resolverModule:CF,path:`if_monothread_notifications_enabled.status.isSpacesEnabled`},{alias:null,args:null,concreteType:`ViewerFeatur",
+  "new_chunk": true
+ },
+ {
+  "text": ",href:p,rel:h?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/full.js",
+  "ctx": "pe;t[30]!==p||t[31]!==N?(pe=(0,q.jsx)(O,{shrink:0,children:(0,q.jsx)(te,{as:`a`,\"data-test-id\":`try-app-button`,href:p,rel:h?void 0:`noopener noreferrer`,size:`s`,target:h?`_self`:`_blank`,variant:`accent`,ve:fe,children",
+  "new_chunk": true
+ },
+ {
+  "text": "show_error_snackbar",
+  "kind": "key",
+  "file": "www.gstatic.com/bg3/_/assets/full.js",
+  "ctx": "n n7(e).bardErrorCode}function Fse(e){let t=r7(e);return t!==void 0&&e7.has(t)}function i7(e,t,n){return{kind:`show_error_snackbar`,message:e,redirectTo:`/app`,veMetadata:Us({errorType:`FEATURE_ERROR`,errorCategory:t,...",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,onAnimationEnd:at?Yt:void 0,position:s&&!tt?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ZeroStateTakeoverActiveHost.js",
+  "ctx": "idth:40}):null,Qe||et?(0,Q.jsxs)(Re,{align:`center`,direction:`column`,gap:s?void 0:`xs`,maxWidth:s&&!tt?`full`:void 0,onAnimationEnd:at?Yt:void 0,position:s&&!tt?`relative`:void 0,ref:le,sx:s?$.greetingText:void 0,width",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,ref:le,sx:s?$.greetingText:void 0,width:s&&!tt?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ZeroStateTakeoverActiveHost.js",
+  "ctx": "`column`,gap:s?void 0:`xs`,maxWidth:s&&!tt?`full`:void 0,onAnimationEnd:at?Yt:void 0,position:s&&!tt?`relative`:void 0,ref:le,sx:s?$.greetingText:void 0,width:s&&!tt?`fit-content`:`full`,children:[it?(0,Q.jsxs)(Q.Fragmen",
+  "new_chunk": true
+ },
+ {
+  "text": ",a(await i(this.failAndClose(Object.assign(new j(t.errorMessage??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/graphqlSubscriptionChatTransport.js",
+  "ctx": "alRequestFlushed=!0,this.resolveOpen(!0),!0}if(t.type===`error`)return this.lastFailureReason??=`channel-error`,a(await i(this.failAndClose(Object.assign(new j(t.errorMessage??`WebChannel GraphQL stream error.`,{cause:t}",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,decorative:!0,height:24,objectFit:v?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/AttachmentCard.js",
+  "ctx": "`,sx:u.cornerMark,zIndex:1,children:C?(0,c.jsx)(le,{name:`error`,size:`s`}):F?(0,c.jsx)(se,{borderRadius:v?`xs`:void 0,decorative:!0,height:24,objectFit:v?`cover`:void 0,onError:()=>{qe(F)},src:F,width:24}):M?(0,c.jsx)(a",
+  "new_chunk": true
+ },
+ {
+  "text": ",dir:i?d:void 0,padding:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/SidePanelEmailContent.js",
+  "ctx": "et.value)},placeholder:u._({id:`H0Y7WR`}),size:`m`,value:i}):(0,P.jsx)(p,{background:`surface`,borderRadius:`m`,dir:i?d:void 0,padding:`m`,sx:I.bodyCard,whiteSpace:`pre-wrap`,children:i?(0,P.jsx)(m,{direction:`column`,ch",
+  "new_chunk": true
+ },
+ {
+  "text": ")?void 0:H.allowSameOrigin?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ImmersiveSourcesFilesViewer.js",
+  "ctx": "{\"data-testid\":`sources-viewer-iframe`,loading:`lazy`,sandbox:H.allowSameOrigin&&H.iframeUrl.startsWith(`blob:`)?void 0:H.allowSameOrigin?`allow-forms allow-popups allow-same-origin allow-scripts`:`allow-popups allow-scr",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:x?y.teamfoodTrigger:void 0,title:C,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InternalBarMenu.js",
+  "ctx": "n:`No NTK`}):(0,g.jsx)(c.IconButton,{\"aria-label\":C,\"data-test-id\":`internal-bar-menu-trigger`,icon:`bugReport`,sx:x?y.teamfoodTrigger:void 0,title:C,variant:`on-surface`}),t[13]=l,t[14]=x,t[15]=C,t[16]=w):w=t[16];let T=",
+  "new_chunk": true
+ },
+ {
+  "text": "Internal tools",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InternalBarMenu.js",
+  "ctx": "l?`inline-end`:`top`,O;return t[17]!==b||t[18]!==E||t[19]!==D||t[20]!==T?(O=(0,g.jsx)(a,{align:E,\"aria-label\":`Internal tools`,items:b,maxHeight:`available`,side:D,sideOffset:8,width:296,children:T}),t[17]=b,t[18]=E,t[19",
+  "new_chunk": true
+ },
+ {
+  "text": ",muted:!0,title:v||void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/LibrarySpaces.js",
+  "ctx": "ll,t[19]=m,t[20]=k);let A;t[21]!==_||t[22]!==v?(A=_?(0,L.jsxs)(L.Fragment,{children:[` `,(0,L.jsx)(M,{as:`span`,muted:!0,title:v||void 0,variant:`body-small`,wrap:`truncate`,children:_})]}):null,t[21]=_,t[22]=v,t[23]=A):",
+  "new_chunk": true
+ },
+ {
+  "text": "Confidential & NTK allowed",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InternalBar.js",
+  "ctx": "Enabled?{kind:`notice`,id:`disclaimer`,section:`environment`,barSlot:`start`,label:r?`No Confidential or NTK`:`Confidential & NTK allowed`,message:r?`Do not enter Confidential or NTK information.`:`You are allowed to ent",
+  "new_chunk": true
+ },
+ {
+  "text": "Do not enter Confidential or NTK information.",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InternalBar.js",
+  "ctx": "section:`environment`,barSlot:`start`,label:r?`No Confidential or NTK`:`Confidential & NTK allowed`,message:r?`Do not enter Confidential or NTK information.`:`You are allowed to enter Confidential or NTK information.`,to",
+  "new_chunk": true
+ },
+ {
+  "text": "You are allowed to enter Confidential or NTK information.",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InternalBar.js",
+  "ctx": "o Confidential or NTK`:`Confidential & NTK allowed`,message:r?`Do not enter Confidential or NTK information.`:`You are allowed to enter Confidential or NTK information.`,tone:r?`warning`:`positive`,icon:r?`warning`:`veri",
+  "new_chunk": true
+ },
+ {
+  "text": "rollout-stage",
+  "kind": "key",
+  "file": "www.gstatic.com/bg3/_/assets/InternalBar.js",
+  "ctx": "ive`,icon:r?`warning`:`verifiedUser`,ve:i,onClick:()=>{t.openDisclaimer(n===`bar`)}}:null,o={kind:`select`,id:`rollout-stage`,section:`environment`,barSlot:`start`,label:`Rollout stage`,icon:`flag`,value:e.stage.id,optio",
+  "new_chunk": true
+ },
+ {
+  "text": "Rollout stage",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InternalBar.js",
+  "ctx": "nDisclaimer(n===`bar`)}}:null,o={kind:`select`,id:`rollout-stage`,section:`environment`,barSlot:`start`,label:`Rollout stage`,icon:`flag`,value:e.stage.id,options:e.rolloutStages.map(e=>({id:e.id,label:e.label,external:e",
+  "new_chunk": true
+ },
+ {
+  "text": "Turn Fusion off",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InternalBar.js",
+  "ctx": "isFusionEnabled?[{kind:`toggle`,id:`fusion`,section:`tools`,barSlot:`start`,label:`Fusion`,title:e.isFusionOn?`Turn Fusion off`:`Turn Fusion on (go/bard-fusion)`,description:e.isFusionSwitching?`Switching…`:`go/bard-fusi",
+  "new_chunk": true
+ },
+ {
+  "text": "Turn Fusion on (go/bard-fusion)",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InternalBar.js",
+  "ctx": "kind:`toggle`,id:`fusion`,section:`tools`,barSlot:`start`,label:`Fusion`,title:e.isFusionOn?`Turn Fusion off`:`Turn Fusion on (go/bard-fusion)`,description:e.isFusionSwitching?`Switching…`:`go/bard-fusion`,leadingContent",
+  "new_chunk": true
+ },
+ {
+  "text": "Open Gemini DevTools (Alt+Shift+D)",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InternalBar.js",
+  "ctx": "action`,id:`devtools`,section:`tools`,barSlot:`start`,icon:`terminal`,showIconInBar:!0,label:`DevTools`,title:`Open Gemini DevTools (Alt+Shift+D)`,shortcut:`Alt+Shift+D`,onClick:t.openDevTools}]:[],...s?[{kind:`slot`,id:",
+  "new_chunk": true
+ },
+ {
+  "text": "File Feedback",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InternalBar.js",
+  "ctx": "f:s,surface:e})}]:[],{kind:`action`,id:`file-feedback`,section:`feedback`,barSlot:`end`,icon:`feedback`,label:`File Feedback`,ariaHasPopup:`dialog`,disabled:e.isFeedbackDisabled,onClick:t.openFeedback}];return n===`bar`?",
+  "new_chunk": true
+ },
+ {
+  "text": "Move to sidebar menu",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InternalBar.js",
+  "ctx": ",t[12]=o,t[13]=l,t[14]=n.viewerResetKey,t[15]=p):p=t[15];let m;t[16]!==r||t[17]!==i?(m=i?(0,V.jsx)(j,{content:`Move to sidebar menu`,side:`bottom`,children:(0,V.jsx)(F,{\"aria-label\":`Move to sidebar menu`,\"data-test-id\":",
+  "new_chunk": true
+ },
+ {
+  "text": "Internal bar moved to the sidebar",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InternalBar.js",
+  "ctx": "t[42]=j,t[43]=L.id,t[44]=ke):ke=t[44];let Ae=ke,je;t[45]!==l||t[46]!==re?(je=()=>{l&&(l(`menu`),re?.showSnack(`Internal bar moved to the sidebar`,{durationMs:5e3,action:{label:`Undo`,onClick:()=>{l(`bar`)}}}))},t[45]=l,t",
+  "new_chunk": true
+ },
+ {
+  "text": "?-1:void 0,shrink:0,sx:[!c&&Va.actionSlot,r&&!c&&Va.actionVisible,c&&Va.actionSpotlightHidden],transition:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/VegaBubbleTranscript.js",
+  "ctx": "d=l?(0,$.jsx)(Ve,{\"data-hide-from-message-actions\":``,\"data-testid\":`vega-bubble-action-slot`,order:n===`start`?-1:void 0,shrink:0,sx:[!c&&Va.actionSlot,r&&!c&&Va.actionVisible,c&&Va.actionSpotlightHidden],transition:`fa",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,\"data-vega-request-id\":Nt,\"data-vega-scrubber-anchor\":e.bubbleId,\"data-vega-turn-key\":mt,maxWidth:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/VegaBubbleTranscript.js",
+  "ctx": ":void 0,\"data-vega-card-bubble-id\":e.bubbleId,\"data-vega-card-slot\":e.kind,\"data-vega-quote-highlight\":t?`true`:void 0,\"data-vega-request-id\":Nt,\"data-vega-scrubber-anchor\":e.bubbleId,\"data-vega-turn-key\":mt,maxWidth:`mi",
+  "new_chunk": true
+ },
+ {
+  "text": ",bubbleRef:A,footer:ae,items:ie,onOpenChange:b,onReply:he?W:void 0,onSpotlightActiveChange:w,open:v,spotlightSurface:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/VegaBubbleTranscript.js",
+  "ctx": "ull,(0,$.jsx)(Ba,{action:me||ge?(0,$.jsxs)(X,{align:`center`,gap:`xs`,children:[me,ge?(0,$.jsx)(Vi,{align:`end`,bubbleRef:A,footer:ae,items:ie,onOpenChange:b,onReply:he?W:void 0,onSpotlightActiveChange:w,open:v,spotlight",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,\"data-vega-quote-text\":pe||void 0,\"data-vega-request-id\":o,maxWidth:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/VegaBubbleTranscript.js",
+  "ctx": "dden],children:[(0,$.jsx)(Ie,{borderRadius:`l-max`,\"data-vega-bubble-id\":i,\"data-vega-quote-highlight\":_?`true`:void 0,\"data-vega-quote-text\":pe||void 0,\"data-vega-request-id\":o,maxWidth:`100%`,minWidth:0,ref:k,sx:_?xn.q",
+  "new_chunk": true
+ },
+ {
+  "text": ",bubbleRef:E,footer:ae,items:ie,onOpenChange:b,onReply:he?W:void 0,onSpotlightActiveChange:w,open:v,spotlightSurface:R?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/VegaBubbleTranscript.js",
+  "ctx": "Ae=s.length>0?(0,$.jsx)(Ba,{action:(0,$.jsxs)(X,{align:`center`,gap:`xs`,children:[me,(0,$.jsx)(Vi,{align:`end`,bubbleRef:E,footer:ae,items:ie,onOpenChange:b,onReply:he?W:void 0,onSpotlightActiveChange:w,open:v,spotlight",
+  "new_chunk": true
+ },
+ {
+  "text": "?t.parsedPendingInput??Yt(t.pendingInput):void 0,g=vn(t,u,h),_=h?.actionChipLabel??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/vegaSidePanelContext.js",
+  "ctx": "();if(!e)continue;let u=pn(t.state),f=hn(t.source),p=d(t.activity?.kind),m=d(t.primaryKind),h=u===`NEEDS_INPUT`?t.parsedPendingInput??Yt(t.pendingInput):void 0,g=vn(t,u,h),_=h?.actionChipLabel??``,v=nn(u)?yn(t.persistedS",
+  "new_chunk": true
+ },
+ {
+  "text": ",v=nn(u)?yn(t.persistedScreenshotUrl):void 0,y=Cn(t),b=(t.title??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/vegaSidePanelContext.js",
+  "ctx": "yKind),h=u===`NEEDS_INPUT`?t.parsedPendingInput??Yt(t.pendingInput):void 0,g=vn(t,u,h),_=h?.actionChipLabel??``,v=nn(u)?yn(t.persistedScreenshotUrl):void 0,y=Cn(t),b=(t.title??``).trim()||(l?i.get(l):void 0)||``,x=(t.ste",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:kn?_p.turnEnter:void 0,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ChatTranscript.js",
+  "ctx": "xs)(ar,{alignSelf:`stretch`,\"aria-label\":Hs,as:`section`,\"data-test-id\":`user-query`,direction:`column`,gap:`s`,sx:kn?_p.turnEnter:void 0,width:`100%`,children:[X?(0,$.jsx)(ua,{turnRef:X,veMetadata:Co}):null,(0,$.jsx)(Q.",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,\"data-turn-status\":An,direction:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ChatTranscript.js",
+  "ctx": "`stretch`,\"aria-label\":Ws,as:`section`,\"data-test-id\":`model-response`,\"data-turn-content-visibility\":co?`auto`:void 0,\"data-turn-status\":An,direction:`column`,gap:`s`,margin:{horizontal:`-l`,vertical:`-s`},minWidth:0,on",
+  "new_chunk": true
+ },
+ {
+  "text": ",\"aria-label\":e.accessibilityLabel,crossOrigin:ee(e.url),decorative:!e.accessibilityLabel,objectFit:t?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/RichListCardNodeView.js",
+  "ctx": "ry,!t&&R.rowIconWrapperUncolored,t?R.customColor(t):void 0],children:(0,M.jsx)(xe,{alt:e.accessibilityLabel??``,\"aria-label\":e.accessibilityLabel,crossOrigin:ee(e.url),decorative:!e.accessibilityLabel,objectFit:t?void 0:",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,sx:r&&!n?g.stepDescriptionCollapsed:void 0,whiteSpace:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/DeepResearchConfirmationNodeView.js",
+  "ctx": "hildren:[(0,m.jsx)(c,{\"data-test-id\":`step-description-${t}`,id:a,margin:{vertical:`s`},overflow:r&&!n?`hidden`:void 0,sx:r&&!n?g.stepDescriptionCollapsed:void 0,whiteSpace:`pre-line`,children:(0,m.jsx)(u,{muted:!0,varia",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:p?void 0:q.clamped,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/CardNodeView.js",
+  "ctx": "orizontal:`l`},position:`relative`,sx:q.justification,children:[a?.map((e,t)=>(0,H.jsx)(M,{as:`p`,margin:`none`,sx:p?void 0:q.clamped,variant:`body-large`,children:e},`${t}-${e}`)),(0,H.jsx)(re,{inset:{bottom:0,end:`l`},",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:i?void 0:H.navButton,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/CollectionCardNodeView.js",
+  "ctx": "l\":h._({id:`DHhJ7s`}),icon:i?`arrowBack`:`chevronLeft`,onClick:()=>L(-1),ref:k,shadow:i?1:void 0,size:i?`m`:`s`,sx:i?void 0:H.navButton,variant:`bright`})}):null,t[50]=i,t[51]=x,t[52]=w.canScrollPrev,t[53]=L,t[54]=k,t[55",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,sx:[v.cell,n?v.headerCell:v.bodyCell,p.cellSx,c&&v.firstCell,ee&&v.lastCell],textAlign:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/TableNodeView.js",
+  "ctx": " 0,as:n?`th`:`td`,colSpan:t.colspan,overflowWrap:`break-word`,rowSpan:t.rowspan,scope:n&&!t.isPlaceholder?`col`:void 0,sx:[v.cell,n?v.headerCell:v.bodyCell,p.cellSx,c&&v.firstCell,ee&&v.lastCell],textAlign:`start`,whiteS",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,\"aria-controls\":_,\"aria-description\":t.ariaDescription,\"aria-label\":t.ariaLabel,\"aria-selected\":t.isActive,as:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/MapsNodeView.js",
+  "ctx": "ktop:`s`,mobile:`xs`},inline:!0,justify:`center`,shrink:0,children:(0,Q.jsxs)(F,{\"aria-busy\":t.isLoading?`true`:void 0,\"aria-controls\":_,\"aria-description\":t.ariaDescription,\"aria-label\":t.ariaLabel,\"aria-selected\":t.isA",
+  "new_chunk": true
+ },
+ {
+  "text": ",r=(t===void 0?l(s.actualUserObfuscatedId):t)?.trim()??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/SigninContentOutputNodeView.js",
+  "ctx": ":e})},()=>{a({ok:!1,reason:`rejected`})})})}function ze(e){return Pe(e,Te)}function Be(e,t){let n=e?.trim()??``,r=(t===void 0?l(s.actualUserObfuscatedId):t)?.trim()??``;return!n||!r||n===`-`||r===`-`||n!==r}function Ve(e",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,J=h?d.bleedTrack:void 0,ke=g?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/HorizontalCarousel.js",
+  "ctx": "eact.memo_cache_sentinel`)?(q={x:!0,y:!1},t[29]=q):q=t[29];let Ee=xe?`both`:!1,De=xe?p:void 0,Oe=h?`flex-start`:void 0,J=h?d.bleedTrack:void 0,ke=g?void 0:`max-content`,Y;t[30]!==i||t[31]!==ue||t[32]!==Oe||t[33]!==J||t[3",
+  "new_chunk": true
+ },
+ {
+  "text": ",minWidth:0,shrink:u?0:void 0,wrap:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/useImmersiveProductBrowse.js",
+  "ctx": "|t[67]!==D||t[68]!==P||t[69]!==F||t[70]!==I?(V=S?(0,Q.jsxs)(A,{align:`center`,gap:{column:`xs`},maxWidth:`full`,minWidth:0,shrink:u?0:void 0,wrap:`nowrap`,children:[v?(0,Q.jsx)(N,{visuallyHidden:!0,children:v}):null,(0,Q",
+  "new_chunk": true
+ },
+ {
+  "text": ",muted:!0,sx:u?Ct.shrinkOne:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/useImmersiveProductBrowse.js",
+  "ctx": "]=u,t[67]=D,t[68]=P,t[69]=F,t[70]=I,t[71]=V):V=t[71];let H=V,U;t[72]!==u||t[73]!==R?(U=R?(0,Q.jsx)(N,{as:`span`,muted:!0,sx:u?Ct.shrinkOne:void 0,variant:`body-small`,wrap:u?`truncate`:void 0,children:R}):null,t[72]=u,t[",
+  "new_chunk": true
+ },
+ {
+  "text": ",\"aria-label\":ae,\"aria-pressed\":void 0,disabled:O,icon:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/GmailActionCard.js",
+  "ctx": "]!==O||t[67]!==b||t[68]!==ae||t[69]!==oe||t[70]!==se?(ce=(0,Q.jsx)(Oe,{\"aria-expanded\":b,\"aria-haspopup\":`true`,\"aria-label\":ae,\"aria-pressed\":void 0,disabled:O,icon:`formatListBulleted`,onClick:oe,ref:E,selected:se,size",
+  "new_chunk": true
+ },
+ {
+  "text": ",ref:f,sx:c?void 0:Zn.clamped,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/GmailActionCard.js",
+  "ctx": "}:void 0,position:T?`relative`:void 0,children:[C?n.htmlBody?(0,Q.jsx)(Y,{as:`div`,id:h,overflowWrap:`anywhere`,ref:f,sx:c?void 0:Zn.clamped,variant:`body-medium`,children:(0,Q.jsx)(Hn,{html:n.htmlBody})}):n.bodyText?(0,",
+  "new_chunk": true
+ },
+ {
+  "text": ",travel_mode:e.travelMode===void 0?d:j(e.travelMode)??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/mapsHelpers.js",
+  "ctx": "endLocation,t),instructions:e.htmlInstructions??``,encoded_lat_lngs:n,path:r,lat_lngs:r,maneuver:e.maneuver??``,travel_mode:e.travelMode===void 0?d:j(e.travelMode)??`DRIVING`}})}))}})}}var P=/^place_id:(?:\\/\\/)?\\s*([A-Za",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:r?k.clipLinkFrameless:k.clipLinkFramed,target:l?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/SportsMatchCenterWidget.js",
+  "ctx": "Radius:`l`,focusRing:`inset`,href:e.watchUrl,onClick:t=>{d(t,e.watchUrl)},padding:`m`,rel:`noopener noreferrer`,sx:r?k.clipLinkFrameless:k.clipLinkFramed,target:l?void 0:`_blank`,width:`full`,children:[(0,b.jsx)(o,{align",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:[K.radioPill,i===void 0&&K.radioPillInteractive,r&&K.radioPillSelected,i!==void 0&&!r&&K.radioPillLocked],tabIndex:o===t?0:-1,type:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/EssayRubricScorecardWidget.js",
+  "ctx": ":t,focusRing:`outset`,onClick:()=>{i===void 0&&m(e.id,t)},onKeyDown:n=>{A(n,e.id,t)},ref:k(e.id,t),role:`radio`,sx:[K.radioPill,i===void 0&&K.radioPillInteractive,r&&K.radioPillSelected,i!==void 0&&!r&&K.radioPillLocked]",
+  "new_chunk": true
+ },
+ {
+  "text": ",background:_?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/EssayRubricScorecardWidget.js",
+  "ctx": "0,R.jsx)(a,{dir:Ve,sx:Y.root,width:`full`,children:(0,R.jsx)(s,{\"aria-label\":X.defaultSectionLabel,as:`section`,background:_?void 0:`surface-bright`,borderRadius:_?void 0:`xl-max`,direction:`column`,gap:`m`,margin:e,maxW",
+  "new_chunk": true
+ },
+ {
+  "text": ",borderRadius:_?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/EssayRubricScorecardWidget.js",
+  "ctx": "ull`,children:(0,R.jsx)(s,{\"aria-label\":X.defaultSectionLabel,as:`section`,background:_?void 0:`surface-bright`,borderRadius:_?void 0:`xl-max`,direction:`column`,gap:`m`,margin:e,maxWidth:708,padding:n,width:`full`,child",
+  "new_chunk": true
+ },
+ {
+  "text": "),Lt=W.attempt>1||It.length>0,Rt=Lt||W.revealed,zt=a,Bt=Y,Vt=s,Ht=_?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/EssayRubricScorecardWidget.js",
+  "ctx": "]=Nt);let Pt=Nt,Ft=Z.title||Z.rubricName||X.defaultSectionLabel,It=Z.rubricName||((_||x||N)&&Z.title?Z.title:``),Lt=W.attempt>1||It.length>0,Rt=Lt||W.revealed,zt=a,Bt=Y,Vt=s,Ht=_?void 0:`surface-bright`,Ut=_?void 0:`xl-m",
+  "new_chunk": true
+ },
+ {
+  "text": ",padding:E?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/SportsSeriesBracketTrackerWidget.js",
+  "ctx": "ariaLabel,background:E?`none`:`surface-bright`,borderRadius:E?void 0:`xl-max`,dir:Se,direction:`column`,gap:`l`,padding:E?void 0:`xxl`,role:`group`,sx:C.card,width:`full`,children:[(0,_.jsxs)(o,{direction:`column`,gap:`x",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:E?_||h?Pt.prosConsTakeawayTitle:Pt.causeEffectTakeawayTitle:void 0,variant:E?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ComponentLibraryWidget.js",
+  "ctx": ".unboxedCallout,i;t[69]!==o||t[70]!==h||t[71]!==E||t[72]!==_||t[73]!==n.title?(i=n.title?(0,X.jsx)(d,{as:`span`,sx:E?_||h?Pt.prosConsTakeawayTitle:Pt.causeEffectTakeawayTitle:void 0,variant:E?`body-small-emphasized`:`bod",
+  "new_chunk": true
+ },
+ {
+  "text": ",muted:!v,sx:S||b?Vt.translationSubtitle:m||h?Vt.cardListSubtitle:v?Vt.quickRefSubtitle:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ComponentLibraryWidget.js",
+  "ctx": "w?u:null,I;t[77]!==i||t[78]!==l||t[79]!==m||t[80]!==h||t[81]!==v||t[82]!==b||t[83]!==S?(I=l?(0,X.jsx)(d,{as:`p`,muted:!v,sx:S||b?Vt.translationSubtitle:m||h?Vt.cardListSubtitle:v?Vt.quickRefSubtitle:void 0,variant:`body-",
+  "new_chunk": true
+ },
+ {
+  "text": ",id:C?K:void 0,sx:Q.diffTitleText,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ComponentLibraryWidget.js",
+  "ctx": "TitlePill,Q.toneFg(e.tone===void 0||e.tone===`primary`?p.onSurface:$e(e.tone))],children:(0,X.jsx)(d,{as:`span`,id:C?K:void 0,sx:Q.diffTitleText,variant:`body-small`,children:ye})}),xe=S&&z===`timeline`,Ce=t===G.length-1",
+  "new_chunk": true
+ },
+ {
+  "text": ",id:C?K:void 0,sx:Q.causeEffectTitle,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ComponentLibraryWidget.js",
+  "ctx": "1,allowMath:De,text:e.eyebrow})})}):null,(0,X.jsx)(o,{as:Oe,dir:Ee,width:`full`,children:(0,X.jsx)(d,{as:`span`,id:C?K:void 0,sx:Q.causeEffectTitle,variant:`body-medium`,children:ye})}),e.subtitle?(0,X.jsx)(o,{as:Oe,dir:",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:V?Q.cardListRow:void 0,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ComponentLibraryWidget.js",
+  "ctx": ",Ye=Je?e.localCopyCopiedLabel||Xe:``,Ze=(0,X.jsxs)(s,{align:xe?`stretch`:V||re?`center`:void 0,gap:V?void 0:`m`,sx:V?Q.cardListRow:void 0,width:`full`,children:[ge,le?(0,X.jsx)(u,{\"aria-expanded\":e.details?ue:void 0,bord",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:f?$.scheduleLineText:void 0,tone:r.tone?dr[r.tone]:void 0,variant:s?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ComponentLibraryWidget.js",
+  "ctx": ".jsx)(Z,{allowMarkdown:!1,allowMath:n,text:r.secondaryText})]}):null]})]}):(0,X.jsxs)(d,{muted:r.tone===`muted`,sx:f?$.scheduleLineText:void 0,tone:r.tone?dr[r.tone]:void 0,variant:s?`body-small`:`body-small-emphasized`,",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,sx:$.tablePanel,tabIndex:ue?0:void 0,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ComponentLibraryWidget.js",
+  "ctx": "ll`,wrap:`nowrap`,children:e.label})},e.id)})}):null,(0,X.jsxs)(o,{\"aria-labelledby\":pe,id:C,role:ue?`tabpanel`:void 0,sx:$.tablePanel,tabIndex:ue?0:void 0,width:`full`,children:[pt===`scroll`?null:(0,X.jsx)(sr,{expanded",
+  "new_chunk": true
+ },
+ {
+  "text": ",id:p,muted:o,sx:o?zr.checkedText:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ComponentLibraryWidget.js",
+  "ctx": "s)(s,{as:`label`,direction:`column`,gap:`xs`,grow:1,htmlFor:f,sx:zr.labelBlock,children:[(0,X.jsx)(d,{as:`span`,id:p,muted:o,sx:o?zr.checkedText:void 0,variant:`body-medium`,children:(0,X.jsx)(Z,{allowMarkdown:!1,allowMa",
+  "new_chunk": true
+ },
+ {
+  "text": ",\"aria-label\":y&&o?G(f,i):void 0,\"aria-selected\":a,borderRadius:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ComponentLibraryWidget.js",
+  "ctx": "i.basekitTabSelected:Si.basekitTab:a?Si.tabSelected:Si.tab;return(0,X.jsx)(u,{\"aria-controls\":`${l}-panel-${t}`,\"aria-label\":y&&o?G(f,i):void 0,\"aria-selected\":a,borderRadius:`full`,id:`${l}-tab-${t}`,onClick:()=>{r.onSe",
+  "new_chunk": true
+ },
+ {
+  "text": ",background:v||y?Ye(c):void 0,borderRadius:v||y?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ComponentLibraryWidget.js",
+  "ctx": "ta-tabs-style\":`basekit`,onKeyDown:D,role:`tablist`,sx:Si.basekitTrack,children:k}):(0,X.jsx)(s,{align:`center`,background:v||y?Ye(c):void 0,borderRadius:v||y?`full`:void 0,\"data-tabs-style\":v?`segmented`:y?`icon_segment",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,\"data-tabs-style\":v?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ComponentLibraryWidget.js",
+  "ctx": ":Si.basekitTrack,children:k}):(0,X.jsx)(s,{align:`center`,background:v||y?Ye(c):void 0,borderRadius:v||y?`full`:void 0,\"data-tabs-style\":v?`segmented`:y?`icon_segmented`:T?`card_list_filter_pills`:`filter_pills`,gap:C?`s",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:E.narrowWrapCitySubtitle?z.narrowHiddenSep:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/FlightComparisonMatrixWidget.js",
+  "ctx": "(w.Fragment,{children:[` `,Te?null:(0,w.jsxs)(w.Fragment,{children:[(0,w.jsx)(l,{\"aria-hidden\":`true`,as:`span`,sx:E.narrowWrapCitySubtitle?z.narrowHiddenSep:void 0,variant:`body-large`,children:`·`}),` `]}),Te?(0,w.jsx)",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:b&&!L&&I.length===0?g.framelessSecondaryBtn:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/HotelComparisonAndRatesWidget.js",
+  "ctx": "ria-controls\":B.length>0?j:void 0,\"aria-expanded\":B.length>0?L:void 0,onClick:q,selected:L||I.length>0,size:`s`,sx:b&&!L&&I.length===0?g.framelessSecondaryBtn:void 0,variant:`tonal`,children:(0,m.jsx)(`bdi`,{children:G})",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:b&&!t?g.framelessSecondaryBtn:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/HotelComparisonAndRatesWidget.js",
+  "ctx": "ren:[B.map(e=>{let t=Re(e.id);return(0,m.jsx)(c,{icon:t?`check`:void 0,onClick:()=>ze(e.id),selected:t,size:`s`,sx:b&&!t?g.framelessSecondaryBtn:void 0,variant:`tonal`,children:(0,m.jsx)(`bdi`,{children:e.label})},e.id)}",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,justify:P?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/HotelComparisonAndRatesWidget.js",
+  "ctx": ".taxAndFeesNote})}):null]})]}),(0,m.jsxs)(o,{align:P?`baseline`:`flex-end`,direction:P?`row`:`column`,gap:P?`s`:void 0,justify:P?`space-between`:`flex-start`,padding:P?{start:`3xl`}:void 0,shrink:0,wrap:P?`wrap`:`nowrap`",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,\"data-tone\":x,muted:I===\"default\",tone:I,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ImageRichListWidget.js",
+  "ctx": "en:S?p._({id:`Q9LTVy`,values:{title:S,body:C}}):C}):(0,q.jsxs)(q.Fragment,{children:[b?(0,q.jsx)(c,{as:N?`span`:void 0,\"data-tone\":x,muted:I===\"default\",tone:I,variant:`body-small`,wrap:`truncate`,children:b}):null,S?(0,",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,frameless:b,padding:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ImageRichListWidget.js",
+  "ctx": "l.for(`react.memo_cache_sentinel`)?(r={vertical:`s`},t[6]=r):r=t[6],(0,q.jsx)(y,{ariaLabel:``,dir:e.isRtl?`rtl`:void 0,frameless:b,padding:`none`,surface:`transparent`,sx:$.cardShell,children:(0,q.jsx)(o,{direction:`colu",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,frameless:p,padding:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/DenseListWidget.js",
+  "ctx": "===Z?$=t[10]:($=[Q.body,Z],t[9]=Z,t[10]=$),(0,R.jsx)(S,{ariaLabel:ge(w),borderRadius:`xl-max`,dir:w.isRtl?`rtl`:void 0,frameless:p,padding:`none`,surface:p?`transparent`:`filled`,children:(0,R.jsxs)(o,{direction:`column`",
+  "new_chunk": true
+ },
+ {
+  "text": "?e.badge:e.badge?.label,f=e.value&&a.scaleWithServings&&a.baseServings!==void 0&&o.state.servings!==null?ln(e.value,a.baseServings,o.state.servings):e.value,p=f?Q(vl(f,s)):",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/componentLibraryExport.js",
+  "ctx": "=c.map(e=>gl(e,!0)).join(``).trim(),u=c.map(e=>_l(e,!1)).join(``);$(o,e.title,s);let d=typeof e.badge==`string`?e.badge:e.badge?.label,f=e.value&&a.scaleWithServings&&a.baseServings!==void 0&&o.state.servings!==null?ln(e",
+  "new_chunk": true
+ },
+ {
+  "text": ",grow:1,margin:Ct,overflow:E?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/BarChartWidget.js",
+  "ctx": "round:E?`none`:`surface-bright`,basis:`0%`,borderRadius:E?void 0:`xl-max`,dir:B?`rtl`:void 0,direction:`column`,grow:1,margin:Ct,overflow:E?void 0:`hidden`,padding:E?`none`:void 0,ref:Ae,role:`region`,sx:$,width:`full`,c",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,sx:[F.tabularNums,Z&&F.readoutTextExpanded],variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/BarChartWidget.js",
+  "ctx": "utHidden,Z&&F.readoutExpanded],textAlign:`start`,children:St&&(0,b.jsx)(c,{as:`div`,overflowWrap:Z?`break-word`:void 0,sx:[F.tabularNums,Z&&F.readoutTextExpanded],variant:`body-medium`,wrap:Z?void 0:`truncate`,children:f",
+  "new_chunk": true
+ },
+ {
+  "text": "?se.readAloudLoading:void 0,title:P,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/FlashcardsWidget.js",
+  "ctx": "-label\":M,disabled:!E,icon:T===`idle`?`volumeUp`:`stop`,onClick:h,selected:T!==`idle`,size:`s`,sx:T===`loading`?se.readAloudLoading:void 0,title:P,variant:`on-surface`}):null,t[19]=E,t[20]=h,t[21]=P,t[22]=w,t[23]=T,t[24]",
+  "new_chunk": true
+ },
+ {
+  "text": ",ve:t,width:l?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/YoutubeNodeView.js",
+  "ctx": "outube-play-button-${e.videoId}`:void 0,display:`block`,onClick:()=>{a(e.key),h()},padding:`none`,type:`button`,ve:t,width:l?void 0:`full`,children:(0,A.jsxs)(_,{background:`surface-dim`,borderRadius:`l`,overflow:`hidden",
+  "new_chunk": true
+ },
+ {
+  "text": ",M=_?sr.barControlsRow:void 0,N=!_&&m?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ImmersiveWorldViewer.js",
+  "ctx": "ntSeconds,t[11]=n.markerFractions,t[12]=T,t[13]=E,t[14]=D,t[15]=O,t[16]=k):k=t[16];let A=k,j=_?void 0:r?`s`:`m`,M=_?sr.barControlsRow:void 0,N=!_&&m?`wrap`:void 0,P=_?void 0:`xs`,F;t[17]===Symbol.for(`react.memo_cache_se",
+  "new_chunk": true
+ },
+ {
+  "text": ",maxLines:F?void 0:1,sx:cl.countText,variant:F?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ImmersiveWorldViewer.js",
+  "ctx": "ountCompact,F&&cl.countChipPhone,c===`phoneLandscape`&&cl.countChipLandscape],children:[(0,$.jsx)(J,{dir:`auto`,maxLines:F?void 0:1,sx:cl.countText,variant:F?`body-small-emphasized`:`body-medium-emphasized`,children:(0,$",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,crossOrigin:c(N),decorative:!0,height:De,objectFit:ze?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InlineSourceCard.js",
+  "ctx": "tionDocumentId&&m.curationDocumentKind)&&E.isAvailable,Ue=d,We=N?(0,p.jsx)(Ce,{border:ze,borderRadius:ze?`full`:void 0,crossOrigin:c(N),decorative:!0,height:De,objectFit:ze?`cover`:`contain`,onError:()=>ke(e=>e.includes(",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,sc=!R,cc=R?Ho:i.initialHeightPx,lc=z?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/MiniAppContent.js",
+  "ctx": "uto`}:void 0,t[511]=R,t[512]=nc);let rc=R?Uo:void 0,ic=q||R?`hidden`:void 0,ac=Wo&&!q?void 0:`full`,oc=z||ur?``:void 0,sc=!R,cc=R?Ho:i.initialHeightPx,lc=z?`no-referrer`:void 0,uc=z?`allow-forms allow-same-origin`:ur?`al",
+  "new_chunk": true
+ },
+ {
+  "text": "?O:void 0,modePillTheme:I,onCancel:W?Qt:void 0,onClearSelection:W&&J.onClearSelection?en:void 0,onSelectionComplete:J.onSelectionComplete,onSelectionStart:J.onSelectionStart,overlayRootRef:Re,overlayTestId:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ImmersiveWorldBoundFloatingChat.js",
+  "ctx": "[101]!==Y||t[102]!==I?(vn=Y&&J?(0,M.jsx)(T,{enhancedUi:W,hasSelection:J.hasSelection,modePillHostSx:I===`light`?O:void 0,modePillTheme:I,onCancel:W?Qt:void 0,onClearSelection:W&&J.onClearSelection?en:void 0,onSelectionCo",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,onClick:P,size:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/GeneralSettingsSurface.js",
+  "ctx": ",{id:`OfhWJH`})}),(0,Q.jsx)(ge,{\"data-test-id\":`general-settings-text-send-button`,disabled:x||_,icon:_?`check`:void 0,onClick:P,size:`s`,variant:`tonal`,children:_?(0,Q.jsx)(h,{id:`YrO-Qt`}):(0,Q.jsx)(h,{id:`FZ4VTp`})})",
+  "new_chunk": true
+ },
+ {
+  "text": ",\"data-out-of-credits\":M||void 0,href:R.url,icon:R.leadingPlusIcon?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/UsagePageSurface.js",
+  "ctx": "=R||t[42]!==I||t[43]!==a.hasCreditsContent?(ce=a.hasCreditsContent?(0,$.jsxs)(ie,{action:R?(0,$.jsx)(te,{as:`a`,\"data-out-of-credits\":M||void 0,href:R.url,icon:R.leadingPlusIcon?`plus`:void 0,onClick:C,ref:g,rel:`noopene",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,onClick:C,ref:g,rel:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/UsagePageSurface.js",
+  "ctx": "sxs)(ie,{action:R?(0,$.jsx)(te,{as:`a`,\"data-out-of-credits\":M||void 0,href:R.url,icon:R.leadingPlusIcon?`plus`:void 0,onClick:C,ref:g,rel:`noopener noreferrer`,size:`s`,target:`_blank`,variant:M?`accent`:`tonal`,childre",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,minWidth:48,onClick:K,ref:T,rel:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/UsagePageSurface.js",
+  "ctx": "}):null]}),fe&&(0,$.jsx)(te,{as:`a`,\"data-out-of-credits\":ge||void 0,href:fe.url,icon:fe.leadingPlusIcon?`plus`:void 0,minWidth:48,onClick:K,ref:T,rel:`noopener noreferrer`,size:`s`,target:`_blank`,variant:ge?`accent`:`b",
+  "new_chunk": true
+ },
+ {
+  "text": "Gems are read-only",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/GemEditorSurface.js",
+  "ctx": "SAVED:`saved`},Et=e=>e?(0,H.readInlineData)(_t,e):null,Dt=e=>!!e?.driveMetadata?.isShared,Ot=e=>!!e?.includes(`Gems are read-only`),kt=e=>e?.match(/BotSafetyDebugging[\\s\\S]*?(?=AppErrorCode=|$)/)?.[0].trim()??null,At=e=>",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:C?Y.mobileHeaderActionButton:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/GemEditorSurface.js",
+  "ctx": "a=L?(0,W.jsx)(Ee,{\"aria-disabled\":!Q.canSave,\"data-testid\":`gem-editor-save-button`,onClick:()=>{Jr()},size:`s`,sx:C?Y.mobileHeaderActionButton:void 0,variant:`accent`,children:Q.saveActionVariant===`update`?j._({id:`zL5",
+  "new_chunk": true
+ },
+ {
+  "text": ",ref:o?a:void 0,sx:[je.thumbnail,o&&je.selectedThumbnail],type:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/MapsSidePanelContent.js",
+  "ctx": ":u}}),as:`button`,background:`surface-container`,borderRadius:`s`,height:s,onClick:()=>{r(t)},overflow:`hidden`,ref:o?a:void 0,sx:[je.thumbnail,o&&je.selectedThumbnail],type:`button`,ve:297575,width:s,children:(0,Q.jsx)(",
+  "new_chunk": true
+ },
+ {
+  "text": ",language:i?n.originalContentLanguageCode:void 0,margin:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/MapsSidePanelContent.js",
+  "ctx": ":`body-medium`,children:t})},`${r}-${t}`))})}):(0,Q.jsx)(F,{as:`p`,\"data-testid\":`snippet-card-default-content`,language:i?n.originalContentLanguageCode:void 0,margin:`none`,variant:`body-medium`,children:m}),d&&(0,Q.jsx",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,D=a?Sa.interactiveCard:Sa.passthroughCard,O=u?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/netDoctorHost.js",
+  "ctx": "ge`||y>0),w=C||v!==null||a,T;t[11]===a?T=t[12]:(T=a?x._({id:`rFe9ig`}):void 0,t[11]=a,t[12]=T);let E=a?`region`:void 0,D=a?Sa.interactiveCard:Sa.passthroughCard,O=u?`surface-container-high`:`surface-bright`,k;t[13]===Sym",
+  "new_chunk": true
+ },
+ {
+  "text": "?l:void 0,selected:T,size:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/netDoctorHost.js",
+  "ctx": "`,gap:`xs`,wrap:`wrap`,children:[hn.map(e=>(0,$.jsx)(ue,{icon:`lassoSelect`,onClick:()=>{E(yo)},ref:e.id===`ve`?l:void 0,selected:T,size:`xs`,variant:`tonal`,children:e.getLabel()},e.id)),(0,$.jsx)(U,{\"aria-hidden\":`true",
+  "new_chunk": true
+ },
+ {
+  "text": "gemini_enablement",
+  "kind": "key",
+  "file": "www.gstatic.com/bg3/_/assets/U13ParentalApprovalDialog.js",
+  "ctx": "useState)(C&&T?`gemini_enablement`:`welcome`),[je,Me]=(0,m.useState)(b);b!==je&&(Me(b),C&&T&&D===`welcome`&&O(`gemini_enablement`));let[Ne,Pe]=(0,m.useState)(!1),Fe=(0,m.useRef)(!1),k=(0,m.useRef)(null),A=(0,m.useRef)(nu",
+  "new_chunk": true
+ },
+ {
+  "text": ",maxLines:be?3:void 0,muted:!0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/CustomizeSurface.js",
+  "ctx": "=be?(kt=He&&(0,q.jsxs)(q.Fragment,{children:[(0,q.jsx)(rt,{\"aria-hidden\":`true`,height:2}),(0,q.jsx)(ft,{as:`p`,maxLines:be?3:void 0,muted:!0,variant:`body-small`,wrap:be?void 0:`truncate`,children:He})]}),t[114]=He,t[11",
+  "new_chunk": true
+ },
+ {
+  "text": ",wrap:be?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/CustomizeSurface.js",
+  "ctx": "sx)(rt,{\"aria-hidden\":`true`,height:2}),(0,q.jsx)(ft,{as:`p`,maxLines:be?3:void 0,muted:!0,variant:`body-small`,wrap:be?void 0:`truncate`,children:He})]}),t[114]=He,t[115]=be,t[116]=kt):kt=t[116];let At;t[117]!==Ot||t[11",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:re?Po.moreButtonOpen:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/CustomizeSurface.js",
+  "ctx": "`5dqRDd`,values:{itemTitle:je}}),disabled:ae,icon:`moreHoriz`,onClick:()=>{!ae&&j&&$r(j.showSnack,de)},size:`s`,sx:re?Po.moreButtonOpen:void 0,variant:`on-surface`,ve:{id:Ze,click:!0,metadata:L,mutable:!0}}):(0,q.jsx)(nt",
+  "new_chunk": true
+ },
+ {
+  "text": ",onClick:g,ref:C?v:void 0,size:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/CustomizeSurface.js",
+  "ctx": "lay`,variant:`on-surface`}),(0,q.jsx)(yt,{\"aria-disabled\":!S||void 0,\"aria-label\":z._({id:`_XI3hh`}),icon:`add`,onClick:g,ref:C?v:void 0,size:`s`,touchTarget:`overlay`,variant:`on-surface`,ve:358081})]}):(0,q.jsx)(yt,{\"a",
+  "new_chunk": true
+ },
+ {
+  "text": ",onClick:g,ref:C?void 0:v,size:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/CustomizeSurface.js",
+  "ctx": "e`,desktop:`flex`},children:(0,q.jsx)(ht,{\"aria-disabled\":!S||void 0,\"aria-label\":z._({id:`_XI3hh`}),icon:`add`,onClick:g,ref:C?void 0:v,size:`s`,variant:`tonal`,ve:358081,children:(0,q.jsx)(N,{id:`8Tg_JR`})})}),t[67]=n,",
+  "new_chunk": true
+ },
+ {
+  "text": ",src:D,sx:b?[Q.coverArtwork,U&&Q.coverArtworkZoomed]:void 0,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/LibraryOverviewSurface.js",
+  "ctx": ",Z.jsx)(m,{alt:q||S._({id:`rnw7vv`}),height:`full`,inset:0,loading:`lazy`,objectFit:`cover`,position:`absolute`,src:D,sx:b?[Q.coverArtwork,U&&Q.coverArtworkZoomed]:void 0,width:`full`})}),L?(0,Z.jsx)(M,{\"aria-hidden\":`tr",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:U?Q.moreButtonOpen:void 0,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/LibraryOverviewSurface.js",
+  "ctx": "deOffset:4,width:F?200:160,children:(0,Z.jsx)(pe,{\"aria-label\":ge,disabled:F&&h,icon:`moreVert`,ref:re,size:`s`,sx:U?Q.moreButtonOpen:void 0,variant:`translucent`,ve:385884})})}):null,t[129]=b,t[130]=le,t[131]=O,t[132]=T",
+  "new_chunk": true
+ },
+ {
+  "text": ",\"aria-hidden\":!G||void 0,\"aria-label\":Ne,as:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/StyleDetailsPage.js",
+  "ctx": "pen?(mt=K?(0,W.jsx)(A,{align:`center`,\"aria-expanded\":G&&R.open&&R.anchorKind===`header`,\"aria-haspopup\":`menu`,\"aria-hidden\":!G||void 0,\"aria-label\":Ne,as:`button`,borderRadius:`full`,\"data-lightbox-focus\":`fallback`,\"d",
+  "new_chunk": true
+ },
+ {
+  "text": ",onClick:Ge,onFocus:G?Cn:void 0,onMouseEnter:G?Cn:void 0,ref:ee,sx:[zn.headerAddButton,G&&zn.headerAddButtonEnabled,!G&&zn.headerAddButtonHidden],tabIndex:G?0:-1,type:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/StyleDetailsPage.js",
+  "ctx": "s\":`fallback`,\"data-test-id\":`media-section-header-add-btn`,disabled:!G,focusRing:!0,inline:!0,justify:`center`,onClick:Ge,onFocus:G?Cn:void 0,onMouseEnter:G?Cn:void 0,ref:ee,sx:[zn.headerAddButton,G&&zn.headerAddButtonE",
+  "new_chunk": true
+ },
+ {
+  "text": ",onClick:K?Xe:void 0,onMouseEnter:K?Cn:void 0,ref:M,sx:[K&&Ke,zn.dropzone,De&&zn.dropzoneDragOver],textAlign:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/StyleDetailsPage.js",
+  "ctx": "spotlight\":J?`true`:`false`,\"data-test-id\":`media-section-dropzone`,direction:`column`,gap:`s`,justify:`center`,onClick:K?Xe:void 0,onMouseEnter:K?Cn:void 0,ref:M,sx:[K&&Ke,zn.dropzone,De&&zn.dropzoneDragOver],textAlign:",
+  "new_chunk": true
+ },
+ {
+  "text": ",minWidth:0,ref:Ne,sx:_t?void 0:Ji.titleRowNoHandle,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/StyleDetailsPage.js",
+  "ctx": "e:`column`},gap:{desktop:$.isTitleStacked?`m`:`l`,mobile:`s`},grow:{desktop:1,mobile:0},justify:`space-between`,minWidth:0,ref:Ne,sx:_t?void 0:Ji.titleRowNoHandle,width:`100%`,wrap:`nowrap`,children:[(0,W.jsx)(re,{as:`h1",
+  "new_chunk": true
+ },
+ {
+  "text": ",background:gt?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/AppDetailsView.js",
+  "ctx": "en:(0,W.jsx)(k,{sx:J.promptsGrid,width:`full`,children:Pt.map((e,t)=>(0,W.jsx)(A,{align:`flex-start`,as:`child`,background:gt?void 0:`surface-dim`,borderRadius:`xl`,direction:`column`,gap:`m`,justify:`space-between`,padd",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:gt?J.promptCardFrozen:void 0,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/AppDetailsView.js",
+  "ctx": "ground:gt?void 0:`surface-dim`,borderRadius:`xl`,direction:`column`,gap:`m`,justify:`space-between`,padding:`l`,sx:gt?J.promptCardFrozen:void 0,width:`full`,children:(0,W.jsxs)(I,{\"aria-disabled\":Q||void 0,as:`button`,di",
+  "new_chunk": true
+ },
+ {
+  "text": ",background:i?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/PluginConnectAppsModal.js",
+  "ctx": "n:[(0,b.jsxs)(h,{align:`center`,direction:`row`,gap:`m`,grow:1,minWidth:0,children:[(0,b.jsx)(h,{align:`center`,background:i?void 0:`surface-dim`,borderRadius:`m`,height:40,justify:`center`,overflow:`hidden`,shrink:0,sx:",
+  "new_chunk": true
+ },
+ {
+  "text": ",R=r.length,z=I.index,B=S?r[z]:void 0,V=z>0,H=z<R-1,U=B?B.filename.trim()||B.fallbackLabel:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/StyleMediaLightbox.js",
+  "ctx": "(null),S&&F!==null&&F.key!==I.key&&(Ze(null),$e(we));let L=S&&j!==null&&j.key===I.key,rt=L?j.lockedExtension:``,R=r.length,z=I.index,B=S?r[z]:void 0,V=z>0,H=z<R-1,U=B?B.filename.trim()||B.fallbackLabel:``,it=ge(U,28),W=!",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,sx:M?z.pinnedNonFastTrackActions:void 0,width:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/InterstitialTosDialog.js",
+  "ctx": "e`,shrink:0,sx:z.aboveGlow,width:`full`,children:[(0,P.jsxs)(b,{direction:`column`,gap:`l`,justify:M?`flex-end`:void 0,sx:M?z.pinnedNonFastTrackActions:void 0,width:`full`,children:[Z,W?Yt:G?(0,P.jsxs)(P.Fragment,{childr",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,href:K,icon:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/useSpaceSplitDraftPersistenceState.js",
+  "ctx": "q.to,variant:`on-surface`,ve:390375}):(0,U.jsx)(ue,{\"aria-label\":ct,as:`a`,\"data-testid\":O?`space-close-button`:void 0,href:K,icon:`close`,size:`s`,variant:`on-surface`,ve:390375})}):null]}):et?(0,U.jsx)(k,{margin:{start",
+  "new_chunk": true
+ },
+ {
+  "text": "Q3 planning notes",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/LegacyEmbedGallerySurface.js",
+  "ctx": "example.com`,`grace@example.com`],S=[{label:`Sent`,descriptor:{kind:`chat.gmailSent`,version:1,props:{subject:`Q3 planning notes`,toRecipients:x,bodyText:`Hi both, Attached are the notes from today. Let me know what I m",
+  "new_chunk": true
+ },
+ {
+  "text": "Hi both,\n\nAttached are the notes from today. Let me know what I missed.",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/LegacyEmbedGallerySurface.js",
+  "ctx": "`Sent`,descriptor:{kind:`chat.gmailSent`,version:1,props:{subject:`Q3 planning notes`,toRecipients:x,bodyText:`Hi both, Attached are the notes from today. Let me know what I missed.`}}},{label:`Failed`,descriptor:{kind:",
+  "new_chunk": true
+ },
+ {
+  "text": "This message could not be delivered.",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/LegacyEmbedGallerySurface.js",
+  "ctx": "ailed`,descriptor:{kind:`chat.gmailSent`,version:1,props:{subject:`Q3 planning notes`,toRecipients:x,bodyText:`This message could not be delivered.`,status:`failed`}}},{label:`Expired`,descriptor:{kind:`chat.gmailSent`,v",
+  "new_chunk": true
+ },
+ {
+  "text": "This draft expired before it was sent.",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/LegacyEmbedGallerySurface.js",
+  "ctx": "pired`,descriptor:{kind:`chat.gmailSent`,version:1,props:{subject:`Q3 planning notes`,toRecipients:x,bodyText:`This draft expired before it was sent.`,status:`expired`}}},{label:`Cc, Bcc, and a long body`,descriptor:{kin",
+  "new_chunk": true
+ },
+ {
+  "text": "Cc, Bcc, and a long body",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/LegacyEmbedGallerySurface.js",
+  "ctx": "3 planning notes`,toRecipients:x,bodyText:`This draft expired before it was sent.`,status:`expired`}}},{label:`Cc, Bcc, and a long body`,descriptor:{kind:`chat.gmailSent`,version:1,props:{subject:`A subject line long eno",
+  "new_chunk": true
+ },
+ {
+  "text": "A subject line long enough to wrap onto a second line in a narrow column",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/LegacyEmbedGallerySurface.js",
+  "ctx": "tus:`expired`}}},{label:`Cc, Bcc, and a long body`,descriptor:{kind:`chat.gmailSent`,version:1,props:{subject:`A subject line long enough to wrap onto a second line in a narrow column`,toRecipients:x,ccRecipients:[`alan@",
+  "new_chunk": true
+ },
+ {
+  "text": ",ref:n?j:void 0,shrink:0,sx:[G.row,y&&Me.textRow,x>0&&Me.textRowTrailingInset(x),y&&G.stageLayer,n?G.stageSwapLeave:y&&G.stageSwapEnter,p&&G.rowKeyboardHidden,p&&y&&G.textRowKeyboardHidden,h&&ve],width:y?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/MediaGenZeroStateSurface.js",
+  "ctx": "ng\":n?`true`:void 0,inert:n||p,overflow:{x:!0},padding:y?void 0:{bottom:`s`,horizontal:`l`},position:`relative`,ref:n?j:void 0,shrink:0,sx:[G.row,y&&Me.textRow,x>0&&Me.textRowTrailingInset(x),y&&G.stageLayer,n?G.stageSwa",
+  "new_chunk": true
+ },
+ {
+  "text": ",ref:n?j:A,role:n?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/MediaGenZeroStateSurface.js",
+  "ctx": "ng\":n?`true`:void 0,inert:n||p,overflow:{x:!0},padding:y?void 0:{bottom:`s`,horizontal:`l`},position:`relative`,ref:n?j:A,role:n?void 0:`group`,shrink:0,sx:[G.row,y&&Me.textRow,x>0&&Me.textRowTrailingInset(x),y&&G.stageL",
+  "new_chunk": true
+ },
+ {
+  "text": "&&G.stageSwapEnter,p&&G.rowKeyboardHidden,p&&y&&G.textRowKeyboardHidden,h&&ve],width:y?void 0:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/MediaGenZeroStateSurface.js",
+  "ctx": "x),y&&G.stageLayer,i&&G.rowEntryCascade,i&&ee===`late`&&G.rowEntryCascadeLate,n?G.stageSwapLeave:y&&ee===`swap`&&G.stageSwapEnter,p&&G.rowKeyboardHidden,p&&y&&G.textRowKeyboardHidden,h&&ve],width:y?void 0:`100%`,children",
+  "new_chunk": true
+ },
+ {
+  "text": ",iconImageUrl:void 0,size:h?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/SpacesSection.js",
+  "ctx": "n:`center`,as:`span`,height:h?24:20,justify:`center`,width:h?24:20,children:(0,z.jsx)(E,{fallbackVariant:`bare`,iconImageUrl:void 0,size:h?`m`:`s`})})},e.spaceId):(0,z.jsx)(fe,{actions:m?void 0:it(e),actionsDataTestId:m?",
+  "new_chunk": true
+ },
+ {
+  "text": ",iconImageUrl:e.iconImageUrl,onIconOutcomeRecorded:e.spaceId===r&&me(e.iconImageUrl)===void 0?void 0:G,size:h?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/SpacesSection.js",
+  "ctx": "n:`center`,as:`span`,height:h?24:20,justify:`center`,width:h?24:20,children:(0,z.jsx)(E,{fallbackVariant:`bare`,iconImageUrl:e.iconImageUrl,onIconOutcomeRecorded:e.spaceId===r&&me(e.iconImageUrl)===void 0?void 0:G,size:h",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,onClick:c,variant:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/SpaceDeveloperOverlay.js",
+  "ctx": "}),t[27]=r):r=t[27];let i;t[28]!==u||t[29]!==c?(i=c?(0,K.jsx)(b,{\"data-testid\":u?`space-developer-retry-button`:void 0,onClick:c,variant:`tonal`,children:(0,K.jsx)(D,{id:`6gRgw8`})}):null,t[28]=u,t[29]=c,t[30]=i):i=t[30]",
+  "new_chunk": true
+ },
+ {
+  "text": ",id:N,muted:!0,sx:D?void 0:A.subtitle,textAlign:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/MediaGenEmptyCard.js",
+  "ctx": "}),t[36]=B,t[37]=X);let Z;t[38]!==D||t[39]!==O||t[40]!==N||t[41]!==V?(Z=V&&!O?(0,b.jsx)(f,{\"aria-hidden\":`true`,id:N,muted:!0,sx:D?void 0:A.subtitle,textAlign:`center`,variant:`body-small`,visuallyHidden:D,children:V}):n",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,onClick:je,size:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ChannelsSettingsSurface.js",
+  "ctx": "jsx)(m,{id:`OfhWJH`})}):null,(0,V.jsx)(k,{\"data-test-id\":`rbm-send-text-button`,disabled:U||B||L,icon:B?`check`:void 0,onClick:je,size:`s`,variant:`bright`,children:B?(0,V.jsx)(m,{id:`YrO-Qt`}):(0,V.jsx)(m,{id:`FZ4VTp`})",
+  "new_chunk": true
+ },
+ {
+  "text": ",Ue=n?void 0:De.forcedColorsCardBorder,We=n?",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/ChannelsSettingsSurface.js",
+  "ctx": "=Z,t[78]=Ne,t[79]=L,t[80]=B,t[81]=U,t[82]=Q,t[83]=$,t[84]=ze):ze=t[84];let Be=ze,Ve=n?void 0:`xl`,He=n?`l`:`xl`,Ue=n?void 0:De.forcedColorsCardBorder,We=n?`m`:`l`,Ge;t[85]!==Be||t[86]!==n||t[87]!==Re||t[88]!==Fe?(Ge=n?(0",
+  "new_chunk": true
+ },
+ {
+  "text": ")),this.reconnectAttempts=0,(p.length>0&&_(i.phase)||!p&&y)&&!u.has(v)&&(v.pendingTerminal=!0,u.set(v,void 0))):u.has(v)||(v.pendingTerminal=!0,u.set(v,Error(Vi(n)??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/oxygenChatTransport.js",
+  "ctx": "stByteReceived?.()),v.reconnectStatus!==`IDLE`&&(v.reconnectStatus=`IDLE`,v.onReconnectStatusChange?.(`SUCCESS`)),this.reconnectAttempts=0,(p.length>0&&_(i.phase)||!p&&y)&&!u.has(v)&&(v.pendingTerminal=!0,u.set(v,void 0)",
+  "new_chunk": true
+ },
+ {
+  "text": "?i.error.message:void 0)??Vi(n)??",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/oxygenChatTransport.js",
+  "ctx": "edNonAmbientInput(r),S=!1;if(this.subagentWaiters.size>0){let e=(Ii(i?.error)&&typeof i.error.message==`string`?i.error.message:void 0)??Vi(n)??`Oxygen subagent elicitation reply failed.`;for(let t of[...this.subagentWai",
+  "new_chunk": true
+ },
+ {
+  "text": "?a.attemptId:void 0,message:x,role:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/VisualConversationSummaryHost.js",
+  "ctx": "en:(0,k.jsx)(p,{as:`p`,variant:`body-small`,children:x})}):null,(0,k.jsx)(y,{announcementKey:a.status===`error`?a.attemptId:void 0,message:x,role:`status`})]}):null,Y;return t[40]!==j||t[41]!==q||t[42]!==J||t[43]!==N.fac",
+  "new_chunk": true
+ },
+ {
+  "text": ":void 0,onClick:ne?void 0:de,ref:p,size:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/DevModeSurface.js",
+  "ctx": "ection:`row`,gap:`s`,wrap:`wrap`,children:[(0,$.jsx)(Pe,{\"aria-disabled\":ne||void 0,\"aria-haspopup\":oe?`dialog`:void 0,onClick:ne?void 0:de,ref:p,size:`s`,variant:d?`tonal`:`accent`,children:d?(0,$.jsx)(I,{id:`k0q8WV`}):",
+  "new_chunk": true
+ },
+ {
+  "text": ",sx:r?si.activeOption:void 0,tabIndex:-1,type:",
+  "kind": "copy",
+  "file": "www.gstatic.com/bg3/_/assets/DevModeSurface.js",
+  "ctx": ":n?`surface-container-high`:void 0,id:`${b}-option-${t}`,onClick:()=>{P(e.value)},ref:r?ii:void 0,role:`option`,sx:r?si.activeOption:void 0,tabIndex:-1,type:`button`,children:[(0,$.jsx)(Z,{as:`span`,variant:`body-small`,",
+  "new_chunk": true
+ }
+]
