@@ -1,0 +1,51 @@
+[
+ {
+  "text": "First value is undefined, second has content",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/68094.js",
+  "ctx": "tIndex===e.endIndex}function rM(e,t){return!function(e,t,r=!1){if(void 0!==e||void 0!==t){if(void 0===e)return\"First value is undefined, second has content\";if(void 0===t)return\"Second value is undefined, first has conte",
+  "new_chunk": false
+ },
+ {
+  "text": "Second value is undefined, first has content",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/68094.js",
+  "ctx": "oid 0!==e||void 0!==t){if(void 0===e)return\"First value is undefined, second has content\";if(void 0===t)return\"Second value is undefined, first has content\";if(e.length!==t.length)return`Token count mismatch: first value",
+  "new_chunk": false
+ },
+ {
+  "text": "Cache deletion timed out.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": ".log(\"deidentify user\")}async function r(e){if((await (0,i(326904).nQ)(500,e)).timeout)throw new DOMException(\"Cache deletion timed out.\",\"TimeoutError\")}async function o(){try{let{caches:e}=window;e&&await r(e.delete(\"n",
+  "new_chunk": false
+ },
+ {
+  "text": ":c,contentEditable:!1,tabIndex:y?void 0:0,target:y?void 0:",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/UISpacePermissionGroupToken.js",
+  "ctx": "n:(0,i(712084).p)(I)})}):void 0]})]}),F=(0,S.jsxs)(y?\"span\":\"a\",{href:y?void 0:P,className:R,\"data-token-index\":c,contentEditable:!1,tabIndex:y?void 0:0,target:y?void 0:\"_blank\",style:{...B,cursor:\"pointer\",pointerEvents",
+  "new_chunk": false
+ },
+ {
+  "text": "A group can’t be added to itself.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "he same name.\"},permission_group_nesting_self:{id:\"permissionGroupErrors.nestingSelf.message\",defaultMessage:\"A group can’t be added to itself.\"},permission_group_nesting_cycle:{id:\"permissionGroupErrors.nestingCycle.mes",
+  "new_chunk": false
+ },
+ {
+  "text": "This group is already nested 5 levels deep, so it can’t have subgroups.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "ission_group_nesting_parent_too_deep:{id:\"permissionGroupErrors.nestingParentTooDeep.message\",defaultMessage:\"This group is already nested 5 levels deep, so it can’t have subgroups.\"},permission_group_nesting_too_deep:{i",
+  "new_chunk": false
+ },
+ {
+  "text": "The tab title is too long.",
+  "kind": "copy",
+  "file": "app.notion.com/_assets/5172.js",
+  "ctx": "ptionLength} characters.\"},tab_title_too_long:{id:\"transactionErrors.tabTitleTooLong.message\",defaultMessage:\"The tab title is too long.\"},at_least_one_default_team:{id:\"transactionErrors.atLeastOneDefaultTeam.message\",d",
+  "new_chunk": false
+ }
+]
